@@ -1,0 +1,136 @@
+nome: Jeremias
+kicker: Guia de estudo pessoal · Profeta
+lede: O profeta que passou quarenta anos anunciando a queda de Jerusalém a um povo que não queria ouvir — rejeitado, preso e em lágrimas, mas portador da promessa de uma nova aliança escrita no coração.
+stats:
+  - n: '52'
+    l: capítulos
+  - n: ~627–580 a.C.
+    l: ministério do profeta
+  - n: Profeta chorão
+    l: apelido tradicional
+  - n: Jeremias
+    l: com o escriba Baruque
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Jeremias, sacerdote de Anatote, que ditou parte de suas mensagens ao escriba Baruque (Jr 36). O livro tem versões hebraica e grega com ordens diferentes.
+    - titulo: Destinatário
+      texto: Judá nos últimos anos antes do exílio; depois, os exilados na Babilônia.
+    - titulo: Data
+      texto: De 627 a.C. (13º ano de Josias) até depois da queda de Jerusalém em 586 a.C.
+    - titulo: Gênero
+      texto: Profecia em poesia e prosa, com biografia, atos simbólicos e orações pessoais.
+    - titulo: Tema central
+      texto: A infidelidade traz juízo, mas Deus promete restaurar e fazer uma nova aliança.
+    - titulo: As confissões
+      texto: Jeremias registra lamentos pessoais em que questiona a Deus e expõe sua dor (ex. 15:10-21; 20:7-18).
+  tese:
+    texto: Deus promete uma nova aliança com seu povo, diferente da antiga — ele porá sua lei no íntimo e a escreverá no coração deles.
+    ref: Jeremias 31:31-33
+  divisoes:
+    - cap: Cap. 1–25
+      titulo: Advertências
+      texto: Chamado, sermões e atos simbólicos.
+    - cap: Cap. 26–45
+      titulo: Conflito e consolo
+      texto: Perseguição, nova aliança e queda da cidade.
+    - cap: Cap. 46–52
+      titulo: As nações
+      texto: Oráculos e relato da destruição.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–25
+        titulo: Arrependam-se
+        itens:
+          - titulo: O chamado de um jovem
+            texto: Deus o conhecia antes de nascer; diante de sua insegurança, toca sua boca e lhe dá palavras.
+            ref: Jeremias 1
+          - titulo: O sermão do templo
+            texto: Não confiem em palavras enganosas como "templo do Senhor" enquanto praticam injustiça.
+            ref: Jeremias 7:1-15
+          - titulo: O oleiro e o barro
+            texto: Como o oleiro refaz o vaso, Deus pode moldar uma nação conforme sua resposta.
+            ref: Jeremias 18:1-12
+          - titulo: O jarro quebrado
+            texto: Jeremias quebra um jarro como sinal da destruição; é espancado e preso no tronco.
+            ref: Jeremias 19–20
+          - titulo: Setenta anos
+            texto: Judá servirá à Babilônia por setenta anos.
+            ref: Jeremias 25:1-14
+      - cap: Bloco 2 · Capítulos 26–45
+        titulo: Entre a prisão e a esperança
+        itens:
+          - titulo: O jugo e o falso profeta
+            texto: Jeremias usa um jugo no pescoço; Hananias o quebra prometendo paz e morre no mesmo ano.
+            ref: Jeremias 27–28
+          - titulo: Carta aos exilados
+            texto: Construam casas, plantem e busquem o bem da cidade onde estão, pois Deus tem planos de esperança.
+            ref: Jeremias 29
+          - titulo: O livro da consolação
+            texto: Promessas de volta, de um rei justo da linhagem de Davi e da nova aliança.
+            ref: Jeremias 30–33
+          - titulo: A compra do campo
+            texto: Com a cidade cercada, Jeremias compra um terreno como sinal de que haverá futuro.
+            ref: Jeremias 32
+          - titulo: O rolo queimado
+            texto: O rei Jeoaquim corta e queima o rolo das profecias; Jeremias o dita de novo.
+            ref: Jeremias 36
+          - titulo: A cisterna e a queda
+            texto: Jeremias é jogado numa cisterna de lama e resgatado; Jerusalém cai e o profeta é levado ao Egito.
+            ref: Jeremias 37–44
+      - cap: Bloco 3 · Capítulos 46–52
+        titulo: Juízo sobre as nações
+        itens:
+          - titulo: Oráculos contra as nações
+            texto: Egito, filisteus, Moabe, Amom, Edom e, por fim, a própria Babilônia.
+            ref: Jeremias 46–51
+          - titulo: A queda de Jerusalém
+            texto: Apêndice histórico sobre a destruição e a libertação do rei Joaquim no exílio.
+            ref: Jeremias 52
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Jeremias
+        papel: mission
+        funcao: Profeta perseguido
+        texto: Proibido de se casar como sinal, rejeitado em sua cidade e preso várias vezes.
+        ref: Jr 1; 16:1-4; 37–38
+      - nome: Baruque
+        papel: supporting
+        funcao: Escriba e amigo
+        texto: Registra as palavras de Jeremias e o acompanha até o fim.
+        ref: Jr 36; 45
+      - nome: Jeoaquim
+        papel: antagonist
+        funcao: Rei de Judá
+        texto: Desprezando a mensagem, queima o rolo pedaço por pedaço.
+        ref: Jr 22:13-19; 36:20-26
+      - nome: Zedequias
+        papel: supporting
+        funcao: Último rei de Judá
+        texto: Consulta Jeremias em segredo, mas não tem coragem de obedecer.
+        ref: Jr 37:16-21; 38:14-28
+      - nome: Hananias
+        papel: antagonist
+        funcao: Falso profeta
+        texto: Promete libertação rápida e contradiz Jeremias publicamente.
+        ref: Jr 28
+      - nome: Ebede-Meleque
+        papel: supporting
+        funcao: Oficial etíope
+        texto: Estrangeiro que intercede junto ao rei e tira Jeremias da cisterna com cordas e trapos.
+        ref: Jr 38:7-13; 39:15-18
+        destaque: true
+      - nome: Nabucodonosor
+        papel: antagonist
+        funcao: Rei da Babilônia
+        texto: Chamado por Deus de "meu servo" como instrumento de juízo.
+        ref: Jr 25:9; 39

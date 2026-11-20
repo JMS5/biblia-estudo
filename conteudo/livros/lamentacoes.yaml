@@ -1,0 +1,108 @@
+nome: Lamentações
+kicker: Guia de estudo pessoal · Poético · Profeta
+lede: Cinco poemas de luto pela destruição de Jerusalém — um choro honesto diante de Deus que, no meio das ruínas, encontra espaço para lembrar que as misericórdias do Senhor se renovam a cada manhã.
+stats:
+  - n: '5'
+    l: capítulos (poemas)
+  - n: ~586 a.C.
+    l: após a queda de Jerusalém
+  - n: '4'
+    l: poemas em acróstico
+  - n: Jeremias
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Anônimo no texto hebraico; a tradição, desde a versão grega, o atribui a Jeremias. Alguns estudiosos pensam em mais de um poeta.
+    - titulo: Destinatário
+      texto: Os sobreviventes da destruição, em Judá e no exílio, que precisavam de palavras para seu luto.
+    - titulo: Data
+      texto: Pouco depois de 586 a.C., quando Jerusalém e o templo foram destruídos pela Babilônia.
+    - titulo: Gênero
+      texto: Poesia de lamento fúnebre, usada até hoje na liturgia judaica do dia 9 de Av.
+    - titulo: Tema central
+      texto: A dor do juízo é real, mas a fidelidade de Deus permanece mesmo na catástrofe.
+    - titulo: Acrósticos
+      texto: Os caps. 1, 2 e 4 têm 22 versos, um para cada letra hebraica; o cap. 3 tem três versos por letra; o cap. 5 tem 22 versos sem acróstico.
+  tese:
+    texto: As misericórdias do Senhor não têm fim e seu amor não se esgota; elas se renovam a cada manhã — grande é a sua fidelidade.
+    ref: Lamentações 3:22-23
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: A cidade em ruínas
+      texto: Sião sozinha e a ira do Senhor.
+    - cap: Cap. 3
+      titulo: Esperança na dor
+      texto: O homem que viu a aflição.
+    - cap: Cap. 4–5
+      titulo: Memória e súplica
+      texto: Antes e depois; pedido de restauração.
+secoes:
+  - id: estrutura
+    nav: Os cinco poemas
+    tag: Parte 2
+    titulo: Os cinco poemas
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–2
+        titulo: O luto de Sião
+        itens:
+          - titulo: A viúva solitária
+            texto: Jerusalém é como uma viúva abandonada, sem consolador, que reconhece seu pecado.
+            ref: Lamentações 1
+          - titulo: A ira do Senhor
+            texto: Deus agiu como inimigo contra sua cidade; crianças desmaiam de fome nas ruas.
+            ref: Lamentações 2
+      - cap: Bloco 2 · Cap. 3
+        titulo: No fundo do poço, a esperança
+        itens:
+          - titulo: O homem que viu a aflição
+            texto: Um sofredor descreve sua angústia como se Deus o tivesse cercado e abandonado.
+            ref: Lamentações 3:1-20
+          - titulo: Misericórdias novas
+            texto: A virada do livro — o poeta traz à memória a fidelidade de Deus e decide esperar nele.
+            ref: Lamentações 3:21-33
+          - titulo: Examinar os caminhos
+            texto: Chamado a voltar para Deus e a clamar por justiça contra os inimigos.
+            ref: Lamentações 3:34-66
+      - cap: Bloco 3 · Cap. 4–5
+        titulo: Lembra-te, Senhor
+        itens:
+          - titulo: Antes e depois
+            texto: O ouro perdeu o brilho; os nobres que se vestiam de púrpura agora reviram o lixo.
+            ref: Lamentações 4
+          - titulo: Oração final
+            texto: O povo pede que Deus se lembre de sua desgraça e o restaure como antes.
+            ref: Lamentações 5
+  - id: pessoas
+    nav: Vozes
+    tag: Anexo
+    titulo: Vozes e figuras
+    tipo: pessoas
+    pessoas:
+      - nome: Sião
+        papel: supporting
+        funcao: A cidade personificada
+        texto: Jerusalém fala como uma mulher em luto, que chora e chama os passantes a verem sua dor.
+        ref: Lm 1:12-22
+        destaque: true
+      - nome: O homem que viu a aflição
+        papel: mission
+        funcao: O sofredor do cap. 3
+        texto: Representa o povo e o próprio poeta; atravessa a dor até encontrar esperança.
+        ref: Lm 3:1-24
+      - nome: As mães e as crianças
+        papel: supporting
+        funcao: As vítimas
+        texto: A fome do cerco atinge sobretudo os mais frágeis.
+        ref: Lm 2:11-12, 19-20; 4:4, 10
+      - nome: Profetas e sacerdotes infiéis
+        papel: antagonist
+        funcao: Líderes culpados
+        texto: Anunciaram visões falsas e não denunciaram o pecado do povo.
+        ref: Lm 2:14; 4:13
+      - nome: Edom
+        papel: antagonist
+        funcao: Vizinho que se alegrou
+        texto: Festejou a queda de Jerusalém, mas também beberá do cálice do juízo.
+        ref: Lm 4:21-22

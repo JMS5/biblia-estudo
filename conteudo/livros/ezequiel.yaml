@@ -1,0 +1,134 @@
+nome: Ezequiel
+kicker: Guia de estudo pessoal · Profeta
+lede: Um sacerdote exilado na Babilônia vê a glória de Deus deixar Jerusalém antes da destruição — e depois anuncia que Deus dará ao seu povo um coração novo, fará ossos secos reviverem e voltará a habitar no meio dele.
+stats:
+  - n: '48'
+    l: capítulos
+  - n: ~593–571 a.C.
+    l: ministério no exílio
+  - n: A glória
+    l: que parte e volta
+  - n: Ezequiel
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Ezequiel, sacerdote levado à Babilônia em 597 a.C., que escreve em primeira pessoa e data muitas de suas visões.
+    - titulo: Destinatário
+      texto: Os exilados judeus junto ao rio Quebar, que ainda esperavam uma volta rápida.
+    - titulo: Data
+      texto: De 593 a.C. (quinto ano do exílio do rei Joaquim) a cerca de 571 a.C.
+    - titulo: Gênero
+      texto: Profecia com visões grandiosas, atos simbólicos dramáticos, alegorias e parábolas.
+    - titulo: Tema central
+      texto: Deus é santo e soberano; julga o pecado, mas restaura para que todos saibam "que eu sou o Senhor".
+    - titulo: Frase marcante
+      texto: '"Saberão que eu sou o Senhor" aparece mais de 60 vezes no livro.'
+  tese:
+    texto: Deus promete dar ao povo um coração novo e um espírito novo, tirar o coração de pedra e pôr o seu Espírito neles, para que vivam segundo seus caminhos.
+    ref: Ezequiel 36:26-27
+  divisoes:
+    - cap: Cap. 1–24
+      titulo: Juízo sobre Jerusalém
+      texto: Visões e sinais antes da queda.
+    - cap: Cap. 25–32
+      titulo: As nações
+      texto: Tiro, Egito e vizinhos.
+    - cap: Cap. 33–48
+      titulo: Restauração
+      texto: Coração novo, ossos secos, novo templo.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–24
+        titulo: A glória se afasta
+        itens:
+          - titulo: A visão da glória
+            texto: Junto ao rio Quebar, Ezequiel vê seres viventes, rodas cheias de olhos e o trono de Deus; recebe um rolo para comer.
+            ref: Ezequiel 1–3
+          - titulo: O atalaia
+            texto: Deus o nomeia vigia de Israel, responsável por avisar o povo.
+            ref: Ezequiel 3:16-21
+          - titulo: Atos simbólicos
+            texto: Ele encena o cerco de Jerusalém com uma maquete, deita-se de lado por meses e raspa a cabeça.
+            ref: Ezequiel 4–5
+          - titulo: Abominações no templo
+            texto: Em visão, vê a idolatria escondida no templo e a glória de Deus saindo de Jerusalém.
+            ref: Ezequiel 8–11
+          - titulo: Cada um responde por si
+            texto: Contra o ditado "os pais comeram uvas verdes", Deus afirma a responsabilidade pessoal e deseja que o ímpio se converta.
+            ref: Ezequiel 18
+      - cap: Bloco 2 · Capítulos 25–32
+        titulo: Juízo sobre as nações
+        itens:
+          - titulo: Os vizinhos de Israel
+            texto: Amom, Moabe, Edom e Filístia são julgados por se alegrarem com a queda de Judá.
+            ref: Ezequiel 25
+          - titulo: Tiro
+            texto: A rica cidade comercial cairá; seu rei orgulhoso se julgava um deus.
+            ref: Ezequiel 26–28
+          - titulo: Egito
+            texto: O faraó, comparado a um grande monstro do Nilo, também será humilhado.
+            ref: Ezequiel 29–32
+      - cap: Bloco 3 · Capítulos 33–48
+        titulo: A glória volta
+        itens:
+          - titulo: A notícia da queda
+            texto: Um fugitivo chega dizendo que Jerusalém caiu; a mensagem de Ezequiel muda para esperança.
+            ref: Ezequiel 33:21-33
+          - titulo: O bom pastor
+            texto: Contra os pastores que exploram o rebanho, Deus mesmo cuidará das ovelhas por meio de um pastor da linhagem de Davi.
+            ref: Ezequiel 34
+          - titulo: Coração novo
+            texto: Purificação, um novo espírito e o Espírito de Deus dentro do povo.
+            ref: Ezequiel 36:22-38
+          - titulo: O vale de ossos secos
+            texto: Ossos se juntam, ganham carne e recebem fôlego — imagem da restauração de Israel.
+            ref: Ezequiel 37:1-14
+          - titulo: Gogue e Magogue
+            texto: Uma última coalizão de inimigos é derrotada por Deus.
+            ref: Ezequiel 38–39
+          - titulo: O novo templo e o rio
+            texto: Visão detalhada de um templo restaurado; um rio sai dele e dá vida por onde passa. A cidade se chamará "o Senhor está ali".
+            ref: Ezequiel 40–48
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Ezequiel
+        papel: mission
+        funcao: Sacerdote e profeta
+        texto: Chamado "filho do homem" por Deus, transmite a mensagem com palavras e encenações.
+        ref: Ez 1–3; 24:24
+      - nome: A esposa de Ezequiel
+        papel: supporting
+        funcao: "\"A delícia dos seus olhos\""
+        texto: Morre de repente, e Deus ordena que ele não faça luto público — um sinal para o povo diante da destruição do templo.
+        ref: Ez 24:15-24
+        destaque: true
+      - nome: Os anciãos de Israel
+        papel: supporting
+        funcao: Líderes no exílio
+        texto: Visitam o profeta para consultá-lo, mas com ídolos no coração.
+        ref: Ez 8:1; 14:1-5; 20:1
+      - nome: Os pastores infiéis
+        papel: antagonist
+        funcao: Líderes de Israel
+        texto: Alimentam-se do rebanho em vez de cuidar dele.
+        ref: Ez 34:1-10
+      - nome: O rei de Tiro
+        papel: antagonist
+        funcao: Governante orgulhoso
+        texto: Achava-se um deus por sua sabedoria e riqueza.
+        ref: Ez 28:1-19
+      - nome: Gogue
+        papel: antagonist
+        funcao: Líder da terra de Magogue
+        texto: Figura de um inimigo final que ataca o povo restaurado e é derrotado.
+        ref: Ez 38–39

@@ -1,0 +1,122 @@
+nome: Daniel
+kicker: Guia de estudo pessoal · Profeta · Apocalíptico
+lede: Jovens judeus que permanecem fiéis a Deus na corte da Babilônia, e visões que mostram impérios surgindo e caindo enquanto Deus prepara um reino que nunca será destruído.
+stats:
+  - n: '12'
+    l: capítulos
+  - n: ~605–536 a.C.
+    l: cenário do livro
+  - n: Histórias e visões
+    l: duas metades
+  - n: Daniel
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Tradicionalmente Daniel, exilado na Babilônia, que narra as visões em primeira pessoa. Muitos estudiosos datam a forma final por volta de 165 a.C., na perseguição de Antíoco IV; a questão é debatida.
+    - titulo: Destinatário
+      texto: Judeus vivendo sob impérios estrangeiros e pressionados a abandonar sua fé.
+    - titulo: Data
+      texto: As histórias vão do primeiro exílio (605 a.C.) ao início do domínio persa (~536 a.C.).
+    - titulo: Gênero
+      texto: Narrativas de corte (caps. 1–6) e visões apocalípticas (caps. 7–12). Parte do livro (2:4–7:28) está em aramaico.
+    - titulo: Tema central
+      texto: Deus governa a história e os reinos humanos; quem é fiel a ele pode resistir mesmo sob pressão.
+    - titulo: Filho do Homem
+      texto: A visão de alguém "como um filho de homem" recebendo um reino eterno (7:13-14) é o título que Jesus mais usa para si.
+  tese:
+    texto: Ao interpretar o sonho do rei, Daniel anuncia que o Deus do céu estabelecerá um reino que jamais será destruído e que durará para sempre.
+    ref: Daniel 2:44
+  divisoes:
+    - cap: Cap. 1
+      titulo: Fiéis desde o início
+      texto: Os jovens na corte babilônica.
+    - cap: Cap. 2–6
+      titulo: Histórias na corte
+      texto: Sonhos, fornalha e cova dos leões.
+    - cap: Cap. 7–12
+      titulo: Visões
+      texto: Impérios, o Filho do Homem e o fim.
+secoes:
+  - id: estrutura
+    nav: Histórias e visões
+    tag: Parte 2
+    titulo: Narrativas e visões
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulo 1
+        titulo: Fidelidade na Babilônia
+        itens:
+          - titulo: A comida do rei
+            texto: Daniel e seus três amigos recusam a comida do rei para não se contaminar e ficam mais saudáveis que os outros.
+            ref: Daniel 1
+      - cap: Bloco 2 · Capítulos 2–6
+        titulo: Deus governa os reis
+        itens:
+          - titulo: A estátua do sonho
+            texto: Daniel revela o sonho de Nabucodonosor — uma estátua de metais destruída por uma pedra que se torna um monte.
+            ref: Daniel 2
+          - titulo: A fornalha ardente
+            texto: Os três amigos se recusam a adorar a estátua de ouro; um quarto homem aparece com eles no fogo.
+            ref: Daniel 3
+          - titulo: A loucura de Nabucodonosor
+            texto: O rei orgulhoso vive como animal até reconhecer que o Altíssimo governa.
+            ref: Daniel 4
+          - titulo: A escrita na parede
+            texto: Durante um banquete com os utensílios do templo, uma mão escreve na parede; naquela noite, Belsazar morre.
+            ref: Daniel 5
+          - titulo: A cova dos leões
+            texto: Daniel continua orando três vezes ao dia apesar da proibição e é protegido entre os leões.
+            ref: Daniel 6
+      - cap: Bloco 3 · Capítulos 7–12
+        titulo: As visões do fim
+        itens:
+          - titulo: Quatro animais e o Filho do Homem
+            texto: Quatro feras representam impérios; o Ancião de Dias dá o reino eterno a alguém como um filho de homem.
+            ref: Daniel 7
+          - titulo: O carneiro e o bode
+            texto: Visão dos impérios medo-persa e grego e de um rei arrogante que profanará o santuário.
+            ref: Daniel 8
+          - titulo: Oração e setenta semanas
+            texto: Daniel confessa os pecados do povo; Gabriel anuncia um período de "setenta semanas" até a restauração.
+            ref: Daniel 9
+          - titulo: A visão final
+            texto: Conflitos entre reis do norte e do sul, tempo de angústia e a promessa de ressurreição para os que dormem no pó.
+            ref: Daniel 10–12
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Daniel (Beltessazar)
+        papel: mission
+        funcao: Exilado e conselheiro de reis
+        texto: Serve a vários reis por décadas sem abrir mão da fidelidade a Deus.
+        ref: Dn 1; 6; 9
+      - nome: Sadraque, Mesaque e Abede-Nego
+        papel: mission
+        funcao: Amigos de Daniel
+        texto: Dizem que Deus pode livrá-los do fogo — e, mesmo que não livre, não vão se curvar.
+        ref: Dn 3:16-18
+      - nome: Nabucodonosor
+        papel: supporting
+        funcao: Rei da Babilônia
+        texto: Começa exigindo adoração e termina louvando o Deus do céu, após ser humilhado.
+        ref: Dn 2–4
+        destaque: true
+      - nome: Belsazar
+        papel: antagonist
+        funcao: Último rei babilônico
+        texto: Profana os utensílios do templo e é julgado na mesma noite.
+        ref: Dn 5
+      - nome: Dario, o medo
+        papel: supporting
+        funcao: Rei que lamentou
+        texto: Enganado por seus oficiais, condena Daniel, mas passa a noite sem dormir torcendo por ele.
+        ref: Dn 6
+      - nome: Gabriel e Miguel
+        papel: supporting
+        funcao: Anjos
+        texto: Gabriel explica as visões; Miguel é apresentado como protetor do povo de Daniel.
+        ref: Dn 8:16; 9:21; 10:13; 12:1

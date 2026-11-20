@@ -1,0 +1,134 @@
+nome: Isaías
+kicker: Guia de estudo pessoal · Profeta
+lede: O "evangelho do Antigo Testamento" — juízo sobre um povo infiel, consolo para os exilados e a promessa de um Servo sofredor e de novos céus e nova terra, tudo sob a visão de um Deus santo.
+stats:
+  - n: '66'
+    l: capítulos
+  - n: ~740–680 a.C.
+    l: ministério do profeta
+  - n: Santo de Israel
+    l: título preferido de Deus
+  - n: Isaías
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Isaías, filho de Amoz, profeta em Jerusalém. Muitos estudiosos atribuem os caps. 40–66 a discípulos posteriores, do exílio e do pós-exílio; a tradição sustenta a unidade do livro.
+    - titulo: Destinatário
+      texto: Judá e Jerusalém, ameaçados pela Assíria; a segunda parte fala aos exilados na Babilônia.
+    - titulo: Data
+      texto: Isaías profetizou de cerca de 740 a.C. (morte do rei Uzias) até depois de 701 a.C., nos reinados de Jotão, Acaz e Ezequias.
+    - titulo: Gênero
+      texto: Profecia em poesia, com oráculos, visões, cânticos e trechos narrativos (caps. 36–39).
+    - titulo: Tema central
+      texto: O Deus santo julga o pecado, mas salva um remanescente e restaura seu povo e toda a criação.
+    - titulo: No Novo Testamento
+      texto: É um dos livros mais citados — Emanuel, a voz no deserto, o Servo sofredor e o "Espírito do Senhor está sobre mim".
+  tese:
+    texto: O Servo foi ferido por causa das nossas transgressões e esmagado por causa das nossas culpas; o castigo que nos traz paz caiu sobre ele, e por suas feridas somos curados.
+    ref: Isaías 53:5
+  divisoes:
+    - cap: Cap. 1–39
+      titulo: Juízo e esperança
+      texto: Judá, as nações e o rei messiânico.
+    - cap: Cap. 40–55
+      titulo: Consolo
+      texto: Volta do exílio e o Servo do Senhor.
+    - cap: Cap. 56–66
+      titulo: Nova criação
+      texto: Culto verdadeiro e glória futura.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–39
+        titulo: O Santo julga e promete
+        itens:
+          - titulo: A acusação contra Judá
+            texto: Um povo que oferece sacrifícios mas pratica injustiça; Deus chama a lavar-se e aprender a fazer o bem.
+            ref: Isaías 1
+          - titulo: A visão do trono
+            texto: No templo, Isaías vê o Senhor exaltado e os serafins clamando "santo, santo, santo"; purificado, aceita o chamado.
+            ref: Isaías 6
+          - titulo: Emanuel e o menino rei
+            texto: Sinal da virgem que dará à luz um filho chamado Emanuel; um menino nascerá com nomes como Maravilhoso Conselheiro e Príncipe da Paz.
+            ref: Isaías 7:14; 9:1-7
+          - titulo: O renovo de Jessé
+            texto: Um descendente de Davi reinará com o Espírito, e o lobo viverá com o cordeiro.
+            ref: Isaías 11
+          - titulo: Oráculos contra as nações
+            texto: Babilônia, Moabe, Egito, Tiro e outros estão sob o juízo do mesmo Deus.
+            ref: Isaías 13–23
+          - titulo: Ezequias e a Assíria
+            texto: Relato do cerco de Senaqueribe e do livramento de Jerusalém, e da doença de Ezequias.
+            ref: Isaías 36–39
+      - cap: Bloco 2 · Capítulos 40–55
+        titulo: Consolem o meu povo
+        itens:
+          - titulo: Voz no deserto
+            texto: Deus anuncia o fim do castigo; os que esperam no Senhor renovam as forças.
+            ref: Isaías 40
+          - titulo: Ciro, o ungido
+            texto: Deus chama um rei persa pelo nome para libertar os exilados, e ridiculariza os ídolos.
+            ref: Isaías 44:24–45:7
+          - titulo: Os cânticos do Servo
+            texto: Um Servo escolhido trará justiça às nações, sofrerá rejeição e morrerá pelos pecados de muitos.
+            ref: Isaías 42:1-9; 49:1-7; 50:4-11; 52:13–53:12
+          - titulo: Venham às águas
+            texto: Convite gratuito a quem tem sede; os pensamentos de Deus são mais altos que os nossos.
+            ref: Isaías 55
+      - cap: Bloco 3 · Capítulos 56–66
+        titulo: A glória que virá
+        itens:
+          - titulo: Estrangeiros acolhidos
+            texto: A casa de Deus será chamada casa de oração para todos os povos.
+            ref: Isaías 56:1-8
+          - titulo: O jejum que agrada a Deus
+            texto: Soltar as correntes da injustiça e repartir o pão com o faminto.
+            ref: Isaías 58
+          - titulo: O Espírito do Senhor está sobre mim
+            texto: Boas-novas aos pobres e liberdade aos cativos — texto que Jesus lê na sinagoga de Nazaré.
+            ref: Isaías 61:1-3
+          - titulo: Novos céus e nova terra
+            texto: Deus criará um mundo renovado, sem choro, onde o lobo e o cordeiro pastarão juntos.
+            ref: Isaías 65:17-25; 66
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e figuras
+    tipo: pessoas
+    pessoas:
+      - nome: Isaías
+        papel: mission
+        funcao: Profeta em Jerusalém
+        texto: Conselheiro de reis, dá aos filhos nomes que são mensagens e chega a andar despido como sinal.
+        ref: Is 6; 8:1-4; 20:2-3
+      - nome: O Servo do Senhor
+        papel: jerusalem
+        funcao: Figura central dos caps. 42–53
+        texto: Às vezes representa Israel; nos cânticos, um indivíduo que sofre pelos outros. O Novo Testamento o identifica com Jesus.
+        ref: Is 52:13–53:12; At 8:30-35
+      - nome: Acaz
+        papel: antagonist
+        funcao: Rei de Judá
+        texto: Recusa pedir um sinal a Deus e prefere se aliar à Assíria.
+        ref: Is 7:1-17
+      - nome: Ezequias
+        papel: jerusalem
+        funcao: Rei fiel
+        texto: Ora diante da ameaça assíria e é atendido.
+        ref: Is 36–39
+      - nome: Senaqueribe
+        papel: antagonist
+        funcao: Rei da Assíria
+        texto: Zomba do Deus de Israel e vê seu exército destruído.
+        ref: Is 36–37
+      - nome: Ciro
+        papel: supporting
+        funcao: Rei da Pérsia
+        texto: Um rei pagão chamado de "meu pastor" e "meu ungido" para cumprir o propósito de Deus.
+        ref: Is 44:28–45:1
+        destaque: true
