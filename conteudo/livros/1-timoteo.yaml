@@ -1,0 +1,88 @@
+nome: 1 Timóteo
+kicker: Guia de estudo pessoal · Carta pastoral
+lede: Instruções de Paulo a seu jovem colaborador sobre como conduzir a vida e a organização da igreja local, guardando a sã doutrina.
+stats:
+  - n: '6'
+    l: capítulos
+  - n: ~62–64 d.C.
+    l: data aproximada
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo.
+    - titulo: Destinatário
+      texto: Timóteo, seu filho na fé, deixado em Éfeso.
+    - titulo: Data e local
+      texto: Por volta de 62–64 d.C., escrita provavelmente da Macedônia.
+    - titulo: Gênero
+      texto: 'Epístola pastoral: orientações de liderança e conduta.'
+    - titulo: Tema central
+      texto: Como se conduzir na casa de Deus.
+    - titulo: Ocasião
+      texto: Falsos mestres ameaçavam a igreja de Éfeso.
+  tese:
+    texto: 'Paulo diz por que escreve: para que Timóteo saiba como se conduzir na casa de Deus, a igreja do Deus vivo, coluna e esteio da verdade.'
+    ref: 1 Timóteo 3:14-15
+  divisoes:
+    - cap: Cap. 1
+      titulo: Falsos mestres
+      texto: Guardar o evangelho contra desvios.
+    - cap: Cap. 2–3
+      titulo: Culto e liderança
+      texto: Oração e qualificações de líderes.
+    - cap: Cap. 4–6
+      titulo: Cuidado pastoral
+      texto: Piedade de Timóteo e relações na igreja.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1
+        titulo: Guardar o evangelho
+        itens:
+          - titulo: Advertência contra falsos mestres
+            texto: Paulo exorta Timóteo a combater ensinos divergentes.
+            ref: 1 Timóteo 1:3-20
+      - cap: Bloco 2 · Cap. 2–3
+        titulo: Ordem na igreja
+        itens:
+          - titulo: Oração e culto
+            texto: Orar por todos; Cristo é o único mediador.
+            ref: 1 Timóteo 2
+          - titulo: Supervisores e diáconos
+            texto: Qualificações de caráter para os líderes.
+            ref: 1 Timóteo 3
+      - cap: Bloco 3 · Cap. 4–6
+        titulo: Cuidado pastoral
+        itens:
+          - titulo: O bom ministro
+            texto: Timóteo deve exercitar-se na piedade e ensinar.
+            ref: 1 Timóteo 4
+          - titulo: Viúvas e presbíteros
+            texto: Orientações sobre cuidado e honra aos líderes.
+            ref: 1 Timóteo 5
+          - titulo: Contentamento e riquezas
+            texto: O amor ao dinheiro é raiz de males; combater o bom combate.
+            ref: 1 Timóteo 6
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Timóteo
+        papel: mission
+        funcao: Jovem pastor em Éfeso
+        texto: Orientado a ensinar e dar exemplo.
+        ref: 1 Tm 1:2; 4:12
+      - nome: Himeneu e Alexandre
+        papel: antagonist
+        funcao: Ex-colaboradores
+        texto: Naufragaram na fé e foram entregues à disciplina.
+        ref: 1 Tm 1:19-20

@@ -1,0 +1,140 @@
+"""Servidor local do site: `uv run serve [--port 8000] [--host 127.0.0.1] [--open]`.
+
+Gera o site em dist/ ao iniciar e serve essa pasta. A cada página pedida,
+confere se algo em conteudo/, templates/ ou assets/ mudou e, se mudou,
+gera de novo — basta salvar o YAML e recarregar o navegador. Erros de
+conteúdo aparecem na própria página.
+"""
+
+import argparse
+import functools
+import html
+import socket
+import sys
+import threading
+import webbrowser
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import unquote, urlsplit
+
+from panorama.build import DIST, ErroConteudo, build, mtime_fontes
+
+
+class Rebuilder:
+    """Regera dist/ quando as fontes mudam; guarda o último erro."""
+
+    def __init__(self):
+        self.lock = threading.Lock()
+        self.visto = -1.0
+        self.erro: str | None = None
+
+    def atualizar(self):
+        with self.lock:
+            atual = mtime_fontes()
+            if atual == self.visto:
+                return
+            self.visto = atual
+            try:
+                n = build(silencioso=True)
+                self.erro = None
+                print(f"[build] site gerado · {n} livros")
+            except ErroConteudo as e:
+                self.erro = str(e)
+                print(f"[build] erro no conteúdo:\n{e}")
+
+
+REBUILDER = Rebuilder()
+
+
+class SiteHandler(SimpleHTTPRequestHandler):
+    # Garante UTF-8 explícito para o conteúdo em português.
+    extensions_map = {
+        **SimpleHTTPRequestHandler.extensions_map,
+        ".html": "text/html; charset=utf-8",
+        ".css": "text/css; charset=utf-8",
+        ".js": "text/javascript; charset=utf-8",
+    }
+
+    def _pagina(self) -> bool:
+        path = unquote(urlsplit(self.path).path)
+        return path.endswith(("/", ".html"))
+
+    def do_GET(self):
+        if self._pagina():
+            REBUILDER.atualizar()
+            if REBUILDER.erro:
+                self._mostrar_erro(REBUILDER.erro)
+                return
+        super().do_GET()
+
+    def _mostrar_erro(self, msg: str):
+        corpo = (
+            '<!DOCTYPE html><html lang="pt-BR"><meta charset="UTF-8"><title>Erro no conteúdo</title>'
+            '<body style="font-family:sans-serif;padding:24px;background:#efe4c8;color:#26221a">'
+            "<h1>Erro no conteúdo</h1><p>Corrija o arquivo e recarregue a página.</p>"
+            f'<pre style="white-space:pre-wrap;background:#f7f0dd;padding:16px">{html.escape(msg)}</pre>'
+        ).encode("utf-8")
+        self.send_response(500)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.end_headers()
+        self.wfile.write(corpo)
+
+    def end_headers(self):
+        # Em desenvolvimento, sempre buscar a versão mais nova dos arquivos.
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
+    def log_message(self, format, *args):
+        # Mostra só erros (4xx/5xx) para não poluir o terminal.
+        if len(args) > 1 and str(args[1])[:1] in "45":
+            super().log_message(format, *args)
+
+
+class SiteServer(ThreadingHTTPServer):
+    # No Windows, SO_REUSEADDR deixa dois processos escutarem a mesma porta
+    # sem erro (as requisições se dividem entre eles). Desligamos isso para
+    # falhar de forma clara quando a porta já estiver em uso.
+    allow_reuse_address = False
+    daemon_threads = True
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Serve o Panorama Bíblico localmente.")
+    parser.add_argument("--host", default="127.0.0.1", help="endereço (use 0.0.0.0 para a rede local)")
+    parser.add_argument("--port", "-p", type=int, default=8000)
+    parser.add_argument("--open", action="store_true", help="abrir no navegador")
+    args = parser.parse_args()
+
+    sys.stdout.reconfigure(encoding="utf-8")
+    sys.stderr.reconfigure(encoding="utf-8")
+    busy = f"A porta {args.port} já está em uso. Tente: uv run serve --port {args.port + 1}"
+
+    # O Windows permite ligar em 127.0.0.1 mesmo com outro processo em 0.0.0.0
+    # na mesma porta; testar uma conexão antes evita esse conflito silencioso.
+    with socket.socket() as probe:
+        probe.settimeout(0.3)
+        if probe.connect_ex(("127.0.0.1", args.port)) == 0:
+            raise SystemExit(busy)
+
+    REBUILDER.atualizar()
+    if not DIST.exists():
+        raise SystemExit("Não foi possível gerar dist/ (veja o erro acima).")
+
+    handler = functools.partial(SiteHandler, directory=str(DIST))
+    try:
+        httpd = SiteServer((args.host, args.port), handler)
+    except OSError:
+        raise SystemExit(busy)
+    with httpd:
+        url = f"http://{'localhost' if args.host in ('127.0.0.1', '0.0.0.0') else args.host}:{args.port}/"
+        print(f"Servindo dist/ em {url}  (Ctrl+C para parar)")
+        if args.open:
+            webbrowser.open(url)
+        try:
+            httpd.serve_forever()
+        except KeyboardInterrupt:
+            print("\nServidor parado.")
+
+
+if __name__ == "__main__":
+    main()

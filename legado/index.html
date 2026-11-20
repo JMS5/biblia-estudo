@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Biblioteca de Estudos Bíblicos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+  .cat-group{margin-bottom:38px;}
+  .cat-group h3{
+    font-family:'Fraunces',serif;font-size:1.1rem;
+    margin-bottom:14px;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--line);
+  }
+  .book-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    gap:12px;
+  }
+  .book-card{
+    display:block;
+    padding:14px 16px;
+    background:var(--paper-card);
+    border-left:3px solid var(--sea);
+    text-decoration:none;
+    color:var(--ink);
+  }
+  .book-card:hover{border-left-color:var(--clay);background:var(--papyrus-deep);}
+  .book-card .name{
+    font-family:'Fraunces',serif;font-weight:600;font-size:0.98rem;
+    display:block;margin-bottom:4px;
+  }
+  .book-card .status{font-size:0.8rem;color:var(--sea-deep);}
+  a.book-card.pending{
+    background:transparent;
+    border-left-style:dashed;
+    border-left-color:var(--line);
+    color:var(--ink-soft);
+    cursor:default;
+    pointer-events:none;
+  }
+  a.book-card.pending .status{color:var(--ink-soft);}
+  .testament-title{
+    font-size:1.5rem;
+    margin:44px 0 22px;
+    padding-bottom:10px;
+    border-bottom:2px solid var(--ink);
+  }
+  .testament-title:first-of-type{margin-top:0;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap-wide">
+    <span class="kicker">Projeto pessoal de estudo</span>
+    <h1>Biblioteca de Estudos Bíblicos</h1>
+    <p class="lede">Um guia de estudo por livro — panorama, esboço explicativo, referências e personagens — pensado para revisão rápida. Cada livro ganha seu próprio material conforme vai sendo estudado.</p>
+    <div class="stat-row">
+      <div class="stat"><span class="n">18 / 66</span><span class="l">livros concluídos</span></div>
+      <div class="stat"><span class="n">39</span><span class="l">Antigo Testamento</span></div>
+      <div class="stat"><span class="n">27</span><span class="l">Novo Testamento</span></div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap-wide" style="padding-top:44px;">
+
+    <h2 class="testament-title">Antigo Testamento</h2>
+    <div id="at"></div>
+
+    <h2 class="testament-title">Novo Testamento</h2>
+    <div id="nt"></div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap-wide">
+    <p>Para adicionar um novo livro: crie o arquivo em <code>/livros/</code> usando o mesmo padrão visual (importe <code>assets/style.css</code>) e marque <code>available: true</code> na lista de livros abaixo, no código-fonte desta página.</p>
+  </div>
+</footer>
+
+<script>
+  // Para adicionar um livro concluído: mude "available" para true
+  // e informe o nome exato do arquivo em /livros/.
+  const books = [
+    // --- Pentateuco ---
+    {name:"Gênesis", cat:"Pentateuco", testament:"at", available:false},
+    {name:"Êxodo", cat:"Pentateuco", testament:"at", available:false},
+    {name:"Levítico", cat:"Pentateuco", testament:"at", available:false},
+    {name:"Números", cat:"Pentateuco", testament:"at", available:false},
+    {name:"Deuteronômio", cat:"Pentateuco", testament:"at", available:false},
+    // --- Históricos ---
+    {name:"Josué", cat:"Históricos", testament:"at", available:false},
+    {name:"Juízes", cat:"Históricos", testament:"at", available:false},
+    {name:"Rute", cat:"Históricos", testament:"at", available:false},
+    {name:"1 Samuel", cat:"Históricos", testament:"at", available:false},
+    {name:"2 Samuel", cat:"Históricos", testament:"at", available:false},
+    {name:"1 Reis", cat:"Históricos", testament:"at", available:false},
+    {name:"2 Reis", cat:"Históricos", testament:"at", available:false},
+    {name:"1 Crônicas", cat:"Históricos", testament:"at", available:false},
+    {name:"2 Crônicas", cat:"Históricos", testament:"at", available:false},
+    {name:"Esdras", cat:"Históricos", testament:"at", available:false},
+    {name:"Neemias", cat:"Históricos", testament:"at", available:false},
+    {name:"Ester", cat:"Históricos", testament:"at", available:false},
+    // --- Poéticos / Sapienciais ---
+    {name:"Jó", cat:"Poéticos e Sapienciais", testament:"at", available:false},
+    {name:"Salmos", cat:"Poéticos e Sapienciais", testament:"at", available:false},
+    {name:"Provérbios", cat:"Poéticos e Sapienciais", testament:"at", available:false},
+    {name:"Eclesiastes", cat:"Poéticos e Sapienciais", testament:"at", available:false},
+    {name:"Cantares de Salomão", cat:"Poéticos e Sapienciais", testament:"at", available:false},
+    // --- Profetas Maiores ---
+    {name:"Isaías", cat:"Profetas Maiores", testament:"at", available:false},
+    {name:"Jeremias", cat:"Profetas Maiores", testament:"at", available:false},
+    {name:"Lamentações", cat:"Profetas Maiores", testament:"at", available:false},
+    {name:"Ezequiel", cat:"Profetas Maiores", testament:"at", available:false},
+    {name:"Daniel", cat:"Profetas Maiores", testament:"at", available:false},
+    // --- Profetas Menores ---
+    {name:"Oséias", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Joel", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Amós", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Obadias", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Jonas", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Miquéias", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Naum", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Habacuque", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Sofonias", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Ageu", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Zacarias", cat:"Profetas Menores", testament:"at", available:false},
+    {name:"Malaquias", cat:"Profetas Menores", testament:"at", available:false},
+    // --- Evangelhos ---
+    {name:"Mateus", cat:"Evangelhos", testament:"nt", available:true, file:"mateus.html"},
+    {name:"Marcos", cat:"Evangelhos", testament:"nt", available:true, file:"marcos.html"},
+    {name:"Lucas", cat:"Evangelhos", testament:"nt", available:true, file:"lucas.html"},
+    {name:"João", cat:"Evangelhos", testament:"nt", available:true, file:"joao.html"},
+    // --- Histórico (NT) ---
+    {name:"Atos dos Apóstolos", cat:"Histórico", testament:"nt", available:true, file:"atos-apostolos.html"},
+    // --- Cartas de Paulo ---
+    {name:"Romanos", cat:"Cartas de Paulo", testament:"nt", available:true, file:"romanos.html"},
+    {name:"1 Coríntios", cat:"Cartas de Paulo", testament:"nt", available:true, file:"1-corintios.html"},
+    {name:"2 Coríntios", cat:"Cartas de Paulo", testament:"nt", available:true, file:"2-corintios.html"},
+    {name:"Gálatas", cat:"Cartas de Paulo", testament:"nt", available:true, file:"galatas.html"},
+    {name:"Efésios", cat:"Cartas de Paulo", testament:"nt", available:true, file:"efesios.html"},
+    {name:"Filipenses", cat:"Cartas de Paulo", testament:"nt", available:true, file:"filipenses.html"},
+    {name:"Colossenses", cat:"Cartas de Paulo", testament:"nt", available:true, file:"colossenses.html"},
+    {name:"1 Tessalonicenses", cat:"Cartas de Paulo", testament:"nt", available:true, file:"1-tessalonicenses.html"},
+    {name:"2 Tessalonicenses", cat:"Cartas de Paulo", testament:"nt", available:true, file:"2-tessalonicenses.html"},
+    {name:"1 Timóteo", cat:"Cartas de Paulo", testament:"nt", available:true, file:"1-timoteo.html"},
+    {name:"2 Timóteo", cat:"Cartas de Paulo", testament:"nt", available:true, file:"2-timoteo.html"},
+    {name:"Tito", cat:"Cartas de Paulo", testament:"nt", available:true, file:"tito.html"},
+    {name:"Filemom", cat:"Cartas de Paulo", testament:"nt", available:true, file:"filemom.html"},
+    // --- Cartas Gerais ---
+    {name:"Hebreus", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"Tiago", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"1 Pedro", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"2 Pedro", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"1 João", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"2 João", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"3 João", cat:"Cartas Gerais", testament:"nt", available:false},
+    {name:"Judas", cat:"Cartas Gerais", testament:"nt", available:false},
+    // --- Apocalíptico ---
+    {name:"Apocalipse", cat:"Apocalíptico", testament:"nt", available:false},
+  ];
+
+  function render(testament, containerId){
+    const container = document.getElementById(containerId);
+    const cats = [...new Set(books.filter(b => b.testament === testament).map(b => b.cat))];
+    cats.forEach(cat => {
+      const group = document.createElement('div');
+      group.className = 'cat-group';
+      const heading = document.createElement('h3');
+      heading.textContent = cat;
+      group.appendChild(heading);
+
+      const grid = document.createElement('div');
+      grid.className = 'book-grid';
+
+      books.filter(b => b.testament === testament && b.cat === cat).forEach(b => {
+        const card = document.createElement('a');
+        card.className = 'book-card' + (b.available ? '' : ' pending');
+        card.href = b.available ? 'livros/' + b.file : '#';
+        card.innerHTML = '<span class="name">' + b.name + '</span>' +
+          '<span class="status">' + (b.available ? 'Disponível' : 'Em breve') + '</span>';
+        grid.appendChild(card);
+      });
+
+      group.appendChild(grid);
+      container.appendChild(group);
+    });
+  }
+
+  render('at', 'at');
+  render('nt', 'nt');
+</script>
+
+</body>
+</html>

@@ -1,0 +1,116 @@
+nome: Marcos
+kicker: Guia de estudo pessoal · Evangelho
+lede: 'O evangelho mais curto e dinâmico: Jesus em ação, o Filho de Deus que veio servir e dar a vida, e cujo caminho leva inevitavelmente à cruz.'
+stats:
+  - n: '16'
+    l: capítulos
+  - n: ~55–70 d.C.
+    l: data aproximada
+  - n: Evangelho
+    l: gênero
+  - n: João Marcos
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: João Marcos, auxiliar de Pedro e Paulo; a tradição o liga à pregação de Pedro.
+    - titulo: Destinatário
+      texto: Provavelmente cristãos de origem gentílica, em contexto romano.
+    - titulo: Data e local
+      texto: Entre meados dos anos 50 e 70 d.C.; muitos o veem como o primeiro evangelho escrito.
+    - titulo: Gênero
+      texto: 'Evangelho: ritmo rápido, ênfase em ações e milagres.'
+    - titulo: Tema central
+      texto: Jesus, Filho de Deus e Servo sofredor.
+    - titulo: Ocasião
+      texto: Fortalecer cristãos diante do sofrimento, mostrando que seguir Jesus passa pela cruz.
+  tese:
+    texto: 'Jesus resume o sentido de sua missão: o Filho do Homem não veio para ser servido, mas para servir e dar a sua vida em resgate por muitos.'
+    ref: Marcos 10:45
+  divisoes:
+    - cap: Cap. 1:1–8:30
+      titulo: Ministério na Galileia
+      texto: Ensino, milagres e crescente oposição.
+    - cap: Cap. 8:31–10:52
+      titulo: O caminho da cruz
+      texto: Jesus anuncia seu sofrimento e ensina o discipulado.
+    - cap: Cap. 11–16
+      titulo: Jerusalém
+      texto: Paixão, morte e ressurreição.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Esboço do evangelho
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–8
+        titulo: Poder e autoridade
+        itens:
+          - titulo: Batismo, tentação e chamado
+            texto: Jesus inicia o ministério e chama os primeiros discípulos.
+            ref: Marcos 1
+          - titulo: Curas e conflitos
+            texto: O paralítico baixado pelo telhado, disputas sobre o sábado e a escolha dos doze.
+            ref: Marcos 2–3
+          - titulo: Tempestade acalmada e endemoninhado
+            texto: Jesus manifesta autoridade sobre a natureza e os demônios.
+            ref: Marcos 4:35–5:20
+          - titulo: Multiplicação dos pães
+            texto: Jesus alimenta multidões; Pedro confessa que ele é o Cristo.
+            ref: Marcos 6:30-44; 8:27-30
+      - cap: Bloco 2 · Cap. 8:31–10
+        titulo: Discipulado
+        itens:
+          - titulo: Primeiro anúncio da paixão
+            texto: Jesus ensina que o Filho do Homem sofrerá; quem o segue deve tomar a cruz.
+            ref: Marcos 8:31-38
+          - titulo: Transfiguração
+            texto: Jesus é revelado em glória diante de três discípulos.
+            ref: Marcos 9:2-13
+          - titulo: Grandeza como serviço
+            texto: Os discípulos disputam posição; Jesus ensina que o maior serve.
+            ref: Marcos 9:33-37; 10:35-45
+          - titulo: Cego Bartimeu
+            texto: Última cura antes de entrar em Jerusalém.
+            ref: Marcos 10:46-52
+      - cap: Bloco 3 · Cap. 11–16
+        titulo: Paixão e ressurreição
+        itens:
+          - titulo: Entrada em Jerusalém e templo
+            texto: Aclamação da multidão e purificação do templo.
+            ref: Marcos 11
+          - titulo: Ceia, Getsêmani e prisão
+            texto: Jesus é traído, abandonado pelos discípulos e preso.
+            ref: Marcos 14
+          - titulo: Crucificação
+            texto: Jesus morre; o centurião o reconhece como Filho de Deus.
+            ref: Marcos 15
+          - titulo: Túmulo vazio
+            texto: As mulheres encontram o túmulo aberto. Os versículos 9-20 não constam em alguns manuscritos antigos.
+            ref: Marcos 16
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Jesus
+        papel: jerusalem
+        funcao: O Servo e Filho de Deus
+        texto: Age com autoridade e caminha deliberadamente para a cruz.
+        ref: Mc 1–16
+      - nome: Pedro
+        papel: jerusalem
+        funcao: Discípulo líder
+        texto: Confessa Cristo, mas o nega três vezes.
+        ref: Mc 8:29; 14:66-72
+      - nome: Bartimeu
+        papel: supporting
+        funcao: Mendigo cego de Jericó
+        texto: Clama por Jesus e, curado, o segue pelo caminho.
+        ref: Mc 10:46-52
+      - nome: Judas Iscariotes
+        papel: antagonist
+        funcao: Traidor
+        texto: Um dos doze, entrega Jesus aos líderes religiosos.
+        ref: Mc 14:10-11,43-46

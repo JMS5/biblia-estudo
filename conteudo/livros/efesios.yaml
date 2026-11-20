@@ -1,0 +1,97 @@
+nome: Efésios
+kicker: Guia de estudo pessoal · Carta
+lede: 'Paulo contempla o propósito eterno de Deus em Cristo: judeus e gentios reunidos num só corpo, a igreja, chamada a viver à altura desse chamado.'
+stats:
+  - n: '6'
+    l: capítulos
+  - n: ~60–62 d.C.
+    l: escrita na prisão
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, preso por causa do evangelho.
+    - titulo: Destinatário
+      texto: Os santos de Éfeso e região, provavelmente também lida em outras igrejas.
+    - titulo: Data e local
+      texto: Por volta de 60–62 d.C., durante a prisão em Roma.
+    - titulo: Gênero
+      texto: 'Epístola doutrinária e prática, em duas partes: crer e viver.'
+    - titulo: Tema central
+      texto: Cristo, a igreja e a unidade de judeus e gentios.
+    - titulo: Ocasião
+      texto: Fortalecer a igreja na compreensão do plano de Deus.
+  tese:
+    texto: 'A salvação é um dom: pela graça os crentes são salvos mediante a fé, e não por obras, para que ninguém se glorie.'
+    ref: Efésios 2:8-9
+  divisoes:
+    - cap: Cap. 1–3
+      titulo: O que Deus fez
+      texto: Bênçãos em Cristo, salvação pela graça e o mistério da igreja.
+    - cap: Cap. 4–6:9
+      titulo: Como viver
+      texto: Unidade, vida nova e relacionamentos.
+    - cap: Cap. 6:10-24
+      titulo: A luta e a despedida
+      texto: Armadura de Deus e saudações.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–3
+        titulo: Doutrina
+        itens:
+          - titulo: Bênçãos em Cristo
+            texto: Eleição, redenção e selo do Espírito.
+            ref: Efésios 1:3-14
+          - titulo: Salvos pela graça
+            texto: Mortos em pecado, vivificados juntamente com Cristo.
+            ref: Efésios 2:1-10
+          - titulo: Um só povo
+            texto: Judeus e gentios reconciliados num só corpo.
+            ref: Efésios 2:11-22
+          - titulo: O mistério revelado
+            texto: Os gentios são co-herdeiros; Paulo ora pelo fortalecimento da igreja.
+            ref: Efésios 3
+      - cap: Bloco 2 · Cap. 4–6:9
+        titulo: Vida prática
+        itens:
+          - titulo: Unidade e dons
+            texto: Unidade do Espírito e dons para edificar o corpo.
+            ref: Efésios 4:1-16
+          - titulo: Despir o velho, vestir o novo
+            texto: Nova conduta em verdade, pureza e amor.
+            ref: Efésios 4:17–5:20
+          - titulo: Casa e trabalho
+            texto: Maridos e esposas, pais e filhos, senhores e servos.
+            ref: Efésios 5:21–6:9
+      - cap: Bloco 3 · Cap. 6:10-24
+        titulo: Batalha e despedida
+        itens:
+          - titulo: A armadura de Deus
+            texto: Resistir às forças espirituais com verdade, justiça, fé e a palavra.
+            ref: Efésios 6:10-20
+          - titulo: Saudações
+            texto: Tíquico leva a carta e notícias de Paulo.
+            ref: Efésios 6:21-24
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Paulo
+        papel: mission
+        funcao: Prisioneiro de Cristo
+        texto: Escreve a carta preso, mesmo assim cheio de louvor.
+        ref: Ef 3:1; 4:1
+      - nome: Tíquico
+        papel: supporting
+        funcao: Mensageiro
+        texto: Portador da carta e informante sobre a situação de Paulo.
+        ref: Ef 6:21-22

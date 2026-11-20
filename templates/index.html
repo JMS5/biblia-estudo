@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block titulo %}Biblioteca de Estudos Bíblicos{% endblock %}
+
+{% block head %}
+<style>
+  .cat-group{margin-bottom:38px;}
+  .cat-group h3{
+    font-family:'Fraunces',serif;font-size:1.1rem;
+    margin-bottom:14px;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--line);
+  }
+  .book-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+    gap:12px;
+  }
+  .book-card{
+    display:block;
+    padding:14px 16px;
+    background:var(--paper-card);
+    border-left:3px solid var(--sea);
+    text-decoration:none;
+    color:var(--ink);
+  }
+  .book-card:hover{border-left-color:var(--clay);background:var(--papyrus-deep);}
+  .book-card .name{
+    font-family:'Fraunces',serif;font-weight:600;font-size:0.98rem;
+    display:block;margin-bottom:4px;
+  }
+  .book-card .status{font-size:0.8rem;color:var(--sea-deep);}
+  .book-card.pending{
+    background:transparent;
+    border-left-style:dashed;
+    border-left-color:var(--line);
+    color:var(--ink-soft);
+    cursor:default;
+  }
+  .book-card.pending .status{color:var(--ink-soft);}
+  .testament-title{
+    font-size:1.5rem;
+    margin:44px 0 22px;
+    padding-bottom:10px;
+    border-bottom:2px solid var(--ink);
+  }
+  .testament-title:first-of-type{margin-top:0;}
+</style>
+{% endblock %}
+
+{% block corpo %}
+<header class="hero">
+  <div class="wrap-wide">
+    <span class="kicker">Projeto pessoal de estudo</span>
+    <h1>Biblioteca de Estudos Bíblicos</h1>
+    <p class="lede">Um guia de estudo por livro — panorama, esboço explicativo, referências e personagens — pensado para revisão rápida. Cada livro ganha seu próprio material conforme vai sendo estudado.</p>
+    <div class="stat-row">
+      <div class="stat"><span class="n">{{ disponiveis }} / {{ total }}</span><span class="l">livros concluídos</span></div>
+      {%- for t in testamentos %}
+      <div class="stat"><span class="n">{{ t.total }}</span><span class="l">{{ t.nome }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap-wide" style="padding-top:44px;">
+    {%- for t in testamentos %}
+
+    <h2 class="testament-title">{{ t.nome }}</h2>
+    <div id="{{ t.id }}">
+      {%- for cat in t.categorias %}
+      <div class="cat-group">
+        <h3>{{ cat.nome }}</h3>
+        <div class="book-grid">
+          {%- for b in cat.livros %}
+          {%- if b.disponivel %}
+          <a class="book-card" href="livros/{{ b.slug }}.html"><span class="name">{{ b.nome }}</span><span class="status">Disponível</span></a>
+          {%- else %}
+          <div class="book-card pending"><span class="name">{{ b.nome }}</span><span class="status">Em breve</span></div>
+          {%- endif %}
+          {%- endfor %}
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- endfor %}
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap-wide">
+    <p>Para adicionar um novo livro: crie <code>conteudo/livros/&lt;slug&gt;.yaml</code> seguindo o padrão dos guias existentes e rode <code>uv run build</code>. O livro aparece como disponível automaticamente.</p>
+  </div>
+</footer>
+{% endblock %}

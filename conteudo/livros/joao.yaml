@@ -1,0 +1,123 @@
+nome: João
+kicker: Guia de estudo pessoal · Evangelho
+lede: 'O evangelho dos sinais e dos discursos: Jesus, o Verbo eterno feito carne, convida a crer nele para ter vida.'
+stats:
+  - n: '21'
+    l: capítulos
+  - n: ~85–95 d.C.
+    l: data aproximada
+  - n: Evangelho
+    l: gênero
+  - n: João
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo João, filho de Zebedeu, o discípulo amado, segundo a tradição.
+    - titulo: Destinatário
+      texto: Leitores judeus e gentios, para que cressem em Jesus.
+    - titulo: Data e local
+      texto: Perto do fim do século I d.C., tradicionalmente ligado a Éfeso.
+    - titulo: Gênero
+      texto: Evangelho teológico, com sete sinais e longos discursos.
+    - titulo: Tema central
+      texto: Jesus é o Filho de Deus; crer nele dá vida eterna.
+    - titulo: Ocasião
+      texto: Levar o leitor à fé em Jesus como Cristo e Filho de Deus.
+  tese:
+    texto: 'O próprio autor declara o propósito: os sinais foram escritos para que o leitor creia que Jesus é o Cristo, o Filho de Deus, e, crendo, tenha vida em seu nome.'
+    ref: João 20:30-31
+  divisoes:
+    - cap: Cap. 1–12
+      titulo: Livro dos sinais
+      texto: Prólogo, milagres e discursos públicos.
+    - cap: Cap. 13–17
+      titulo: Discurso de despedida
+      texto: Lava-pés, promessa do Espírito e oração de Jesus.
+    - cap: Cap. 18–21
+      titulo: Paixão e ressurreição
+      texto: Cruz, túmulo vazio e aparições.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Esboço do evangelho
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–12
+        titulo: Sinais e discursos
+        itens:
+          - titulo: 'Prólogo: o Verbo'
+            texto: No princípio era o Verbo, que se fez carne e habitou entre nós.
+            ref: João 1:1-18
+          - titulo: Caná e Nicodemos
+            texto: Primeiro sinal, a água em vinho; o ensino sobre nascer de novo.
+            ref: João 2–3
+          - titulo: A samaritana
+            texto: Jesus oferece água viva a uma mulher marginalizada.
+            ref: João 4
+          - titulo: Pão da vida
+            texto: Depois de alimentar a multidão, Jesus se apresenta como o pão que desceu do céu.
+            ref: João 6
+          - titulo: Ressurreição de Lázaro
+            texto: 'Sinal culminante: Jesus é a ressurreição e a vida.'
+            ref: João 11
+      - cap: Bloco 2 · Cap. 13–17
+        titulo: Despedida
+        itens:
+          - titulo: Lava-pés
+            texto: Jesus serve os discípulos e dá o novo mandamento do amor.
+            ref: João 13
+          - titulo: Caminho, verdade e vida; o Consolador
+            texto: Promessa do Espírito e a videira verdadeira.
+            ref: João 14–16
+          - titulo: Oração sacerdotal
+            texto: Jesus ora por si, pelos discípulos e pela unidade dos crentes.
+            ref: João 17
+      - cap: Bloco 3 · Cap. 18–21
+        titulo: Cruz e ressurreição
+        itens:
+          - titulo: Prisão, julgamento e crucificação
+            texto: Jesus é entregue a Pilatos e morre, declarando que está consumado.
+            ref: João 18–19
+          - titulo: Maria Madalena e Tomé
+            texto: O Ressuscitado aparece à Madalena e depois a Tomé, que crê.
+            ref: João 20
+          - titulo: Restauração de Pedro
+            texto: À beira do lago, Jesus pergunta três vezes a Pedro se o ama.
+            ref: João 21
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Jesus
+        papel: jerusalem
+        funcao: O Verbo encarnado
+        texto: Revelado em sete sinais e declarações “Eu sou”.
+        ref: Jo 1–21
+      - nome: João Batista
+        papel: supporting
+        funcao: Testemunha
+        texto: Aponta Jesus como o Cordeiro de Deus.
+        ref: Jo 1:19-36
+      - nome: Nicodemos
+        papel: supporting
+        funcao: Fariseu e líder
+        texto: Procura Jesus à noite e depois o defende e o sepulta.
+        ref: Jo 3; 7:50-52; 19:39
+      - nome: Mulher samaritana
+        papel: supporting
+        funcao: Primeira evangelista
+        texto: Encontra Jesus junto ao poço e leva sua cidade a ele.
+        ref: Jo 4
+      - nome: Lázaro, Marta e Maria
+        papel: supporting
+        funcao: Amigos de Jesus em Betânia
+        texto: Lázaro é ressuscitado; Marta confessa Jesus como o Cristo.
+        ref: Jo 11
+      - nome: Tomé
+        papel: jerusalem
+        funcao: Discípulo
+        texto: Duvida da ressurreição até ver Jesus e o confessa como Senhor e Deus.
+        ref: Jo 20:24-29

@@ -1,0 +1,101 @@
+{#- Componentes reutilizáveis dos guias. Classes CSS em assets/style.css. -#}
+
+{% macro hero(kicker, titulo, lede, stats) -%}
+<header class="hero">
+  <div class="wrap-wide">
+    <span class="kicker">{{ kicker }}</span>
+    <h1>{{ titulo }}</h1>
+    <p class="lede">{{ lede }}</p>
+    <div class="stat-row">
+      {%- for s in stats %}
+      <div class="stat"><span class="n">{{ s.n }}</span><span class="l">{{ s.l }}</span></div>
+      {%- endfor %}
+    </div>
+  </div>
+</header>
+{%- endmacro %}
+
+{% macro cabecalho(tag, titulo) -%}
+    <div class="section-head">
+      <span class="tag">{{ tag }}</span>
+      <h2>{{ titulo }}</h2>
+    </div>
+{%- endmacro %}
+
+{% macro panorama(p) -%}
+    <div class="card-grid">
+      {%- for c in p.cards %}
+      <div class="info-card">
+        <h3>{{ c.titulo }}</h3>
+        <p>{{ c.texto }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+
+    <div class="thesis">
+      <p>{{ p.tese.texto }}</p>
+      <span class="ref">{{ p.tese.ref }}</span>
+    </div>
+
+    <div class="structure-row">
+      {%- for d in p.divisoes %}
+      <div class="seg p{{ loop.index }}">
+        <span class="cap">{{ d.cap }}</span>
+        <h4>{{ d.titulo }}</h4>
+        <p>{{ d.texto }}</p>
+      </div>
+      {%- endfor %}
+    </div>
+{%- endmacro %}
+
+{% macro esboco(s) -%}
+    <div class="timeline">
+      {%- for b in s.blocos %}
+      {%- set fase_bloco = "p" ~ loop.index %}
+      <div class="tl-phase"><span class="cap">{{ b.cap }}</span>{{ b.titulo }}</div>
+      {%- for i in b.itens %}
+      <div class="tl-item {{ i.fase or fase_bloco }}">
+        <h4>{{ i.titulo }}</h4>
+        <p>{{ i.texto }}</p>
+        <span class="ref">{{ i.ref }}</span>
+      </div>
+      {%- endfor %}
+      {%- endfor %}
+    </div>
+{%- endmacro %}
+
+{% macro viagens(s) -%}
+    {%- for v in s.viagens %}
+    <div class="journey-card j{{ loop.index }}">
+      <div class="journey-head">
+        <h3>{{ v.titulo }}</h3>
+        <span class="ref">{{ v.ref }}</span>
+      </div>
+      <div class="journey-body">
+        <div class="route">
+          {%- for parada in v.rota %}
+          <span class="stop">{{ parada }}</span>{% if not loop.last %}<span class="arrow">→</span>{% endif %}
+          {%- endfor %}
+        </div>
+        <ol class="stop-list">
+          {%- for p in v.paradas %}
+          <li>{% if p.local %}<strong>{{ p.local }}:</strong> {% endif %}{{ p.texto }} <span class="ref">{{ p.ref }}</span></li>
+          {%- endfor %}
+        </ol>
+      </div>
+    </div>
+    {%- endfor %}
+{%- endmacro %}
+
+{% macro pessoas(s) -%}
+    <div class="char-grid">
+      {%- for p in s.pessoas %}
+      <div class="char-card{% if p.papel %} role-{{ p.papel }}{% endif %}{% if p.destaque %} highlight{% endif %}">
+        <h4>{{ p.nome }}</h4>
+        <span class="role">{{ p.funcao }}</span>
+        <p>{{ p.texto }}</p>
+        <span class="ref">{{ p.ref }}</span>
+      </div>
+      {%- endfor %}
+    </div>
+{%- endmacro %}

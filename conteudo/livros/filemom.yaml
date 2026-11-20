@@ -1,0 +1,92 @@
+nome: Filemom
+kicker: Guia de estudo pessoal · Carta pessoal
+lede: 'A mais breve e pessoal das cartas de Paulo: um apelo por Onésimo, escravo fugitivo agora convertido, que deve ser recebido como irmão.'
+stats:
+  - n: '1'
+    l: capítulo
+  - n: ~60–62 d.C.
+    l: escrita na prisão
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Timóteo.
+    - titulo: Destinatário
+      texto: Filemom, cristão de Colossos, e a igreja em sua casa.
+    - titulo: Data e local
+      texto: Por volta de 60–62 d.C., escrita da prisão.
+    - titulo: Gênero
+      texto: Carta pessoal e persuasiva.
+    - titulo: Tema central
+      texto: Reconciliação e fraternidade acima das posições sociais.
+    - titulo: Ocasião
+      texto: Onésimo fugiu de Filemom e se converteu ao encontrar Paulo.
+  tese:
+    texto: Paulo sugere que Onésimo se afastou por um tempo para que Filemom o recebesse para sempre, não mais como escravo, mas como irmão amado.
+    ref: Filemom 15-16
+  divisoes:
+    - cap: Versículos 1–7
+      titulo: Saudação
+      texto: Gratidão pelo amor de Filemom.
+    - cap: Versículos 8–16
+      titulo: O apelo
+      texto: Paulo intercede por Onésimo.
+    - cap: Versículos 17–25
+      titulo: Compromisso
+      texto: Paulo assume a dívida e se despede.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · v. 1–7
+        titulo: Saudação
+        itens:
+          - titulo: Gratidão e oração
+            texto: Paulo elogia a fé e o amor de Filemom.
+            ref: Filemom 1-7
+      - cap: Bloco 2 · v. 8–16
+        titulo: O apelo
+        itens:
+          - titulo: Apelo por Onésimo
+            texto: Paulo apela, em amor, em favor de Onésimo, que lhe foi útil na prisão.
+            ref: Filemom 8-16
+      - cap: Bloco 3 · v. 17–25
+        titulo: Reconciliação
+        itens:
+          - titulo: Recebe-o como a mim
+            texto: Paulo se oferece para pagar qualquer prejuízo.
+            ref: Filemom 17-22
+          - titulo: Saudações finais
+            texto: Saudações de companheiros e bênção.
+            ref: Filemom 23-25
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Filemom
+        papel: supporting
+        funcao: Destinatário
+        texto: Líder cristão, em cuja casa se reunia a igreja.
+        ref: Fm 1-2,5-7
+      - nome: Onésimo
+        papel: supporting
+        funcao: Escravo convertido
+        texto: Torna-se irmão amado e útil a Paulo.
+        ref: Fm 10-16
+      - nome: Áfia e Arquipo
+        papel: supporting
+        funcao: Companheiros
+        texto: Saudados na carta.
+        ref: Fm 2
+      - nome: Epafras
+        papel: mission
+        funcao: Companheiro de prisão
+        texto: Envia saudações a Filemom.
+        ref: Fm 23

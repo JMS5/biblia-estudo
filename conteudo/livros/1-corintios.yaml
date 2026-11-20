@@ -1,0 +1,110 @@
+nome: 1 Coríntios
+kicker: Guia de estudo pessoal · Carta
+lede: Paulo responde a problemas práticos de uma igreja dividida e imatura, mostrando como o evangelho molda unidade, santidade, culto e esperança.
+stats:
+  - n: '16'
+    l: capítulos
+  - n: ~55 d.C.
+    l: escrita em Éfeso
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Sóstenes.
+    - titulo: Destinatário
+      texto: A igreja de Corinto, cidade grega rica, cosmopolita e moralmente complicada.
+    - titulo: Data e local
+      texto: Por volta de 55 d.C., escrita em Éfeso, durante a terceira viagem.
+    - titulo: Gênero
+      texto: Epístola pastoral, respondendo a relatos e a perguntas da igreja.
+    - titulo: Tema central
+      texto: Santidade, unidade e ordem sob o senhorio de Cristo.
+    - titulo: Ocasião
+      texto: Notícias de divisões (via Cloé) e uma carta com perguntas dos coríntios.
+  tese:
+    texto: 'Paulo abre o corpo da carta com um apelo à unidade: que todos concordem no que dizem e não haja divisões, mas perfeita união no mesmo pensamento.'
+    ref: 1 Coríntios 1:10
+  divisoes:
+    - cap: Cap. 1–4
+      titulo: Divisões
+      texto: Sabedoria humana versus a cruz de Cristo.
+    - cap: Cap. 5–11
+      titulo: Conduta e culto
+      texto: Imoralidade, casamento, idolatria e a ceia.
+    - cap: Cap. 12–16
+      titulo: Dons e ressurreição
+      texto: Dons, amor, ordem no culto, ressurreição e coleta.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–4
+        titulo: Divisões na igreja
+        itens:
+          - titulo: Partidos e a palavra da cruz
+            texto: A igreja se divide em torno de líderes; Paulo mostra que a cruz desmonta o orgulho humano.
+            ref: 1 Coríntios 1–3
+          - titulo: Servos e despenseiros
+            texto: Os apóstolos são servos de Cristo, não objetos de comparação.
+            ref: 1 Coríntios 4
+      - cap: Bloco 2 · Cap. 5–11
+        titulo: Problemas de conduta e culto
+        itens:
+          - titulo: Imoralidade e processos
+            texto: Paulo exige disciplina diante do pecado tolerado e critica litígios entre irmãos.
+            ref: 1 Coríntios 5–6
+          - titulo: Casamento e celibato
+            texto: Respostas às perguntas dos coríntios sobre relacionamentos.
+            ref: 1 Coríntios 7
+          - titulo: Carne sacrificada a ídolos
+            texto: Liberdade cristã limitada pelo amor ao irmão mais fraco.
+            ref: 1 Coríntios 8–10
+          - titulo: Ordem no culto e Ceia
+            texto: Orientações sobre o culto e a correção do abuso na Ceia do Senhor.
+            ref: 1 Coríntios 11
+      - cap: Bloco 3 · Cap. 12–16
+        titulo: Dons, amor e ressurreição
+        itens:
+          - titulo: Dons e um só corpo
+            texto: Diversos dons, uma só igreja, um só Espírito.
+            ref: 1 Coríntios 12
+          - titulo: O caminho do amor
+            texto: O amor é superior a todo dom.
+            ref: 1 Coríntios 13
+          - titulo: Ressurreição dos mortos
+            texto: A ressurreição de Cristo é o fundamento da fé e da esperança.
+            ref: 1 Coríntios 15
+          - titulo: Coleta e saudações
+            texto: Oferta para Jerusalém e planos de visita.
+            ref: 1 Coríntios 16
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Apolo
+        papel: supporting
+        funcao: Pregador de Alexandria
+        texto: Regou a igreja após Paulo; os coríntios o tomaram como bandeira de partido.
+        ref: 1 Co 1:12; 3:5-6
+      - nome: Cloé
+        papel: supporting
+        funcao: Fonte de notícias
+        texto: Seus familiares informam Paulo sobre as divisões.
+        ref: 1 Co 1:11
+      - nome: Estéfanas
+        papel: supporting
+        funcao: Primeiros frutos da Acaia
+        texto: Casa dedicada ao serviço dos santos.
+        ref: 1 Co 16:15-18
+      - nome: Timóteo
+        papel: mission
+        funcao: Colaborador de Paulo
+        texto: Enviado para lembrar os coríntios do caminho de Paulo.
+        ref: 1 Co 4:17; 16:10

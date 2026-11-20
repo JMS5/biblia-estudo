@@ -1,0 +1,22 @@
+[project]
+name = "panorama-biblico"
+version = "0.1.0"
+description = "Site estático pessoal de panorama e estudos bíblicos."
+readme = "CLAUDE.md"
+requires-python = ">=3.12"
+dependencies = [
+    "jinja2>=3.1.6",
+    "pyyaml>=6.0.3",
+]
+
+[project.scripts]
+serve = "panorama.server:main"
+check = "panorama.check:main"
+build = "panorama.build:main"
+
+[build-system]
+requires = ["uv_build>=0.10,<0.11"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "panorama"

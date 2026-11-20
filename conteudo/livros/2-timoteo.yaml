@@ -1,0 +1,98 @@
+nome: 2 Timóteo
+kicker: Guia de estudo pessoal · Carta pastoral
+lede: 'As últimas palavras de Paulo: preso e perto da morte, ele encoraja Timóteo a permanecer fiel, sofrer pelo evangelho e transmitir a verdade.'
+stats:
+  - n: '4'
+    l: capítulos
+  - n: ~64–67 d.C.
+    l: escrita em Roma
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo.
+    - titulo: Destinatário
+      texto: Timóteo, seu filho amado na fé.
+    - titulo: Data e local
+      texto: Por volta de 64–67 d.C., escrita da prisão em Roma.
+    - titulo: Gênero
+      texto: Epístola pastoral, de tom testamentário.
+    - titulo: Tema central
+      texto: Fidelidade ao evangelho mesmo no sofrimento.
+    - titulo: Ocasião
+      texto: Paulo se aproxima do fim e quer ver Timóteo.
+  tese:
+    texto: 'Perto do fim, Paulo olha para trás: combateu o bom combate, terminou a carreira e guardou a fé.'
+    ref: 2 Timóteo 4:7
+  divisoes:
+    - cap: Cap. 1
+      titulo: Não se envergonhar
+      texto: Reavivar o dom e guardar o evangelho.
+    - cap: Cap. 2
+      titulo: Soldado fiel
+      texto: Perseverar como soldado, atleta e lavrador.
+    - cap: Cap. 3–4
+      titulo: Escritura e despedida
+      texto: Fidelidade na Palavra e últimas palavras.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1
+        titulo: Reavivar o dom
+        itens:
+          - titulo: Não te envergonhes
+            texto: Deus não deu espírito de covardia, mas de poder, amor e domínio próprio.
+            ref: 2 Timóteo 1:6-14
+      - cap: Bloco 2 · Cap. 2
+        titulo: Perseverança
+        itens:
+          - titulo: Soldado, atleta e lavrador
+            texto: Três imagens da dedicação no ministério.
+            ref: 2 Timóteo 2:1-13
+          - titulo: Obreiro aprovado
+            texto: Manejar bem a palavra da verdade e fugir de discussões vãs.
+            ref: 2 Timóteo 2:14-26
+      - cap: Bloco 3 · Cap. 3–4
+        titulo: Palavra e despedida
+        itens:
+          - titulo: Últimos dias e Escritura inspirada
+            texto: Toda a Escritura é inspirada por Deus e útil para ensinar.
+            ref: 2 Timóteo 3
+          - titulo: Prega a palavra
+            texto: Último encargo a Timóteo e testemunho final de Paulo.
+            ref: 2 Timóteo 4:1-8
+          - titulo: Pedidos e saudações
+            texto: Paulo pede que Timóteo venha e relata abandonos e fidelidades.
+            ref: 2 Timóteo 4:9-22
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Timóteo
+        papel: mission
+        funcao: Herdeiro espiritual de Paulo
+        texto: Filho na fé, criado por Loide e Eunice.
+        ref: 2 Tm 1:2-5
+      - nome: Onesíforo
+        papel: supporting
+        funcao: Amigo fiel
+        texto: Visitou Paulo na prisão sem se envergonhar.
+        ref: 2 Tm 1:16-18
+      - nome: Demas
+        papel: antagonist
+        funcao: Desertor
+        texto: Abandonou Paulo por amor ao presente século.
+        ref: 2 Tm 4:10
+      - nome: Lucas e Marcos
+        papel: supporting
+        funcao: Companheiros
+        texto: Lucas está com Paulo; Marcos é útil para o ministério.
+        ref: 2 Tm 4:11

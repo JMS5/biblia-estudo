@@ -1,0 +1,105 @@
+nome: 2 Coríntios
+kicker: Guia de estudo pessoal · Carta
+lede: 'A carta mais pessoal de Paulo: consolação no sofrimento, ministério da reconciliação e defesa de seu apostolado diante de opositores.'
+stats:
+  - n: '13'
+    l: capítulos
+  - n: ~56 d.C.
+    l: escrita na Macedônia
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Timóteo.
+    - titulo: Destinatário
+      texto: A igreja de Corinto e os cristãos da Acaia.
+    - titulo: Data e local
+      texto: Por volta de 56 d.C., provavelmente escrita na Macedônia.
+    - titulo: Gênero
+      texto: Epístola pastoral e apologética, de tom muito pessoal.
+    - titulo: Tema central
+      texto: Poder de Deus manifestado na fraqueza do ministério.
+    - titulo: Ocasião
+      texto: Relações tensas com Corinto, relatos de Tito e a chegada de opositores.
+  tese:
+    texto: Diante do espinho que o afligia, Paulo ouve do Senhor que sua graça basta, pois o poder se aperfeiçoa na fraqueza.
+    ref: 2 Coríntios 12:9
+  divisoes:
+    - cap: Cap. 1–7
+      titulo: Ministério e reconciliação
+      texto: Consolação, nova aliança e reconciliação.
+    - cap: Cap. 8–9
+      titulo: A oferta
+      texto: Generosidade para os pobres de Jerusalém.
+    - cap: Cap. 10–13
+      titulo: Defesa apostólica
+      texto: Resposta aos opositores e advertências finais.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–7
+        titulo: Consolação e ministério
+        itens:
+          - titulo: O Deus de toda consolação
+            texto: Paulo vê no sofrimento um meio de consolar outros.
+            ref: 2 Coríntios 1:3-11
+          - titulo: Ministério da nova aliança
+            texto: Ministros do Espírito, e não da letra.
+            ref: 2 Coríntios 3
+          - titulo: Tesouro em vasos de barro
+            texto: Fragilidade humana que evidencia o poder de Deus.
+            ref: 2 Coríntios 4:7-18
+          - titulo: Ministério da reconciliação
+            texto: Em Cristo, Deus reconcilia o mundo consigo.
+            ref: 2 Coríntios 5:11-21
+          - titulo: Tristeza segundo Deus
+            texto: O arrependimento que leva à vida; consolo com a chegada de Tito.
+            ref: 2 Coríntios 7:5-16
+      - cap: Bloco 2 · Cap. 8–9
+        titulo: Generosidade
+        itens:
+          - titulo: A oferta para Jerusalém
+            texto: A generosidade das igrejas da Macedônia é modelo; Deus ama quem dá com alegria.
+            ref: 2 Coríntios 8–9
+      - cap: Bloco 3 · Cap. 10–13
+        titulo: Defesa do apostolado
+        itens:
+          - titulo: Falsos apóstolos
+            texto: Paulo confronta os “super-apóstolos” que o desacreditavam.
+            ref: 2 Coríntios 10–11
+          - titulo: Sofrimentos de Paulo
+            texto: Em vez de títulos, Paulo lista seus sofrimentos como credenciais.
+            ref: 2 Coríntios 11:21-33
+          - titulo: O espinho na carne
+            texto: A graça de Cristo basta na fraqueza.
+            ref: 2 Coríntios 12:1-10
+          - titulo: Exortações finais
+            texto: Convite a examinar a si mesmos e despedida.
+            ref: 2 Coríntios 13
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Tito
+        papel: mission
+        funcao: Colaborador de Paulo
+        texto: Leva notícias de Corinto e organiza a coleta.
+        ref: 2 Co 7:6-7; 8:16-24
+      - nome: Timóteo
+        papel: mission
+        funcao: Co-remetente
+        texto: Acompanha Paulo na carta.
+        ref: 2 Co 1:1
+      - nome: “Super-apóstolos”
+        papel: antagonist
+        funcao: Opositores em Corinto
+        texto: Ministros itinerantes que desprezavam a autoridade de Paulo.
+        ref: 2 Co 11:4-5,13

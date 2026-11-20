@@ -1,0 +1,107 @@
+nome: Gálatas
+kicker: Guia de estudo pessoal · Carta
+lede: 'A carta da liberdade cristã: a justificação vem pela fé em Cristo, e não pelas obras da lei; qualquer outro evangelho é descartado.'
+stats:
+  - n: '6'
+    l: capítulos
+  - n: ~48–55 d.C.
+    l: data debatida
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo.
+    - titulo: Destinatário
+      texto: As igrejas da Galácia, na Ásia Menor.
+    - titulo: Data e local
+      texto: Entre os anos 48 e 55 d.C., conforme a hipótese sobre a região destinatária.
+    - titulo: Gênero
+      texto: Epístola polêmica e doutrinária, de tom firme.
+    - titulo: Tema central
+      texto: Justificação pela fé e liberdade no Espírito.
+    - titulo: Ocasião
+      texto: Pregadores exigiam circuncisão e lei dos gentios convertidos.
+  tese:
+    texto: 'Paulo resume o ponto central: o ser humano não é justificado pelas obras da lei, mas pela fé em Jesus Cristo.'
+    ref: Gálatas 2:16
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Autoridade do evangelho
+      texto: Paulo defende seu apostolado e a mensagem recebida.
+    - cap: Cap. 3–4
+      titulo: Promessa e lei
+      texto: Abraão, a lei e a filiação em Cristo.
+    - cap: Cap. 5–6
+      titulo: Liberdade e vida no Espírito
+      texto: Amor, fruto do Espírito e uns aos outros.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–2
+        titulo: Defesa do evangelho
+        itens:
+          - titulo: Não há outro evangelho
+            texto: Paulo se espanta que tão cedo se afastem da graça.
+            ref: Gálatas 1:6-10
+          - titulo: Chamado e encontros com apóstolos
+            texto: Paulo recebeu o evangelho por revelação de Cristo.
+            ref: Gálatas 1:11–2:10
+          - titulo: Confronto com Pedro
+            texto: Em Antioquia, Paulo repreende Pedro por se afastar dos gentios.
+            ref: Gálatas 2:11-21
+      - cap: Bloco 2 · Cap. 3–4
+        titulo: Fé, promessa e lei
+        itens:
+          - titulo: Abraão e a promessa
+            texto: Os que são da fé são filhos de Abraão.
+            ref: Gálatas 3
+          - titulo: Filhos e herdeiros
+            texto: Em Cristo, deixamos de ser escravos e somos filhos.
+            ref: Gálatas 4:1-7
+          - titulo: Sara e Hagar
+            texto: Alegoria sobre escravidão e liberdade.
+            ref: Gálatas 4:21-31
+      - cap: Bloco 3 · Cap. 5–6
+        titulo: Liberdade no Espírito
+        itens:
+          - titulo: Permanecei firmes na liberdade
+            texto: A circuncisão nada acrescenta; a fé opera pelo amor.
+            ref: Gálatas 5:1-15
+          - titulo: Carne e Espírito; fruto do Espírito
+            texto: O caráter que o Espírito produz.
+            ref: Gálatas 5:16-26
+          - titulo: Carregar fardos e semear
+            texto: Ajuda mútua e colheita do que se semeia.
+            ref: Gálatas 6
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Pedro (Cefas)
+        papel: jerusalem
+        funcao: Apóstolo
+        texto: Come com os gentios até que a pressão o faz recuar; Paulo o confronta.
+        ref: Gl 2:11-14
+      - nome: Barnabé
+        papel: mission
+        funcao: Companheiro de Paulo
+        texto: Também é arrastado pela hipocrisia em Antioquia.
+        ref: Gl 2:13
+      - nome: Tito
+        papel: mission
+        funcao: Gentio não circuncidado
+        texto: Exemplo de que gentios não precisavam ser circuncidados.
+        ref: Gl 2:1-3
+      - nome: Os agitadores
+        papel: antagonist
+        funcao: Mestres da circuncisão
+        texto: Pregam “outro evangelho” e perturbam as igrejas.
+        ref: Gl 1:7; 5:7-12

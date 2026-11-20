@@ -1,0 +1,96 @@
+# Catálogo da biblioteca: os 66 livros do cânon protestante (39 AT + 27 NT).
+# Não renomear nem reordenar. Um livro aparece como disponível quando existe
+# o arquivo conteudo/livros/<slug>.yaml correspondente.
+
+- id: at
+  nome: Antigo Testamento
+  categorias:
+    - nome: Pentateuco
+      livros:
+        - {nome: Gênesis, slug: genesis}
+        - {nome: Êxodo, slug: exodo}
+        - {nome: Levítico, slug: levitico}
+        - {nome: Números, slug: numeros}
+        - {nome: Deuteronômio, slug: deuteronomio}
+    - nome: Históricos
+      livros:
+        - {nome: Josué, slug: josue}
+        - {nome: Juízes, slug: juizes}
+        - {nome: Rute, slug: rute}
+        - {nome: 1 Samuel, slug: 1-samuel}
+        - {nome: 2 Samuel, slug: 2-samuel}
+        - {nome: 1 Reis, slug: 1-reis}
+        - {nome: 2 Reis, slug: 2-reis}
+        - {nome: 1 Crônicas, slug: 1-cronicas}
+        - {nome: 2 Crônicas, slug: 2-cronicas}
+        - {nome: Esdras, slug: esdras}
+        - {nome: Neemias, slug: neemias}
+        - {nome: Ester, slug: ester}
+    - nome: Poéticos e Sapienciais
+      livros:
+        - {nome: Jó, slug: jo}
+        - {nome: Salmos, slug: salmos}
+        - {nome: Provérbios, slug: proverbios}
+        - {nome: Eclesiastes, slug: eclesiastes}
+        - {nome: Cantares de Salomão, slug: cantares-de-salomao}
+    - nome: Profetas Maiores
+      livros:
+        - {nome: Isaías, slug: isaias}
+        - {nome: Jeremias, slug: jeremias}
+        - {nome: Lamentações, slug: lamentacoes}
+        - {nome: Ezequiel, slug: ezequiel}
+        - {nome: Daniel, slug: daniel}
+    - nome: Profetas Menores
+      livros:
+        - {nome: Oséias, slug: oseias}
+        - {nome: Joel, slug: joel}
+        - {nome: Amós, slug: amos}
+        - {nome: Obadias, slug: obadias}
+        - {nome: Jonas, slug: jonas}
+        - {nome: Miquéias, slug: miqueias}
+        - {nome: Naum, slug: naum}
+        - {nome: Habacuque, slug: habacuque}
+        - {nome: Sofonias, slug: sofonias}
+        - {nome: Ageu, slug: ageu}
+        - {nome: Zacarias, slug: zacarias}
+        - {nome: Malaquias, slug: malaquias}
+- id: nt
+  nome: Novo Testamento
+  categorias:
+    - nome: Evangelhos
+      livros:
+        - {nome: Mateus, slug: mateus}
+        - {nome: Marcos, slug: marcos}
+        - {nome: Lucas, slug: lucas}
+        - {nome: João, slug: joao}
+    - nome: Histórico
+      livros:
+        - {nome: Atos dos Apóstolos, slug: atos-apostolos}
+    - nome: Cartas de Paulo
+      livros:
+        - {nome: Romanos, slug: romanos}
+        - {nome: 1 Coríntios, slug: 1-corintios}
+        - {nome: 2 Coríntios, slug: 2-corintios}
+        - {nome: Gálatas, slug: galatas}
+        - {nome: Efésios, slug: efesios}
+        - {nome: Filipenses, slug: filipenses}
+        - {nome: Colossenses, slug: colossenses}
+        - {nome: 1 Tessalonicenses, slug: 1-tessalonicenses}
+        - {nome: 2 Tessalonicenses, slug: 2-tessalonicenses}
+        - {nome: 1 Timóteo, slug: 1-timoteo}
+        - {nome: 2 Timóteo, slug: 2-timoteo}
+        - {nome: Tito, slug: tito}
+        - {nome: Filemom, slug: filemom}
+    - nome: Cartas Gerais
+      livros:
+        - {nome: Hebreus, slug: hebreus}
+        - {nome: Tiago, slug: tiago}
+        - {nome: 1 Pedro, slug: 1-pedro}
+        - {nome: 2 Pedro, slug: 2-pedro}
+        - {nome: 1 João, slug: 1-joao}
+        - {nome: 2 João, slug: 2-joao}
+        - {nome: 3 João, slug: 3-joao}
+        - {nome: Judas, slug: judas}
+    - nome: Apocalíptico
+      livros:
+        - {nome: Apocalipse, slug: apocalipse}

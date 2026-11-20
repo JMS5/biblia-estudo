@@ -1,0 +1,356 @@
+nome: Atos dos Apóstolos
+kicker: Guia de estudo pessoal
+lede: Da pequena comunidade reunida numa sala em Jerusalém à pregação livre no coração do Império, em Roma — a narrativa de como o evangelho atravessou fronteiras étnicas, geográficas e culturais em cerca de trinta anos, impulsionado pelo Espírito Santo.
+stats:
+  - n: '28'
+    l: capítulos
+  - n: ~30 anos
+    l: 30–62 d.C. aprox.
+  - n: 3 + 1
+    l: viagens de Paulo
+  - n: Lucas
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Lucas, médico e companheiro de viagem de Paulo, também autor do terceiro evangelho. Atos é a continuação direta desse relato (At 1:1).
+    - titulo: Destinatário
+      texto: Teófilo, o mesmo a quem o Evangelho de Lucas foi dedicado — possivelmente um oficial romano ou patrono da obra (At 1:1; Lc 1:3).
+    - titulo: Data provável
+      texto: Entre o início dos anos 60 e o fim do século I d.C. O livro termina sem relatar a morte de Paulo nem a destruição do templo (70 d.C.), o que leva parte dos estudiosos a datá-lo antes desses eventos.
+    - titulo: Gênero
+      texto: 'Narrativa histórica: relata cerca de três décadas da igreja primitiva, do nascimento em Jerusalém à chegada do evangelho a Roma.'
+    - titulo: Tema central
+      texto: A obra do Espírito Santo espalhando a mensagem de Jesus para além de Israel, derrubando barreiras entre judeus e gentios.
+    - titulo: Protagonistas
+      texto: Pedro domina a primeira metade (caps. 1–12); Paulo, a segunda (caps. 13–28) — um livro em duas metades com o mesmo Espírito agindo.
+  tese:
+    texto: 'O livro é organizado em torno de um roteiro anunciado pelo próprio Jesus antes de subir aos céus: os discípulos seriam suas testemunhas em Jerusalém, depois em toda a Judeia e Samaria, e por fim até os confins da terra.'
+    ref: Atos 1:8
+  divisoes:
+    - cap: Capítulos 1–7
+      titulo: Jerusalém
+      texto: Nascimento da igreja, vida em comum, primeiras perseguições internas ao judaísmo.
+    - cap: Capítulos 8–12
+      titulo: Judeia, Samaria e além
+      texto: Dispersão pela perseguição, conversão de Saulo, primeiros gentios recebidos na igreja.
+    - cap: Capítulos 13–28
+      titulo: Até os confins da terra
+      texto: Viagens missionárias de Paulo pelo Mediterrâneo até a capital do império, Roma.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Fase 1 · Jerusalém
+        titulo: A igreja nasce
+        itens:
+          - titulo: Ascensão de Jesus e a promessa do Espírito
+            texto: Jesus ordena que os discípulos esperem em Jerusalém e anuncia o roteiro missionário do livro.
+            ref: Atos 1:1-11
+          - titulo: Matias substitui Judas
+            texto: O grupo dos doze é restaurado antes do grande evento de Pentecostes.
+            ref: Atos 1:15-26
+          - titulo: Pentecostes
+            texto: O Espírito Santo desce sobre os discípulos; Pedro prega e cerca de três mil pessoas se convertem — marco do nascimento da igreja.
+            ref: Atos 2
+          - titulo: Vida da comunidade e cura do coxo
+            texto: Os crentes partilham bens e vivem em comunhão; Pedro e João curam um mendigo coxo no templo, gerando a primeira prisão dos apóstolos.
+            ref: Atos 2:42-47; 3; 4:1-22
+          - titulo: Ananias e Safira
+            texto: Um casal mente sobre uma doação à igreja e morre subitamente — episódio que causa grande temor na comunidade.
+            ref: Atos 5:1-11
+          - titulo: Escolha dos sete
+            texto: Para cuidar da distribuição diária às viúvas, a igreja escolhe sete homens, entre eles Estêvão e Filipe — o embrião do diaconato.
+            ref: Atos 6:1-7
+          - titulo: Martírio de Estêvão
+            texto: Estêvão discursa perante o Sinédrio e é apedrejado — o primeiro mártir cristão. Um jovem chamado Saulo aprova sua morte.
+            ref: Atos 6:8–7:60; 8:1
+      - cap: Fase 2 · Judeia, Samaria e os primeiros gentios
+        titulo: A dispersão abre caminho
+        itens:
+          - titulo: Grande perseguição e dispersão
+            texto: A morte de Estêvão desencadeia perseguição em Jerusalém; os crentes se espalham e levam o evangelho consigo — a perseguição vira motor de expansão.
+            ref: Atos 8:1-3
+          - titulo: Filipe em Samaria e o eunuco etíope
+            texto: Filipe evangeliza os samaritanos (incluindo o episódio de Simão, o mago) e depois, no deserto, batiza um oficial etíope.
+            ref: Atos 8:4-40
+          - titulo: Conversão de Saulo
+            texto: No caminho de Damasco, Saulo é confrontado por Jesus, fica cego e é curado e batizado por Ananias — o maior perseguidor torna-se pregador.
+            ref: Atos 9:1-19
+          - titulo: Saulo em Damasco e Jerusalém
+            texto: Foge de Damasco descido num cesto pelo muro; em Jerusalém, é apresentado aos apóstolos por Barnabé, que garante sua sinceridade.
+            ref: Atos 9:20-30
+          - titulo: Milagres de Pedro em Lida e Jope
+            texto: Pedro cura Enéias e ressuscita Tabita (Dorcas), preparando o terreno para o próximo passo decisivo.
+            ref: Atos 9:32-43
+          - titulo: Conversão de Cornélio
+            texto: Um centurião romano em Cesareia recebe o Espírito Santo antes mesmo do batismo — a igreja entende que o evangelho é também para os gentios.
+            ref: Atos 10; 11:1-18
+          - titulo: Igreja de Antioquia
+            texto: Dispersos pela perseguição, alguns pregam a gregos em Antioquia; ali, pela primeira vez, os discípulos são chamados cristãos. Barnabé busca Saulo em Tarso.
+            ref: Atos 11:19-26
+          - titulo: Perseguição de Herodes Agripa I
+            texto: Tiago, irmão de João, é morto — primeiro apóstolo mártir. Pedro é preso e libertado por um anjo.
+            ref: Atos 12
+      - cap: Fase 3 · Até os confins da terra
+        titulo: Paulo leva o evangelho ao mundo gentio
+        itens:
+          - titulo: Antioquia envia Barnabé e Saulo
+            texto: O Espírito Santo separa os dois para a obra missionária — início da primeira viagem (detalhada na seção de viagens, abaixo).
+            ref: Atos 13:1-3
+          - titulo: Concílio de Jerusalém
+            texto: Diante do debate sobre exigir a circuncisão dos gentios convertidos, os líderes decidem não impor a lei mosaica a eles — decisão que consolida a identidade da igreja gentílica.
+            ref: Atos 15:1-35
+          - titulo: Segunda e terceira viagens, prisão e viagem a Roma
+            texto: Paulo percorre a Ásia Menor e a Grécia, é preso em Jerusalém, julgado por três autoridades romanas e finalmente enviado a Roma, onde o livro termina com ele pregando livremente, mesmo preso.
+            ref: Atos 15:36–28:31
+  - id: viagens
+    nav: Viagens missionárias
+    tag: Parte 3
+    titulo: As viagens de Paulo
+    tipo: viagens
+    viagens:
+      - titulo: Primeira viagem missionária
+        ref: Atos 13:1 – 14:28
+        rota:
+          - Antioquia da Síria
+          - Chipre
+          - Perge
+          - Antioquia da Pisídia
+          - Icônio
+          - Listra
+          - Derbe
+          - retorno a Antioquia
+        paradas:
+          - local: Chipre
+            texto: confronto com o mago Elimas e conversão do procônsul Sérgio Paulo.
+            ref: At 13:4-12
+          - local: Perge
+            texto: João Marcos abandona a equipe e volta a Jerusalém.
+            ref: At 13:13
+          - local: Antioquia da Pisídia
+            texto: pregação na sinagoga é rejeitada pelos judeus; Paulo e Barnabé se voltam aos gentios.
+            ref: At 13:14-52
+          - local: Listra
+            texto: cura de um coxo, a dupla é confundida com deuses gregos, depois Paulo é apedrejado e dado como morto.
+            ref: At 14:8-20
+          - local: Retorno
+            texto: revisitam as cidades fundadas, confirmando os discípulos, antes de voltar por mar a Antioquia.
+            ref: At 14:21-28
+      - titulo: Segunda viagem missionária
+        ref: Atos 15:36 – 18:22
+        rota:
+          - Antioquia
+          - Derbe/Listra
+          - Trôade
+          - Filipos
+          - Tessalônica
+          - Bereia
+          - Atenas
+          - Corinto
+          - Éfeso
+          - Antioquia
+        paradas:
+          - texto: Paulo escolhe Silas após romper com Barnabé por causa de João Marcos; Timóteo se junta em Listra.
+            ref: At 15:36-41; 16:1-3
+          - local: Trôade
+            texto: visão do "homem macedônio" pedindo ajuda — vira o rumo da viagem para a Europa.
+            ref: At 16:6-10
+          - local: Filipos
+            texto: conversão de Lídia, expulsão de um espírito de adivinhação, Paulo e Silas presos e libertados por um terremoto, conversão do carcereiro.
+            ref: At 16:11-40
+          - local: Tessalônica e Bereia
+            texto: pregação gera tumulto numa cidade e exame cuidadoso das Escrituras na outra.
+            ref: At 17:1-15
+          - local: Atenas
+            texto: discurso de Paulo no Areópago sobre o "Deus desconhecido".
+            ref: At 17:16-34
+          - local: Corinto
+            texto: permanece 18 meses, trabalha com Priscila e Áquila, é levado a julgamento perante o procônsul Gálio.
+            ref: At 18:1-17
+      - titulo: Terceira viagem missionária
+        ref: Atos 18:23 – 21:16
+        rota:
+          - Antioquia
+          - Galácia/Frígia
+          - Éfeso
+          - Macedônia/Grécia
+          - Trôade
+          - Mileto
+          - Tiro
+          - Cesareia
+          - Jerusalém
+        paradas:
+          - local: Éfeso (cerca de 3 anos)
+            texto: Apolo é instruído com mais precisão por Priscila e Áquila; discípulos de João Batista são rebatizados; milagres extraordinários; tumulto liderado pelos ourives da deusa Ártemis (Diana).
+            ref: At 18:24–19:41
+          - local: Trôade
+            texto: durante uma pregação longa e noturna, o jovem Êutico adormece, cai da janela do terceiro andar e é dado como morto — Paulo o ressuscita.
+            ref: At 20:7-12
+          - local: Mileto
+            texto: discurso de despedida, emocionado, aos presbíteros de Éfeso, com aviso sobre perigos futuros.
+            ref: At 20:17-38
+          - local: Cesareia
+            texto: o profeta Ágabo anuncia que Paulo será preso em Jerusalém.
+            ref: At 21:10-14
+      - titulo: Prisão, julgamentos e viagem a Roma
+        ref: Atos 21:27 – 28:31
+        rota:
+          - Jerusalém
+          - Cesareia
+          - naufrágio em Malta
+          - Roma
+        paradas:
+          - local: Jerusalém
+            texto: tumulto no templo, Paulo é preso pelos romanos e se defende diante da multidão e do Sinédrio.
+            ref: At 21:27–23:11
+          - local: Cesareia
+            texto: julgado por dois governadores, Félix e Festo, e depois pelo rei Agripa II; apela à sua cidadania romana e a César.
+            ref: At 24–26
+          - local: Naufrágio em Malta
+            texto: tempestade destrói o navio; na ilha, Paulo sobrevive à picada de uma cobra e cura o pai de Públio.
+            ref: At 27–28:10
+          - local: Roma
+            texto: chega à capital do império e passa dois anos em prisão domiciliar, pregando livremente — o livro termina em aberto, com o evangelho já "sem impedimento" no coração do mundo conhecido.
+            ref: At 28:11-31
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Pedro
+        papel: jerusalem
+        funcao: Apóstolo, líder em Jerusalém
+        texto: Prega em Pentecostes, realiza os primeiros milagres, é preso e libertado por um anjo, e abre a porta do evangelho aos gentios ao visitar Cornélio.
+        ref: At 2; 3–4; 10; 12
+      - nome: João
+        papel: jerusalem
+        funcao: Apóstolo, companheiro de Pedro
+        texto: Acompanha Pedro na cura do coxo e nas prisões iniciais diante do Sinédrio.
+        ref: At 3–4
+      - nome: Tiago, filho de Zebedeu
+        papel: jerusalem
+        funcao: Apóstolo, irmão de João
+        texto: Primeiro apóstolo martirizado no livro, morto à espada por ordem de Herodes Agripa I.
+        ref: At 12:2
+      - nome: Tiago, irmão do Senhor
+        papel: jerusalem
+        funcao: Líder da igreja de Jerusalém
+        texto: Preside o Concílio de Jerusalém e propõe a decisão sobre os gentios convertidos.
+        ref: At 15:13-21
+      - nome: Estêvão
+        papel: jerusalem
+        funcao: Um dos sete diáconos
+        texto: Cheio do Espírito Santo, faz um longo discurso perante o Sinédrio e se torna o primeiro mártir cristão, apedrejado enquanto Saulo observa e aprova.
+        ref: At 6–7
+      - nome: Filipe, o evangelista
+        papel: jerusalem
+        funcao: Um dos sete diáconos
+        texto: Leva o evangelho à Samaria e, num encontro no deserto, batiza um oficial etíope.
+        ref: At 8:4-40
+      - nome: Ananias e Safira
+        papel: supporting
+        funcao: Casal da comunidade de Jerusalém
+        texto: Vendem uma propriedade, mentem sobre o valor doado à igreja e morrem subitamente ao serem confrontados por Pedro.
+        ref: At 5:1-11
+      - nome: Gamaliel
+        papel: supporting
+        funcao: Mestre fariseu no Sinédrio
+        texto: Aconselha cautela ao julgar os apóstolos, sugerindo esperar para ver se a obra vem de Deus. Tradicionalmente identificado como o mestre de Saulo antes de sua conversão.
+        ref: At 5:34-39
+      - nome: Simão, o mago
+        papel: antagonist
+        funcao: Feiticeiro samaritano
+        texto: Converte-se sob a pregação de Filipe, mas depois tenta comprar de Pedro o poder de transmitir o Espírito Santo — origem do termo "simonia".
+        ref: At 8:9-24
+      - nome: Ananias de Damasco
+        papel: jerusalem
+        funcao: Discípulo em Damasco
+        texto: Recebe a difícil missão de visitar Saulo, o perseguidor; devolve-lhe a visão e o batiza.
+        ref: At 9:10-19
+      - nome: Saulo / Paulo de Tarso
+        papel: mission
+        funcao: De perseguidor a missionário
+        texto: Convertido no caminho de Damasco, torna-se o grande missionário aos gentios e protagonista da segunda metade do livro, percorrendo o Mediterrâneo até Roma.
+        ref: At 9; 13–28
+      - nome: Barnabé
+        papel: mission
+        funcao: '"Filho da consolação"'
+        texto: Apresenta Saulo aos apóstolos, ajuda a organizar a igreja de Antioquia e acompanha Paulo na primeira viagem missionária; depois rompem por causa de João Marcos.
+        ref: At 4:36-37; 9:27; 11:22-26; 13–15
+      - nome: João Marcos
+        papel: supporting
+        funcao: Jovem auxiliar
+        texto: Acompanha Paulo e Barnabé na primeira viagem, mas abandona a missão em Perge — episódio que mais tarde causa a separação entre os dois missionários.
+        ref: At 13:13; 15:36-39
+      - nome: Silas
+        papel: mission
+        funcao: Companheiro de Paulo
+        texto: Substitui Barnabé na segunda viagem; é preso e libertado ao lado de Paulo em Filipos.
+        ref: At 15:40; 16:19-40
+      - nome: Timóteo
+        papel: mission
+        funcao: Jovem discípulo de Listra
+        texto: Junta-se a Paulo na segunda viagem missionária e passa a ser um de seus colaboradores mais próximos.
+        ref: At 16:1-3
+      - nome: Lídia
+        papel: supporting
+        funcao: Vendedora de púrpura em Filipos
+        texto: Primeira convertida registrada em solo europeu; abre sua casa para receber a igreja recém-formada.
+        ref: At 16:14-15
+      - nome: Priscila e Áquila
+        papel: supporting
+        funcao: Casal de tecelões de tendas
+        texto: Colaboradores próximos de Paulo em Corinto e Éfeso; instruem Apolo com mais precisão sobre o Caminho.
+        ref: At 18:2-3, 18-19, 24-26
+      - nome: Apolo
+        papel: supporting
+        funcao: Pregador eloquente de Alexandria
+        texto: Conhecia apenas o batismo de João até ser instruído por Priscila e Áquila; segue depois pregando com poder em Corinto.
+        ref: At 18:24-28
+      - nome: Cornélio
+        papel: supporting
+        funcao: Centurião romano em Cesareia
+        texto: Primeiro gentio claramente convertido no livro; recebe o Espírito Santo antes mesmo do batismo, num divisor de águas para a igreja.
+        ref: At 10
+      - nome: Elimas (Barjesus)
+        papel: antagonist
+        funcao: Mago em Chipre
+        texto: Opõe-se a Paulo e Barnabé diante do procônsul e é temporariamente cegado.
+        ref: At 13:6-12
+      - nome: Sérgio Paulo
+        papel: supporting
+        funcao: Procônsul romano de Chipre
+        texto: Crê ao testemunhar o milagre contra o mago Elimas.
+        ref: At 13:12
+      - nome: Êutico
+        papel: supporting
+        funcao: Jovem em Trôade
+        texto: Durante uma pregação longa e noturna de Paulo, adormece sentado numa janela do terceiro andar, cai e é dado como morto — Paulo desce, o abraça e ele é ressuscitado, e a reunião continua até o amanhecer.
+        ref: At 20:7-12
+        destaque: true
+      - nome: Félix
+        papel: antagonist
+        funcao: Governador romano
+        texto: Julga Paulo em Cesareia e o mantém preso por dois anos, em parte à espera de suborno.
+        ref: At 24
+      - nome: Festo
+        papel: antagonist
+        funcao: Sucessor de Félix
+        texto: Perante ele, Paulo apela à sua cidadania romana e pede para ser julgado por César.
+        ref: At 25
+      - nome: Rei Agripa II e Berenice
+        papel: supporting
+        funcao: Realeza judaica
+        texto: Ouvem a defesa final de Paulo em Cesareia, antes de sua viagem a Roma.
+        ref: At 25–26
+      - nome: Públio
+        papel: supporting
+        funcao: Principal da ilha de Malta
+        texto: Hospeda Paulo após o naufrágio; seu pai é curado por Paulo, gerando novos milagres na ilha.
+        ref: At 28:7-10
+rodape: Material de estudo para revisão pessoal do livro de Atos dos Apóstolos. Os eventos foram narrados com as próprias palavras deste guia — para o texto exato, consulte sua Bíblia na referência indicada em cada item.

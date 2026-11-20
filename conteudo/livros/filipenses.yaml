@@ -1,0 +1,101 @@
+nome: Filipenses
+kicker: Guia de estudo pessoal · Carta
+lede: 'A carta da alegria: escrita da prisão a uma igreja querida, mostra que Cristo basta em qualquer circunstância e chama à humildade e à unidade.'
+stats:
+  - n: '4'
+    l: capítulos
+  - n: ~60–62 d.C.
+    l: escrita na prisão
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Timóteo.
+    - titulo: Destinatário
+      texto: A igreja de Filipos, primeira fundada por Paulo na Europa (At 16).
+    - titulo: Data e local
+      texto: Por volta de 60–62 d.C., durante a prisão, provavelmente em Roma.
+    - titulo: Gênero
+      texto: Epístola pessoal e pastoral, de tom afetuoso.
+    - titulo: Tema central
+      texto: Alegria e unidade centradas em Cristo.
+    - titulo: Ocasião
+      texto: Agradecer a oferta enviada por Epafrodito e exortar à unidade.
+  tese:
+    texto: 'Paulo expressa o que move sua vida: para ele, viver é Cristo e morrer é lucro.'
+    ref: Filipenses 1:21
+  divisoes:
+    - cap: Cap. 1
+      titulo: Paulo na prisão
+      texto: Gratidão e o avanço do evangelho apesar das correntes.
+    - cap: Cap. 2
+      titulo: Humildade como Cristo
+      texto: O exemplo de Cristo e de seus colaboradores.
+    - cap: Cap. 3–4
+      titulo: Conhecer Cristo
+      texto: Exortações finais e agradecimento.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1
+        titulo: Gratidão e firmeza
+        itens:
+          - titulo: Gratidão e oração
+            texto: Paulo agradece pela parceria dos filipenses no evangelho.
+            ref: Filipenses 1:3-11
+          - titulo: Viver é Cristo
+            texto: A prisão serviu ao evangelho; Paulo exorta a viver de modo digno.
+            ref: Filipenses 1:12-30
+      - cap: Bloco 2 · Cap. 2
+        titulo: Humildade
+        itens:
+          - titulo: O hino de Cristo
+            texto: Cristo se humilhou até a cruz e foi exaltado por Deus.
+            ref: Filipenses 2:5-11
+          - titulo: Timóteo e Epafrodito
+            texto: Dois colaboradores exemplares enviados à igreja.
+            ref: Filipenses 2:19-30
+      - cap: Bloco 3 · Cap. 3–4
+        titulo: Prosseguir e alegrar-se
+        itens:
+          - titulo: Tudo é perda diante de Cristo
+            texto: Paulo abre mão de seus méritos para conhecer a Cristo.
+            ref: Filipenses 3:1-14
+          - titulo: Alegrai-vos no Senhor
+            texto: Exortação à alegria, à oração e a pensar no que é bom.
+            ref: Filipenses 4:4-9
+          - titulo: Contentamento e oferta
+            texto: Paulo aprendeu a viver contente e agradece o auxílio.
+            ref: Filipenses 4:10-20
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Epafrodito
+        papel: supporting
+        funcao: Mensageiro da igreja
+        texto: Levou a oferta a Paulo e adoeceu gravemente.
+        ref: Fl 2:25-30; 4:18
+      - nome: Timóteo
+        papel: mission
+        funcao: Colaborador de Paulo
+        texto: Cuida sinceramente dos filipenses.
+        ref: Fl 2:19-24
+      - nome: Evódia e Síntique
+        papel: supporting
+        funcao: Mulheres da igreja
+        texto: Paulo as exorta a viver em concórdia.
+        ref: Fl 4:2-3
+      - nome: Clemente
+        papel: supporting
+        funcao: Colaborador
+        texto: Mencionado entre os que lutaram pelo evangelho.
+        ref: Fl 4:3

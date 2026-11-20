@@ -1,0 +1,85 @@
+nome: 2 Tessalonicenses
+kicker: Guia de estudo pessoal · Carta
+lede: Escrita pouco depois da primeira, esclarece ensinos sobre o dia do Senhor e corrige a ociosidade, encorajando a perseverar na perseguição.
+stats:
+  - n: '3'
+    l: capítulos
+  - n: ~51 d.C.
+    l: escrita em Corinto
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Silvano e Timóteo.
+    - titulo: Destinatário
+      texto: A igreja de Tessalônica.
+    - titulo: Data e local
+      texto: Por volta de 51 d.C., pouco depois da primeira carta.
+    - titulo: Gênero
+      texto: Epístola pastoral com seção profética.
+    - titulo: Tema central
+      texto: Perseverar na fé até a volta de Cristo.
+    - titulo: Ocasião
+      texto: Alguns diziam que o dia do Senhor já havia chegado; outros deixaram de trabalhar.
+  tese:
+    texto: Paulo pede que a igreja não se perturbe com a ideia de que o dia do Senhor já chegou.
+    ref: 2 Tessalonicenses 2:1-2
+  divisoes:
+    - cap: Cap. 1
+      titulo: Perseguição e juízo
+      texto: Consolo e promessa de justiça.
+    - cap: Cap. 2
+      titulo: O dia do Senhor
+      texto: Esclarecimento sobre os eventos finais.
+    - cap: Cap. 3
+      titulo: Vida ordenada
+      texto: Oração e correção da ociosidade.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1
+        titulo: Perseverança
+        itens:
+          - titulo: Gratidão e justo juízo
+            texto: Deus dará alívio aos que sofrem e justiça aos opressores.
+            ref: 2 Tessalonicenses 1
+      - cap: Bloco 2 · Cap. 2
+        titulo: Esclarecimento
+        itens:
+          - titulo: O dia do Senhor
+            texto: Antes dele virá a rebelião e a manifestação do homem da iniquidade, que Cristo destruirá.
+            ref: 2 Tessalonicenses 2:1-12
+          - titulo: Permanecei firmes
+            texto: Deus os escolheu para a salvação; devem guardar os ensinos recebidos.
+            ref: 2 Tessalonicenses 2:13-17
+      - cap: Bloco 3 · Cap. 3
+        titulo: Vida ordenada
+        itens:
+          - titulo: Oração e fidelidade do Senhor
+            texto: Paulo pede oração e confia que o Senhor os guardará.
+            ref: 2 Tessalonicenses 3:1-5
+          - titulo: Os que não querem trabalhar
+            texto: Quem não quer trabalhar, não coma; Paulo dá o exemplo.
+            ref: 2 Tessalonicenses 3:6-15
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Silvano e Timóteo
+        papel: mission
+        funcao: Co-remetentes
+        texto: Companheiros de Paulo no ministério.
+        ref: 2 Ts 1:1
+      - nome: Os ociosos
+        papel: antagonist
+        funcao: Irmãos que não trabalhavam
+        texto: Paulo manda corrigi-los com firmeza e amor.
+        ref: 2 Ts 3:6-15

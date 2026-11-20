@@ -1,0 +1,110 @@
+nome: Lucas
+kicker: Guia de estudo pessoal · Evangelho
+lede: O evangelho do Salvador de todos — pobres, mulheres, samaritanos e gentios —, escrito com cuidado histórico e voltado para a misericórdia e a alegria da salvação.
+stats:
+  - n: '24'
+    l: capítulos
+  - n: ~60–80 d.C.
+    l: data aproximada
+  - n: Evangelho
+    l: gênero
+  - n: Lucas
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Lucas, médico e companheiro de Paulo, também autor de Atos.
+    - titulo: Destinatário
+      texto: Teófilo, para que tivesse certeza do que lhe fora ensinado (Lc 1:3-4).
+    - titulo: Data e local
+      texto: Entre o início dos anos 60 e o fim do século I d.C.
+    - titulo: Gênero
+      texto: Evangelho com prólogo histórico, narrativa ordenada e muitas parábolas exclusivas.
+    - titulo: Tema central
+      texto: Jesus, Salvador universal, que busca os perdidos.
+    - titulo: Ocasião
+      texto: Dar a Teófilo um relato seguro e ordenado sobre Jesus.
+  tese:
+    texto: 'Jesus resume sua missão ao entrar na casa de Zaqueu: o Filho do Homem veio buscar e salvar o que estava perdido.'
+    ref: Lucas 19:10
+  divisoes:
+    - cap: Cap. 1–9:50
+      titulo: Nascimento e Galileia
+      texto: Infância, preparação e ministério na Galileia.
+    - cap: Cap. 9:51–19:27
+      titulo: A viagem a Jerusalém
+      texto: Ensino, parábolas e encontros a caminho da cruz.
+    - cap: Cap. 19:28–24
+      titulo: Jerusalém
+      texto: Paixão, ressurreição e ascensão.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Esboço do evangelho
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–9
+        titulo: Nascimento e Galileia
+        itens:
+          - titulo: Anúncios e nascimentos
+            texto: Anjo anuncia o nascimento de João e de Jesus; o cântico de Maria; o nascimento em Belém.
+            ref: Lucas 1–2
+          - titulo: Batismo, tentação e Nazaré
+            texto: Jesus vence a tentação e é rejeitado na sua cidade.
+            ref: Lucas 3–4
+          - titulo: Sermão da planície
+            texto: Bem-aventuranças e ensino sobre amar os inimigos.
+            ref: Lucas 6:17-49
+      - cap: Bloco 2 · Cap. 9:51–19:27
+        titulo: Rumo a Jerusalém
+        itens:
+          - titulo: O bom samaritano
+            texto: Parábola sobre quem é o próximo.
+            ref: Lucas 10:25-37
+          - titulo: Marta e Maria
+            texto: Jesus valoriza ouvir sua palavra.
+            ref: Lucas 10:38-42
+          - titulo: Ovelha, moeda e filho perdidos
+            texto: Três parábolas sobre a alegria de Deus pelo pecador que volta.
+            ref: Lucas 15
+          - titulo: Zaqueu
+            texto: O chefe dos publicanos é transformado ao receber Jesus.
+            ref: Lucas 19:1-10
+      - cap: Bloco 3 · Cap. 19:28–24
+        titulo: Paixão e ressurreição
+        itens:
+          - titulo: Última ceia, Getsêmani e julgamento
+            texto: Jesus é preso, negado por Pedro e entregue para crucificação.
+            ref: Lucas 22–23
+          - titulo: Estrada de Emaús
+            texto: O Ressuscitado se une a dois discípulos e abre as Escrituras.
+            ref: Lucas 24:13-35
+          - titulo: Ascensão
+            texto: Jesus abençoa os discípulos e é elevado ao céu.
+            ref: Lucas 24:44-53
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Maria
+        papel: supporting
+        funcao: Mãe de Jesus
+        texto: Recebe o anúncio do anjo e responde com fé e louvor.
+        ref: Lc 1:26-56
+      - nome: Zacarias e Isabel
+        papel: supporting
+        funcao: Pais de João Batista
+        texto: Casal idoso que recebe a promessa de um filho.
+        ref: Lc 1:5-25,57-80
+      - nome: Zaqueu
+        papel: supporting
+        funcao: Chefe de publicanos
+        texto: Recebe Jesus em casa e promete restituir o que tomou.
+        ref: Lc 19:1-10
+      - nome: Marta e Maria
+        papel: supporting
+        funcao: Irmãs de Betânia
+        texto: Hospedam Jesus; Maria escolhe ouvi-lo.
+        ref: Lc 10:38-42

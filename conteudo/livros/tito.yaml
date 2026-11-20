@@ -1,0 +1,88 @@
+nome: Tito
+kicker: Guia de estudo pessoal · Carta pastoral
+lede: 'Orientações a Tito para organizar as igrejas de Creta: líderes de bom caráter, sã doutrina e uma vida marcada por boas obras fruto da graça.'
+stats:
+  - n: '3'
+    l: capítulos
+  - n: ~62–65 d.C.
+    l: data aproximada
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo.
+    - titulo: Destinatário
+      texto: Tito, seu colaborador deixado em Creta.
+    - titulo: Data e local
+      texto: Por volta de 62–65 d.C., após a primeira prisão romana.
+    - titulo: Gênero
+      texto: Epístola pastoral, breve e prática.
+    - titulo: Tema central
+      texto: A graça que ensina a viver bem.
+    - titulo: Ocasião
+      texto: Estabelecer líderes e corrigir falsos mestres em Creta.
+  tese:
+    texto: A graça de Deus se manifestou trazendo salvação e ensina a renunciar à impiedade e a viver de modo sóbrio, justo e piedoso.
+    ref: Tito 2:11-12
+  divisoes:
+    - cap: Cap. 1
+      titulo: Líderes
+      texto: Presbíteros e falsos mestres.
+    - cap: Cap. 2
+      titulo: Sã doutrina
+      texto: Vida cristã em cada grupo da igreja.
+    - cap: Cap. 3
+      titulo: Boas obras
+      texto: Conduta na sociedade e despedida.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1
+        titulo: Organizar a igreja
+        itens:
+          - titulo: Presbíteros
+            texto: Qualificações de caráter para os líderes.
+            ref: Tito 1:5-9
+          - titulo: Falsos mestres
+            texto: Tito deve repreendê-los com firmeza.
+            ref: Tito 1:10-16
+      - cap: Bloco 2 · Cap. 2
+        titulo: Sã doutrina
+        itens:
+          - titulo: Ensino para cada grupo
+            texto: Idosos, jovens, mulheres e servos.
+            ref: Tito 2:1-10
+          - titulo: A graça de Deus
+            texto: A graça salvadora ensina a viver com piedade.
+            ref: Tito 2:11-15
+      - cap: Bloco 3 · Cap. 3
+        titulo: Boas obras
+        itens:
+          - titulo: Conduta na sociedade
+            texto: Submissão às autoridades e disposição para boas obras.
+            ref: Tito 3:1-8
+          - titulo: Evitar controvérsias e despedida
+            texto: Fugir de discussões inúteis; saudações finais.
+            ref: Tito 3:9-15
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Tito
+        papel: mission
+        funcao: Colaborador em Creta
+        texto: Verdadeiro filho na fé comum.
+        ref: Tt 1:4-5
+      - nome: Zenas e Apolo
+        papel: supporting
+        funcao: Viajantes
+        texto: Paulo pede que Tito os ajude em sua jornada.
+        ref: Tt 3:13

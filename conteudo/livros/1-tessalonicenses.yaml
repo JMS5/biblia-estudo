@@ -1,0 +1,96 @@
+nome: 1 Tessalonicenses
+kicker: Guia de estudo pessoal · Carta
+lede: 'Uma das primeiras cartas de Paulo: encoraja uma igreja jovem e perseguida, com ênfase na vida santa e na esperança da volta de Cristo.'
+stats:
+  - n: '5'
+    l: capítulos
+  - n: ~50–51 d.C.
+    l: escrita em Corinto
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Silvano e Timóteo.
+    - titulo: Destinatário
+      texto: A igreja de Tessalônica, na Macedônia.
+    - titulo: Data e local
+      texto: Por volta de 50–51 d.C., em Corinto, na segunda viagem.
+    - titulo: Gênero
+      texto: Epístola pastoral, afetuosa e prática.
+    - titulo: Tema central
+      texto: Perseverança e esperança na vinda de Cristo.
+    - titulo: Ocasião
+      texto: Timóteo traz boas notícias e perguntas da igreja.
+  tese:
+    texto: Paulo não quer que os irmãos ignorem a sorte dos que morreram em Cristo, para que não se entristeçam como quem não tem esperança.
+    ref: 1 Tessalonicenses 4:13
+  divisoes:
+    - cap: Cap. 1–3
+      titulo: Relação com a igreja
+      texto: Gratidão, ministério e saudade.
+    - cap: Cap. 4:1-12
+      titulo: Vida santa
+      texto: Pureza, amor e trabalho.
+    - cap: Cap. 4:13–5
+      titulo: A volta de Cristo
+      texto: Consolo, vigilância e exortações finais.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–3
+        titulo: Gratidão e cuidado
+        itens:
+          - titulo: Fé exemplar
+            texto: Os tessalonicenses se tornaram modelo para outras igrejas.
+            ref: 1 Tessalonicenses 1
+          - titulo: O ministério de Paulo
+            texto: Paulo relembra seu cuidado terno e sua pregação sem interesses.
+            ref: 1 Tessalonicenses 2
+          - titulo: Boas notícias de Timóteo
+            texto: A perseverança dos crentes alegra Paulo.
+            ref: 1 Tessalonicenses 3
+      - cap: Bloco 2 · Cap. 4:1-12
+        titulo: Vida santa
+        itens:
+          - titulo: Santificação e amor fraternal
+            texto: Pureza, amor e trabalho honesto.
+            ref: 1 Tessalonicenses 4:1-12
+      - cap: Bloco 3 · Cap. 4:13–5
+        titulo: Esperança
+        itens:
+          - titulo: Esperança na volta de Cristo
+            texto: Os que morreram em Cristo ressuscitarão; consolem-se uns aos outros.
+            ref: 1 Tessalonicenses 4:13-18
+          - titulo: O dia do Senhor
+            texto: Os crentes são filhos da luz; devem vigiar e viver sóbrios.
+            ref: 1 Tessalonicenses 5:1-11
+          - titulo: Exortações finais
+            texto: Respeito aos líderes, alegria, oração contínua e gratidão.
+            ref: 1 Tessalonicenses 5:12-28
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Silvano (Silas)
+        papel: mission
+        funcao: Co-remetente
+        texto: Companheiro de Paulo desde a segunda viagem.
+        ref: 1 Ts 1:1; At 15:40
+      - nome: Timóteo
+        papel: mission
+        funcao: Enviado a Tessalônica
+        texto: Fortaleceu a igreja e trouxe boas notícias.
+        ref: 1 Ts 3:1-6
+      - nome: Jasão
+        papel: supporting
+        funcao: Anfitrião em Tessalônica
+        texto: Acolheu Paulo e foi arrastado diante das autoridades.
+        ref: At 17:5-9

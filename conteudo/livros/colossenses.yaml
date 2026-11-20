@@ -1,0 +1,101 @@
+nome: Colossenses
+kicker: Guia de estudo pessoal · Carta
+lede: Contra ensinos que ameaçavam a fé da igreja, Paulo proclama a supremacia de Cristo sobre toda a criação e sobre toda a vida cristã.
+stats:
+  - n: '4'
+    l: capítulos
+  - n: ~60–62 d.C.
+    l: escrita na prisão
+  - n: Carta
+    l: gênero epistolar
+  - n: Paulo
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O apóstolo Paulo, com Timóteo.
+    - titulo: Destinatário
+      texto: A igreja de Colossos, na Ásia Menor, que Paulo não conhecia pessoalmente.
+    - titulo: Data e local
+      texto: Por volta de 60–62 d.C., escrita da prisão.
+    - titulo: Gênero
+      texto: Epístola doutrinária e prática.
+    - titulo: Tema central
+      texto: Cristo é supremo e suficiente.
+    - titulo: Ocasião
+      texto: Epafras informa Paulo sobre ensinos que desviavam a igreja.
+  tese:
+    texto: Paulo descreve Cristo como a imagem do Deus invisível, primogênito de toda a criação, com a primazia sobre todas as coisas.
+    ref: Colossenses 1:15-18
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Cristo supremo
+      texto: Quem é Cristo e como evitar falsas filosofias.
+    - cap: Cap. 3:1–4:1
+      titulo: Vida nova
+      texto: Buscar as coisas do alto e viver em santidade.
+    - cap: Cap. 4:2-18
+      titulo: Exortações e saudações
+      texto: Oração, sabedoria e saudações pessoais.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–2
+        titulo: Cristo supremo
+        itens:
+          - titulo: Gratidão e oração
+            texto: Paulo agradece pela fé e ora por conhecimento espiritual.
+            ref: Colossenses 1:3-14
+          - titulo: Hino a Cristo
+            texto: Cristo é criador, sustentador e reconciliador de tudo.
+            ref: Colossenses 1:15-23
+          - titulo: Plenitude e advertência
+            texto: Em Cristo habita toda a plenitude; cuidado com filosofias vazias e regras humanas.
+            ref: Colossenses 2
+      - cap: Bloco 2 · Cap. 3:1–4:6
+        titulo: Vida nova em Cristo
+        itens:
+          - titulo: Buscar as coisas do alto
+            texto: Despir o velho homem e vestir o novo, com amor e paz.
+            ref: Colossenses 3:1-17
+          - titulo: Casa e trabalho
+            texto: Orientações a esposas, maridos, filhos, pais e servos.
+            ref: Colossenses 3:18–4:1
+          - titulo: Oração e sabedoria
+            texto: Perseverar na oração e conduzir-se com sabedoria.
+            ref: Colossenses 4:2-6
+      - cap: Bloco 3 · Cap. 4:7-18
+        titulo: Saudações
+        itens:
+          - titulo: Mensageiros e colaboradores
+            texto: Tíquico e Onésimo levam a carta; saudações de companheiros de Paulo.
+            ref: Colossenses 4:7-18
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Epafras
+        papel: mission
+        funcao: Fundador da igreja
+        texto: Pregou em Colossos e luta em oração pelos irmãos.
+        ref: Cl 1:7; 4:12-13
+      - nome: Tíquico
+        papel: supporting
+        funcao: Mensageiro
+        texto: Leva a carta e notícias de Paulo.
+        ref: Cl 4:7-8
+      - nome: Onésimo
+        papel: supporting
+        funcao: Irmão fiel e amado
+        texto: Acompanha Tíquico; é o mesmo de Filemom.
+        ref: Cl 4:9
+      - nome: Arquipo
+        papel: supporting
+        funcao: Cristão de Colossos
+        texto: Exortado a cumprir o ministério recebido.
+        ref: Cl 4:17

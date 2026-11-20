@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% import "componentes.html" as c %}
+
+{% block titulo %}{{ livro.nome }} — Guia de Estudo{% endblock %}
+
+{% block corpo %}
+{{ c.hero(livro.kicker, livro.nome, livro.lede, livro.stats) }}
+
+<nav class="section-nav">
+  <div class="inner">
+    <a href="../index.html">&larr; Biblioteca</a>
+    <a href="#panorama">Panorama</a>
+    {%- for s in livro.secoes %}
+    <a href="#{{ s.id }}">{{ s.nav or s.titulo }}</a>
+    {%- endfor %}
+  </div>
+</nav>
+
+<main>
+
+<section id="panorama">
+  <div class="wrap">
+{{ c.cabecalho("Parte 1", "Panorama geral") }}
+{{ c.panorama(livro.panorama) }}
+  </div>
+</section>
+{% for s in livro.secoes %}
+<section id="{{ s.id }}">
+  <div class="{{ larguras[s.tipo] }}">
+{{ c.cabecalho(s.tag, s.titulo) }}
+    {%- if s.intro %}
+    <p class="section-intro">{{ s.intro }}</p>
+    {%- endif %}
+{{ c[s.tipo](s) }}
+  </div>
+</section>
+{% endfor %}
+</main>
+
+<footer>
+  <div class="wrap-wide">
+    <p>{{ livro.rodape or rodape_padrao }}</p>
+  </div>
+</footer>
+{% endblock %}

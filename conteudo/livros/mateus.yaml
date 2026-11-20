@@ -1,0 +1,118 @@
+nome: Mateus
+kicker: Guia de estudo pessoal · Evangelho
+lede: O Evangelho que apresenta Jesus como o Messias prometido, rei e cumprimento das Escrituras de Israel — organizado em torno de cinco grandes discursos de ensino.
+stats:
+  - n: '28'
+    l: capítulos
+  - n: ~60–70 d.C.
+    l: data aproximada
+  - n: Evangelho
+    l: gênero
+  - n: Mateus
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Mateus (Levi), cobrador de impostos chamado por Jesus para ser apóstolo, segundo a tradição.
+    - titulo: Destinatário
+      texto: Leitores de origem judaica, familiarizados com a Lei e os Profetas.
+    - titulo: Data e local
+      texto: Debatida; muitos situam entre os anos 60 e 80 d.C.
+    - titulo: Gênero
+      texto: 'Evangelho: narrativa e ensino sobre a vida, morte e ressurreição de Jesus.'
+    - titulo: Tema central
+      texto: Jesus é o Messias e Rei prometido; o Reino dos céus chegou.
+    - titulo: Ocasião
+      texto: Mostrar a judeus e a discípulos que as promessas de Deus se cumprem em Jesus.
+  tese:
+    texto: Antes de subir aos céus, Jesus declara ter recebido toda autoridade e envia os discípulos a fazer discípulos de todas as nações, batizando e ensinando, com a promessa de estar com eles sempre.
+    ref: Mateus 28:18-20
+  divisoes:
+    - cap: Capítulos 1–4
+      titulo: Origem e preparação
+      texto: Genealogia, nascimento, batismo e tentação de Jesus.
+    - cap: Capítulos 5–25
+      titulo: Ministério e ensino
+      texto: Milagres e cinco grandes discursos sobre o Reino.
+    - cap: Capítulos 26–28
+      titulo: Paixão e ressurreição
+      texto: Prisão, cruz, túmulo vazio e Grande Comissão.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Esboço do evangelho
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–4
+        titulo: O Rei chega
+        itens:
+          - titulo: Genealogia e nascimento
+            texto: Jesus é apresentado como filho de Davi e de Abraão; visita dos magos e fuga para o Egito.
+            ref: Mateus 1–2
+          - titulo: Batismo e tentação
+            texto: João Batista prepara o caminho; Jesus é batizado e vence a tentação no deserto.
+            ref: Mateus 3:1–4:11
+          - titulo: Chamado dos primeiros discípulos
+            texto: Pescadores deixam as redes para seguir Jesus.
+            ref: Mateus 4:18-22
+      - cap: Bloco 2 · Cap. 5–25
+        titulo: Os discursos do Reino
+        itens:
+          - titulo: Sermão do Monte
+            texto: Bem-aventuranças, a lei interpretada em profundidade e o Pai Nosso.
+            ref: Mateus 5–7
+          - titulo: Discurso missionário
+            texto: Jesus envia os doze com instruções e avisos de perseguição.
+            ref: Mateus 10
+          - titulo: Parábolas do Reino
+            texto: Semeador, trigo e joio, semente de mostarda e outras.
+            ref: Mateus 13
+          - titulo: Vida na comunidade
+            texto: Humildade, perdão e disciplina entre os discípulos.
+            ref: Mateus 18
+          - titulo: Ai dos fariseus e discurso sobre o fim
+            texto: Crítica à hipocrisia religiosa e ensino sobre vigilância e juízo.
+            ref: Mateus 23–25
+      - cap: Bloco 3 · Cap. 26–28
+        titulo: Cruz e vitória
+        itens:
+          - titulo: Última ceia e Getsêmani
+            texto: Jesus institui a ceia, ora angustiado e é traído com um beijo.
+            ref: Mateus 26
+          - titulo: Crucificação e sepultamento
+            texto: Julgado por Pilatos, Jesus morre na cruz e é sepultado.
+            ref: Mateus 27
+          - titulo: Ressurreição e Grande Comissão
+            texto: O túmulo vazio, o encontro com os discípulos e o envio ao mundo.
+            ref: Mateus 28
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Jesus
+        papel: jerusalem
+        funcao: O Messias e Rei
+        texto: 'Protagonista: ensina, cura, morre e ressuscita.'
+        ref: Mt 1–28
+      - nome: José
+        papel: supporting
+        funcao: Pai legal de Jesus
+        texto: Homem justo que obedece aos avisos de Deus em sonhos.
+        ref: Mt 1–2
+      - nome: Pedro
+        papel: jerusalem
+        funcao: Discípulo líder
+        texto: Confessa Jesus como Cristo, mas o nega na noite da prisão.
+        ref: Mt 16:13-20; 26:69-75
+      - nome: Judas Iscariotes
+        papel: antagonist
+        funcao: Traidor
+        texto: Entrega Jesus por trinta moedas de prata.
+        ref: Mt 26:14-16; 27:3-5
+      - nome: Pôncio Pilatos
+        papel: antagonist
+        funcao: Governador romano
+        texto: Condena Jesus mesmo reconhecendo sua inocência.
+        ref: Mt 27:11-26
