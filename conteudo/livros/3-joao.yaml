@@ -1,0 +1,95 @@
+nome: 3 João
+kicker: Guia de estudo pessoal · Carta geral
+lede: Uma carta pessoal a Gaio, elogiando sua hospitalidade aos missionários e contrastando dois exemplos de liderança — o autoritário Diótrefes e o bem-recomendado Demétrio.
+stats:
+  - n: '1'
+    l: capítulo
+  - n: ~85–95 d.C.
+    l: data aproximada
+  - n: '15'
+    l: versículos
+  - n: João
+    l: o presbítero
+panorama:
+  cards:
+    - titulo: Autor
+      texto: '"O presbítero", o mesmo de 2 João; tradicionalmente o apóstolo João.'
+    - titulo: Destinatário
+      texto: Gaio, cristão amado pelo autor e conhecido por acolher irmãos viajantes.
+    - titulo: Data provável
+      texto: Por volta de 85–95 d.C.
+    - titulo: Ocasião
+      texto: Diótrefes recusava receber os missionários enviados pelo presbítero e expulsava quem os recebia.
+    - titulo: Tema central
+      texto: Apoiar os que trabalham pelo evangelho e imitar o bem, não o mal.
+    - titulo: Par com 2 João
+      texto: 2 João proíbe hospedar falsos mestres; 3 João incentiva hospedar os verdadeiros — as duas cartas se completam.
+  tese:
+    texto: Não imite o que é mau, mas o que é bom; quem pratica o bem é de Deus.
+    ref: 3 João 11
+  divisoes:
+    - cap: Vers. 1–8
+      titulo: Elogio a Gaio
+      texto: Fidelidade e hospitalidade.
+    - cap: Vers. 9–10
+      titulo: Diótrefes
+      texto: Um líder que gosta de mandar.
+    - cap: Vers. 11–15
+      titulo: Demétrio e despedida
+      texto: Um bom testemunho.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Vers. 1–8
+        titulo: Gaio, o hospitaleiro
+        itens:
+          - titulo: Saúde e alegria
+            texto: O presbítero deseja que Gaio prospere e se alegra por ele andar na verdade.
+            ref: 3 João 1-4
+          - titulo: Apoio aos missionários
+            texto: Gaio acolhe irmãos que viajam pelo nome de Cristo, mesmo desconhecidos; assim coopera com a verdade.
+            ref: 3 João 5-8
+      - cap: Bloco 2 · Vers. 9–10
+        titulo: Um mau exemplo
+        itens:
+          - titulo: Diótrefes
+            texto: Gosta de ser o primeiro, rejeita a autoridade do presbítero, espalha calúnias e expulsa da igreja quem recebe os irmãos.
+            ref: 3 João 9-10
+      - cap: Bloco 3 · Vers. 11–15
+        titulo: Um bom exemplo
+        itens:
+          - titulo: Imitar o bem
+            texto: Demétrio recebe bom testemunho de todos e da própria verdade.
+            ref: 3 João 11-12
+          - titulo: Despedida
+            texto: Espera ver Gaio em breve e envia saudações dos amigos.
+            ref: 3 João 13-15
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Gaio
+        papel: mission
+        funcao: Destinatário hospitaleiro
+        texto: Recebe e sustenta missionários itinerantes; elogiado por sua fidelidade.
+        ref: 3 Jo 1-8
+      - nome: Diótrefes
+        papel: antagonist
+        funcao: Líder autoritário
+        texto: Gosta de ter a primazia, não recebe os enviados e expulsa quem os acolhe.
+        ref: 3 Jo 9-10
+      - nome: Demétrio
+        papel: supporting
+        funcao: Bem-recomendado
+        texto: Provavelmente o portador da carta, com bom testemunho de todos.
+        ref: 3 Jo 12
+      - nome: O presbítero
+        papel: jerusalem
+        funcao: Autor
+        texto: Tradicionalmente o apóstolo João, com autoridade sobre várias igrejas.
+        ref: 3 Jo 1

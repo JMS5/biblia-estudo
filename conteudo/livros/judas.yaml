@@ -1,0 +1,105 @@
+nome: Judas
+kicker: Guia de estudo pessoal · Carta geral
+lede: Um alerta urgente e cheio de imagens fortes contra falsos mestres infiltrados na igreja, que termina numa das mais belas doxologias da Bíblia.
+stats:
+  - n: '1'
+    l: capítulo
+  - n: ~65–80 d.C.
+    l: data aproximada
+  - n: '25'
+    l: versículos
+  - n: Judas
+    l: irmão de Tiago
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Judas, "irmão de Tiago" — portanto, também irmão de Jesus (Mc 6:3). Não é o apóstolo Judas Iscariotes.
+    - titulo: Destinatário
+      texto: Cristãos não identificados, provavelmente de origem judaica, pela familiaridade com tradições judaicas.
+    - titulo: Data provável
+      texto: Entre 65 e 80 d.C.; a datação depende também da relação com 2 Pedro.
+    - titulo: Ocasião
+      texto: Pessoas infiltradas transformavam a graça de Deus em desculpa para a imoralidade e rejeitavam autoridade.
+    - titulo: Tema central
+      texto: Lutar pela fé entregue aos santos de uma vez por todas, mantendo-se no amor de Deus.
+    - titulo: Fontes curiosas
+      texto: Judas cita tradições judaicas fora do Antigo Testamento, como o livro de 1 Enoque e um relato sobre Miguel e o corpo de Moisés.
+  tese:
+    texto: Judas queria escrever sobre a salvação comum, mas sentiu necessidade de exortar os leitores a batalhar pela fé entregue aos santos de uma vez por todas.
+    ref: Judas 3
+  divisoes:
+    - cap: Vers. 1–4
+      titulo: O propósito
+      texto: Saudação e o motivo urgente da carta.
+    - cap: Vers. 5–16
+      titulo: O juízo dos ímpios
+      texto: Exemplos do passado e retrato dos infiltrados.
+    - cap: Vers. 17–25
+      titulo: Permanecer firmes
+      texto: Exortação e doxologia.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Vers. 1–4
+        titulo: Batalhar pela fé
+        itens:
+          - titulo: Saudação aos chamados
+            texto: Aos amados em Deus e guardados por Jesus Cristo, misericórdia, paz e amor.
+            ref: Judas 1-2
+          - titulo: O motivo da carta
+            texto: Alguns entraram sem serem notados, distorcendo a graça e negando a Jesus como Senhor.
+            ref: Judas 3-4
+      - cap: Bloco 2 · Vers. 5–16
+        titulo: O juízo certo
+        itens:
+          - titulo: Três exemplos de juízo
+            texto: Israel incrédulo no deserto, os anjos que abandonaram sua posição e Sodoma e Gomorra.
+            ref: Judas 5-7
+          - titulo: Miguel e o diabo
+            texto: Nem o arcanjo ousou insultar o diabo, mas deixou o juízo ao Senhor — ao contrário dos infiltrados, que difamam o que não entendem.
+            ref: Judas 8-10
+          - titulo: Caim, Balaão e Coré
+            texto: Seguem os passos desses rebeldes; são como nuvens sem água e árvores sem fruto.
+            ref: Judas 11-13
+          - titulo: A profecia de Enoque
+            texto: Enoque anunciou que o Senhor viria para julgar os ímpios por suas obras e palavras.
+            ref: Judas 14-16
+      - cap: Bloco 3 · Vers. 17–25
+        titulo: Guardados no amor de Deus
+        itens:
+          - titulo: Lembrar e edificar-se
+            texto: Os apóstolos já avisaram sobre zombadores; os fiéis devem crescer na fé, orar no Espírito e ter misericórdia dos que vacilam.
+            ref: Judas 17-23
+          - titulo: Doxologia
+            texto: Louvor àquele que é poderoso para guardar os seus de tropeçar e apresentá-los com alegria diante de sua glória.
+            ref: Judas 24-25
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Miguel, o arcanjo
+        papel: supporting
+        funcao: Exemplo de respeito
+        texto: Disputou com o diabo pelo corpo de Moisés sem insultá-lo — episódio que não aparece no Antigo Testamento.
+        ref: Jd 9
+        destaque: true
+      - nome: Enoque
+        papel: supporting
+        funcao: Sétimo depois de Adão
+        texto: Citado como profeta do juízo, numa passagem também encontrada em 1 Enoque.
+        ref: Jd 14-15
+      - nome: Caim, Balaão e Coré
+        papel: antagonist
+        funcao: Modelos dos rebeldes
+        texto: Inveja, ganância e rebelião contra a autoridade — os traços dos falsos mestres.
+        ref: Jd 11
+      - nome: Tiago
+        papel: jerusalem
+        funcao: Irmão do autor
+        texto: Líder da igreja de Jerusalém, mencionado para identificar Judas.
+        ref: Jd 1

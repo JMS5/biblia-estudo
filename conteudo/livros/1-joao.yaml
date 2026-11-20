@@ -1,0 +1,110 @@
+nome: 1 João
+kicker: Guia de estudo pessoal · Carta geral
+lede: Uma carta pastoral que dá aos cristãos marcas claras da vida em Deus — crer que Jesus veio em carne, obedecer aos mandamentos e amar os irmãos — para que tenham certeza da vida eterna.
+stats:
+  - n: '5'
+    l: capítulos
+  - n: ~85–95 d.C.
+    l: data aproximada
+  - n: Luz e amor
+    l: temas-chave
+  - n: João
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O texto não traz nome, mas a tradição e o estilo, muito próximo ao do Evangelho de João, apontam para o apóstolo João.
+    - titulo: Destinatário
+      texto: Igrejas sob o cuidado de João, provavelmente na região de Éfeso, chamadas com carinho de "filhinhos".
+    - titulo: Data provável
+      texto: Por volta de 85–95 d.C., no fim do século I.
+    - titulo: Ocasião
+      texto: Um grupo deixou a comunidade (1 Jo 2:19) ensinando que Jesus não veio realmente em carne — uma forma inicial de ideias gnósticas.
+    - titulo: Tema central
+      texto: Comunhão com Deus, que é luz e amor, demonstrada na fé correta, na obediência e no amor fraterno.
+    - titulo: Estilo
+      texto: Mais sermão do que carta, sem saudação nem despedida; os temas voltam em espiral, cada vez com mais profundidade.
+  tese:
+    texto: João escreve aos que creem no nome do Filho de Deus para que saibam, com segurança, que têm a vida eterna.
+    ref: 1 João 5:13
+  divisoes:
+    - cap: Cap. 1:1–2:27
+      titulo: Andar na luz
+      texto: Confissão, obediência e alerta contra os anticristos.
+    - cap: Cap. 2:28–4:6
+      titulo: Filhos de Deus
+      texto: Praticar a justiça, amar e discernir os espíritos.
+    - cap: Cap. 4:7–5:21
+      titulo: Amor e fé
+      texto: Deus é amor; a fé vence o mundo.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–2
+        titulo: Deus é luz
+        itens:
+          - titulo: A Palavra da vida
+            texto: João testemunha o que viu, ouviu e tocou, para que os leitores tenham comunhão com ele e com Deus.
+            ref: 1 João 1:1-4
+          - titulo: Andar na luz e confessar
+            texto: Quem diz não ter pecado engana a si mesmo; se confessamos, Deus perdoa, e Jesus é nosso advogado.
+            ref: 1 João 1:5–2:2
+          - titulo: Obedecer e amar o irmão
+            texto: Conhecer a Deus se mostra em guardar seus mandamentos; quem odeia o irmão ainda está nas trevas.
+            ref: 1 João 2:3-11
+          - titulo: O mundo e os anticristos
+            texto: Não amar o mundo que passa; os que saíram da comunidade negam que Jesus é o Cristo.
+            ref: 1 João 2:12-27
+      - cap: Bloco 2 · Cap. 2–4
+        titulo: Vivendo como filhos de Deus
+        itens:
+          - titulo: Filhos praticam a justiça
+            texto: Pelo grande amor do Pai somos chamados filhos de Deus; quem nasceu dele não vive no pecado.
+            ref: 1 João 2:28–3:10
+          - titulo: Amor em ação
+            texto: Cristo deu a vida por nós; por isso devemos amar não só com palavras, mas com atitudes concretas.
+            ref: 1 João 3:11-24
+          - titulo: Provar os espíritos
+            texto: Todo espírito que confessa que Jesus Cristo veio em carne vem de Deus.
+            ref: 1 João 4:1-6
+      - cap: Bloco 3 · Cap. 4–5
+        titulo: Deus é amor
+        itens:
+          - titulo: O amor vem de Deus
+            texto: Deus nos amou primeiro e enviou o Filho; quem diz amar a Deus e odeia o irmão é mentiroso.
+            ref: 1 João 4:7-21
+          - titulo: A fé que vence o mundo
+            texto: Quem crê que Jesus é o Filho de Deus vence o mundo; Deus deu testemunho sobre o Filho.
+            ref: 1 João 5:1-12
+          - titulo: Certeza e oração
+            texto: Confiança na oração, intercessão pelo irmão e o alerta final para guardar-se dos ídolos.
+            ref: 1 João 5:13-21
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Jesus Cristo, o Advogado
+        papel: jerusalem
+        funcao: Intercessor junto ao Pai
+        texto: Defende os que pecam e é o sacrifício pelos pecados do mundo inteiro.
+        ref: 1 Jo 2:1-2
+      - nome: Os "filhinhos"
+        papel: supporting
+        funcao: Leitores da carta
+        texto: João se dirige a eles como pai espiritual, incluindo jovens e mais velhos na fé.
+        ref: 1 Jo 2:1, 12-14
+      - nome: Os anticristos
+        papel: antagonist
+        funcao: Dissidentes da comunidade
+        texto: Saíram da igreja negando que Jesus é o Cristo vindo em carne; a carta foi escrita em resposta a eles.
+        ref: 1 Jo 2:18-19; 4:3
+      - nome: Caim
+        papel: antagonist
+        funcao: Exemplo negativo
+        texto: Matou o irmão por inveja — o oposto do amor que marca os filhos de Deus.
+        ref: 1 Jo 3:12

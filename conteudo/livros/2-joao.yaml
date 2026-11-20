@@ -1,0 +1,90 @@
+nome: 2 João
+kicker: Guia de estudo pessoal · Carta geral
+lede: Um bilhete curto do "presbítero" a uma comunidade, unindo verdade e amor — amar uns aos outros, mas sem abrir as portas a quem nega que Jesus veio em carne.
+stats:
+  - n: '1'
+    l: capítulo
+  - n: ~85–95 d.C.
+    l: data aproximada
+  - n: '13'
+    l: versículos
+  - n: João
+    l: o presbítero
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Apresenta-se como "o presbítero". A tradição o identifica com o apóstolo João; o vocabulário é o mesmo de 1 João.
+    - titulo: Destinatário
+      texto: A "senhora eleita e seus filhos" — provavelmente uma igreja local e seus membros, embora alguns pensem numa mulher específica.
+    - titulo: Data provável
+      texto: Por volta de 85–95 d.C., no mesmo período de 1 João.
+    - titulo: Ocasião
+      texto: Pregadores itinerantes negavam a encarnação de Jesus e buscavam hospedagem nas igrejas.
+    - titulo: Tema central
+      texto: Andar na verdade e no amor, sem dar apoio aos enganadores.
+    - titulo: Hospitalidade
+      texto: Na época, igrejas hospedavam pregadores viajantes; receber alguém era apoiar sua mensagem.
+  tese:
+    texto: O amor consiste em viver segundo os mandamentos de Deus, e o mandamento que ouvimos desde o princípio é que andemos em amor.
+    ref: 2 João 6
+  divisoes:
+    - cap: Vers. 1–3
+      titulo: Saudação
+      texto: Verdade e amor desde a primeira linha.
+    - cap: Vers. 4–6
+      titulo: Andar em amor
+      texto: Alegria e o mandamento antigo.
+    - cap: Vers. 7–13
+      titulo: Cuidado com enganadores
+      texto: Não acolher os falsos mestres; despedida.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Vers. 1–3
+        titulo: Saudação
+        itens:
+          - titulo: O presbítero à senhora eleita
+            texto: Saudação a quem ele ama na verdade, desejando graça, misericórdia e paz.
+            ref: 2 João 1-3
+      - cap: Bloco 2 · Vers. 4–6
+        titulo: Verdade e amor
+        itens:
+          - titulo: Alegria pelos que andam na verdade
+            texto: O presbítero se alegra com alguns membros fiéis e relembra o mandamento de amar uns aos outros.
+            ref: 2 João 4-6
+      - cap: Bloco 3 · Vers. 7–13
+        titulo: Alerta e despedida
+        itens:
+          - titulo: Os enganadores
+            texto: Muitos negam que Jesus Cristo veio em carne; quem não permanece no ensino de Cristo não tem a Deus.
+            ref: 2 João 7-9
+          - titulo: Não recebê-los em casa
+            texto: Hospedar esses mestres seria participar de suas obras más.
+            ref: 2 João 10-11
+          - titulo: Até breve
+            texto: Prefere falar pessoalmente a escrever com papel e tinta.
+            ref: 2 João 12-13
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: O presbítero
+        papel: jerusalem
+        funcao: Autor
+        texto: Líder respeitado e idoso, tradicionalmente o apóstolo João.
+        ref: 2 Jo 1
+      - nome: A senhora eleita
+        papel: supporting
+        funcao: Destinatária
+        texto: Provável imagem de uma igreja; sua "irmã eleita" seria a igreja de onde o autor escreve.
+        ref: 2 Jo 1, 13
+      - nome: Os enganadores
+        papel: antagonist
+        funcao: Mestres itinerantes
+        texto: Negam que Jesus veio em carne; chamados de anticristo.
+        ref: 2 Jo 7

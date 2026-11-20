@@ -1,0 +1,136 @@
+nome: Apocalipse
+kicker: Guia de estudo pessoal · Apocalíptico
+lede: Uma revelação cheia de símbolos dada a igrejas perseguidas — por trás da aparente vitória do mal, Deus reina, o Cordeiro venceu e a história caminha para a nova criação.
+stats:
+  - n: '22'
+    l: capítulos
+  - n: ~95 d.C.
+    l: sob Domiciano
+  - n: Séries de 7
+    l: cartas, selos, trombetas, taças
+  - n: João
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: João, exilado na ilha de Patmos (Ap 1:9). A tradição o identifica com o apóstolo; alguns estudiosos pensam em outro João, líder cristão da Ásia.
+    - titulo: Destinatário
+      texto: Sete igrejas da província da Ásia (atual Turquia) — Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadélfia e Laodiceia.
+    - titulo: Data provável
+      texto: Por volta de 95 d.C., no reinado de Domiciano; outros propõem o fim dos anos 60, após a perseguição de Nero.
+    - titulo: Gênero
+      texto: Mistura de apocalipse (visões simbólicas), profecia e carta. Os números, cores e animais têm sentido simbólico.
+    - titulo: Tema central
+      texto: Deus está no trono e o Cordeiro venceu; os fiéis são chamados a perseverar até a vitória final.
+    - titulo: Interpretação
+      texto: 'Há várias linhas de leitura: como eventos do século I, como toda a história da igreja, como eventos do fim ou como princípios espirituais. Muitos combinam essas abordagens.'
+  tese:
+    texto: No soar da sétima trombeta, vozes no céu anunciam que o reino do mundo passou a pertencer ao Senhor e ao seu Cristo, que reinará para sempre.
+    ref: Apocalipse 11:15
+  divisoes:
+    - cap: Cap. 1–3
+      titulo: Cristo e as igrejas
+      texto: A visão do Cristo glorioso e sete cartas.
+    - cap: Cap. 4–16
+      titulo: O trono e os juízos
+      texto: Selos, trombetas, o dragão e as taças.
+    - cap: Cap. 17–22
+      titulo: Vitória e nova criação
+      texto: Queda da Babilônia e a nova Jerusalém.
+secoes:
+  - id: visoes
+    nav: Visões
+    tag: Parte 2
+    titulo: Esboço das visões
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–3
+        titulo: '"O que você viu" e as sete igrejas'
+        itens:
+          - titulo: O Filho do Homem entre os candelabros
+            texto: Em Patmos, João vê Cristo glorioso caminhando entre sete candelabros, que representam as igrejas.
+            ref: Apocalipse 1:9-20
+          - titulo: Cartas a Éfeso, Esmirna, Pérgamo e Tiatira
+            texto: Elogios e correções — amor abandonado, perseguição, tolerância à idolatria e falsos ensinos.
+            ref: Apocalipse 2
+          - titulo: Cartas a Sardes, Filadélfia e Laodiceia
+            texto: Uma igreja de aparência viva mas morta, uma fiel e fraca, e uma morna e autossuficiente.
+            ref: Apocalipse 3
+      - cap: Bloco 2 · Cap. 4–16
+        titulo: O trono, o Cordeiro e os juízos
+        itens:
+          - titulo: O trono e o Cordeiro
+            texto: João vê a adoração celestial; só o Cordeiro que foi morto é digno de abrir o livro selado.
+            ref: Apocalipse 4–5
+          - titulo: Os sete selos
+            texto: Cavaleiros, guerra, fome e morte; um intervalo mostra os servos de Deus selados e uma multidão incontável diante do trono.
+            ref: Apocalipse 6:1–8:5
+          - titulo: As sete trombetas
+            texto: Juízos parciais sobre a terra; as duas testemunhas profetizam, e a sétima trombeta anuncia o reino de Deus.
+            ref: Apocalipse 8:6–11:19
+          - titulo: A mulher, o dragão e as bestas
+            texto: O dragão persegue a mulher e seu filho; duas bestas exigem adoração e impõem sua marca.
+            ref: Apocalipse 12–14
+          - titulo: As sete taças
+            texto: Os juízos finais da ira de Deus, até o anúncio "está feito".
+            ref: Apocalipse 15–16
+      - cap: Bloco 3 · Cap. 17–22
+        titulo: A vitória final
+        itens:
+          - titulo: A queda da Babilônia
+            texto: A grande cidade, símbolo do poder opressor e sedutor, é julgada; o céu celebra as bodas do Cordeiro.
+            ref: Apocalipse 17:1–19:10
+          - titulo: O cavaleiro do cavalo branco
+            texto: Cristo, a Palavra de Deus, vence a besta e o falso profeta.
+            ref: Apocalipse 19:11-21
+          - titulo: Os mil anos e o juízo final
+            texto: Satanás é preso e depois derrotado; os mortos são julgados diante do grande trono branco.
+            ref: Apocalipse 20
+          - titulo: A nova Jerusalém
+            texto: Novo céu e nova terra; Deus habita com seu povo, e não há mais morte, choro nem dor.
+            ref: Apocalipse 21:1–22:5
+          - titulo: '"Venho em breve"'
+            texto: Epílogo com a promessa da volta de Jesus e o convite a quem tem sede.
+            ref: Apocalipse 22:6-21
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Figuras e símbolos
+    tipo: pessoas
+    pessoas:
+      - nome: João
+        papel: mission
+        funcao: Vidente em Patmos
+        texto: Exilado "por causa da palavra de Deus", recebe as visões e as registra para as igrejas.
+        ref: Ap 1:1-2, 9
+      - nome: O Cordeiro
+        papel: jerusalem
+        funcao: Cristo vitorioso
+        texto: Aparece como um Cordeiro que foi morto, mas está de pé — o único digno de abrir o livro.
+        ref: Ap 5:6-14
+      - nome: A mulher vestida de sol
+        papel: supporting
+        funcao: O povo de Deus
+        texto: Dá à luz um filho que governará as nações e é protegida no deserto contra o dragão.
+        ref: Ap 12:1-6
+      - nome: As duas testemunhas
+        papel: supporting
+        funcao: Profetas fiéis
+        texto: Profetizam, são mortas e ressuscitadas diante de todos — imagem do testemunho da igreja.
+        ref: Ap 11:3-12
+      - nome: O dragão
+        papel: antagonist
+        funcao: Satanás
+        texto: A antiga serpente, expulsa do céu, que faz guerra contra o povo de Deus e é finalmente derrotada.
+        ref: Ap 12:9; 20:2, 10
+      - nome: A besta e o falso profeta
+        papel: antagonist
+        funcao: Poder político e religioso
+        texto: Exigem adoração e impõem uma marca; o número 666 é associado à besta.
+        ref: Ap 13; 19:20
+        destaque: true
+      - nome: Babilônia, a grande prostituta
+        papel: antagonist
+        funcao: Cidade opressora
+        texto: Símbolo do poder econômico e idólatra que seduz as nações; muitos a associam a Roma.
+        ref: Ap 17–18

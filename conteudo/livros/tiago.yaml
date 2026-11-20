@@ -1,0 +1,119 @@
+nome: Tiago
+kicker: Guia de estudo pessoal · Carta geral
+lede: Uma carta de sabedoria prática, direta como um provérbio, que insiste num ponto — a fé verdadeira aparece na vida, nas palavras e no cuidado com o próximo.
+stats:
+  - n: '5'
+    l: capítulos
+  - n: ~45–62 d.C.
+    l: data aproximada
+  - n: Sabedoria
+    l: estilo prático
+  - n: Tiago
+    l: irmão de Jesus
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Tiago, irmão de Jesus e líder da igreja de Jerusalém (At 15:13; Gl 1:19). Alguns estudiosos propõem outro autor, de data posterior.
+    - titulo: Destinatário
+      texto: 'As "doze tribos na dispersão" — cristãos de origem judaica espalhados fora da Judeia.'
+    - titulo: Data provável
+      texto: Entre meados dos anos 40 e 62 d.C., ano da morte de Tiago; pode ser um dos escritos mais antigos do Novo Testamento.
+    - titulo: Gênero
+      texto: Carta com estilo sapiencial, próxima de Provérbios e do Sermão do Monte; muitos imperativos e imagens do dia a dia.
+    - titulo: Tema central
+      texto: Fé que se prova em obras — perseverança, controle da língua, justiça com os pobres.
+    - titulo: Fé e obras
+      texto: Tiago não contradiz Paulo; combate uma fé apenas verbal. Paulo fala de como somos justificados; Tiago, de como a fé verdadeira se mostra.
+  tese:
+    texto: Não basta ouvir a palavra; quem só ouve e não pratica engana a si mesmo.
+    ref: Tiago 1:22
+  divisoes:
+    - cap: Cap. 1
+      titulo: Provações e palavra
+      texto: Perseverança, sabedoria e prática.
+    - cap: Cap. 2–3
+      titulo: Fé que age
+      texto: Sem favoritismo, fé com obras, domínio da língua.
+    - cap: Cap. 4–5
+      titulo: Humildade e paciência
+      texto: Contra o orgulho e a injustiça; oração e cuidado mútuo.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1
+        titulo: A fé posta à prova
+        itens:
+          - titulo: Alegria nas provações
+            texto: As dificuldades produzem perseverança; quem precisa de sabedoria deve pedir a Deus com fé.
+            ref: Tiago 1:2-12
+          - titulo: A origem da tentação
+            texto: Deus não tenta ninguém; a tentação nasce do próprio desejo. De Deus vem toda boa dádiva.
+            ref: Tiago 1:13-18
+          - titulo: Ouvir e praticar
+            texto: Ser pronto para ouvir e lento para falar; a religião pura cuida dos órfãos e das viúvas.
+            ref: Tiago 1:19-27
+      - cap: Bloco 2 · Cap. 2–3
+        titulo: Fé que se vê
+        itens:
+          - titulo: Sem favoritismo
+            texto: Honrar o rico e desprezar o pobre na reunião contradiz a lei do amor ao próximo.
+            ref: Tiago 2:1-13
+          - titulo: Fé sem obras é morta
+            texto: Desejar o bem a quem passa fome sem ajudar é inútil. Abraão e Raabe mostraram a fé em atitudes.
+            ref: Tiago 2:14-26
+          - titulo: O poder da língua
+            texto: Como o leme de um navio ou uma faísca na floresta, a língua é pequena, mas causa grandes estragos.
+            ref: Tiago 3:1-12
+          - titulo: A sabedoria do alto
+            texto: A sabedoria verdadeira é pura, pacífica e cheia de misericórdia, ao contrário da inveja e da ambição.
+            ref: Tiago 3:13-18
+      - cap: Bloco 3 · Cap. 4–5
+        titulo: Humildade, justiça e oração
+        itens:
+          - titulo: Brigas e amizade com o mundo
+            texto: Os conflitos nascem dos desejos; Deus resiste aos orgulhosos e dá graça aos humildes.
+            ref: Tiago 4:1-10
+          - titulo: Não julgar, não presumir
+            texto: Não falar mal do irmão nem planejar o futuro como se ele estivesse garantido — a vida é como neblina.
+            ref: Tiago 4:11-17
+          - titulo: Advertência aos ricos
+            texto: Denúncia dos que acumulam riqueza retendo o salário dos trabalhadores.
+            ref: Tiago 5:1-6
+          - titulo: Paciência e oração da fé
+            texto: Esperar a vinda do Senhor como o lavrador espera a chuva; orar pelos doentes e confessar pecados uns aos outros.
+            ref: Tiago 5:7-20
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Abraão
+        papel: supporting
+        funcao: Exemplo de fé em ação
+        texto: Mostrou sua fé ao oferecer Isaque; foi chamado amigo de Deus.
+        ref: Tg 2:21-23
+      - nome: Raabe
+        papel: supporting
+        funcao: Exemplo inesperado
+        texto: Colocada ao lado de Abraão por ter acolhido e protegido os mensageiros.
+        ref: Tg 2:25
+        destaque: true
+      - nome: Jó
+        papel: supporting
+        funcao: Modelo de perseverança
+        texto: Lembrado como quem suportou o sofrimento e viu o fim que o Senhor lhe deu.
+        ref: Tg 5:11
+      - nome: Elias
+        papel: jerusalem
+        funcao: Profeta que orou
+        texto: Um homem como nós, cuja oração fervorosa fechou e abriu os céus.
+        ref: Tg 5:17-18
+      - nome: Os ricos opressores
+        papel: antagonist
+        funcao: Alvo da denúncia
+        texto: Vivem no luxo enquanto retêm o salário de quem trabalha em seus campos.
+        ref: Tg 5:1-6

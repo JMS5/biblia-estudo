@@ -1,0 +1,119 @@
+nome: Hebreus
+kicker: Guia de estudo pessoal · Carta geral
+lede: Um sermão escrito para cristãos tentados a voltar atrás, mostrando que Jesus é superior a tudo o que veio antes — anjos, Moisés, sacerdócio e sacrifícios — e que vale a pena perseverar na fé.
+stats:
+  - n: '13'
+    l: capítulos
+  - n: ~60–69 d.C.
+    l: antes de 70 d.C.
+  - n: Cristo superior
+    l: tema central
+  - n: Anônimo
+    l: autor desconhecido
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido. Parte da igreja antiga atribuiu a carta a Paulo; outros sugeriram Barnabé ou Apolo. O texto não traz o nome do autor.
+    - titulo: Destinatário
+      texto: Cristãos de origem judaica, provavelmente em Roma ou na Itália (Hb 13:24), que enfrentavam perseguição e desânimo.
+    - titulo: Data provável
+      texto: Antes de 70 d.C. — o texto fala do culto no templo como algo ainda em funcionamento e não menciona sua destruição.
+    - titulo: Gênero
+      texto: Uma "palavra de exortação" (Hb 13:22) — mais sermão do que carta, com saudações apenas no final.
+    - titulo: Tema central
+      texto: Jesus é a revelação final de Deus e o sumo sacerdote perfeito; por isso, não se deve abandoná-lo.
+    - titulo: Advertências
+      texto: Cinco alertas atravessam o livro (caps. 2, 3–4, 5–6, 10 e 12), chamando a não desviar, não endurecer o coração e não desistir.
+  tese:
+    texto: Deus, que antes falou muitas vezes e de muitas maneiras por meio dos profetas, nestes últimos dias falou de forma definitiva por meio do Filho.
+    ref: Hebreus 1:1-2
+  divisoes:
+    - cap: Cap. 1:1–4:13
+      titulo: O Filho superior
+      texto: Maior que os anjos e que Moisés.
+    - cap: Cap. 4:14–10:18
+      titulo: O sumo sacerdote superior
+      texto: Novo sacerdócio, nova aliança, sacrifício único.
+    - cap: Cap. 10:19–13:25
+      titulo: Perseverar pela fé
+      texto: Exemplos de fé, disciplina e vida em comunidade.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura da carta
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–4
+        titulo: Jesus, o Filho acima de todos
+        itens:
+          - titulo: Superior aos anjos
+            texto: O Filho é o reflexo da glória de Deus e está assentado à sua direita; os anjos são servos. Primeiro alerta contra o desvio.
+            ref: Hebreus 1:1–2:4
+          - titulo: Feito semelhante aos irmãos
+            texto: Jesus se tornou humano e sofreu para vencer a morte e socorrer os que são tentados.
+            ref: Hebreus 2:5-18
+          - titulo: Superior a Moisés e o descanso de Deus
+            texto: Moisés foi servo fiel na casa; Cristo é o Filho sobre ela. A geração do deserto não entrou no descanso por incredulidade.
+            ref: Hebreus 3:1–4:13
+      - cap: Bloco 2 · Cap. 4–10
+        titulo: Jesus, o sumo sacerdote
+        itens:
+          - titulo: Um sacerdote que se compadece
+            texto: Jesus foi tentado em tudo, sem pecado; por isso podemos nos aproximar do trono da graça com confiança.
+            ref: Hebreus 4:14–5:10
+          - titulo: Alerta contra a imaturidade
+            texto: Os leitores deveriam estar ensinando, mas ainda precisam de leite. A esperança é uma âncora firme.
+            ref: Hebreus 5:11–6:20
+          - titulo: Segundo a ordem de Melquisedeque
+            texto: O sacerdócio de Jesus é eterno e superior ao dos levitas, como o de Melquisedeque, a quem Abraão deu o dízimo.
+            ref: Hebreus 7
+          - titulo: Nova aliança e sacrifício único
+            texto: O tabernáculo era sombra; Cristo entrou no santuário celestial e se ofereceu uma vez por todas, inaugurando a nova aliança prometida em Jeremias.
+            ref: Hebreus 8:1–10:18
+      - cap: Bloco 3 · Cap. 10–13
+        titulo: Viver pela fé até o fim
+        itens:
+          - titulo: Aproximar-se e não desistir
+            texto: Com acesso aberto a Deus, os leitores devem permanecer firmes, congregar-se e não abandonar a confiança.
+            ref: Hebreus 10:19-39
+          - titulo: A galeria da fé
+            texto: De Abel a Raabe e aos profetas, uma lista de pessoas que confiaram em Deus sem ver o cumprimento das promessas.
+            ref: Hebreus 11
+          - titulo: Correr olhando para Jesus
+            texto: Como numa corrida, deixar o peso do pecado e suportar a disciplina de Deus como filhos amados.
+            ref: Hebreus 12:1-13
+          - titulo: O monte Sião e exortações finais
+            texto: Não chegamos ao Sinai aterrorizante, mas à cidade do Deus vivo. Seguem conselhos práticos e saudações.
+            ref: Hebreus 12:14–13:25
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Melquisedeque
+        papel: supporting
+        funcao: Rei de Salém e sacerdote
+        texto: Figura misteriosa de Gênesis que abençoa Abraão; serve de modelo para o sacerdócio eterno de Jesus.
+        ref: Hb 5:6-10; 7:1-17
+      - nome: Moisés
+        papel: jerusalem
+        funcao: Servo fiel na casa de Deus
+        texto: Comparado a Jesus como servo diante do Filho; também lembrado na galeria da fé.
+        ref: Hb 3:1-6; 11:23-29
+      - nome: Abraão
+        papel: supporting
+        funcao: Patriarca da fé
+        texto: Saiu sem saber para onde ia e ofereceu Isaque, confiando que Deus podia ressuscitar os mortos.
+        ref: Hb 6:13-15; 11:8-19
+      - nome: Raabe
+        papel: supporting
+        funcao: Mulher de Jericó
+        texto: Uma estrangeira, conhecida como prostituta, citada na galeria da fé ao lado dos patriarcas por ter acolhido os espias.
+        ref: Hb 11:31
+        destaque: true
+      - nome: Timóteo
+        papel: mission
+        funcao: Colaborador recém-libertado
+        texto: O autor anuncia que Timóteo foi solto e talvez o acompanhe numa visita.
+        ref: Hb 13:23
