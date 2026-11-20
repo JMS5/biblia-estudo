@@ -1,0 +1,122 @@
+nome: Levítico
+kicker: Guia de estudo pessoal · Pentateuco
+lede: O manual de santidade de Israel — como um povo pecador pode viver na presença de um Deus santo, por meio de sacrifícios, sacerdotes, pureza e uma vida ética no dia a dia.
+stats:
+  - n: '27'
+    l: capítulos
+  - n: ~1 mês
+    l: no monte Sinai
+  - n: Santidade
+    l: tema central
+  - n: Moisés
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Tradicionalmente Moisés, que recebe as instruções de Deus na tenda do encontro (Lv 1:1). Muitos estudiosos atribuem o material a círculos sacerdotais ao longo do tempo.
+    - titulo: Destinatário
+      texto: Os sacerdotes levitas e todo o povo de Israel acampado no Sinai.
+    - titulo: Data e local
+      texto: As instruções são dadas no Sinai, no mês entre a montagem do tabernáculo (Êx 40:17) e a partida (Nm 1:1).
+    - titulo: Gênero
+      texto: Lei e instruções rituais, com breves trechos narrativos (caps. 8–10 e 24).
+    - titulo: Tema central
+      texto: Deus é santo e chama seu povo a ser santo, tanto no culto quanto nas relações.
+    - titulo: Por que estudar
+      texto: Ajuda a entender sacrifício, expiação e sacerdócio — conceitos que Hebreus aplica à obra de Cristo.
+  tese:
+    texto: Deus manda dizer ao povo que sejam santos, porque ele, o Senhor seu Deus, é santo.
+    ref: Levítico 19:2
+  divisoes:
+    - cap: Cap. 1–10
+      titulo: Sacrifícios e sacerdócio
+      texto: Como se aproximar de Deus.
+    - cap: Cap. 11–16
+      titulo: Pureza e expiação
+      texto: Limpo e impuro; o Dia da Expiação.
+    - cap: Cap. 17–27
+      titulo: Código de santidade
+      texto: Vida santa, festas e jubileu.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura do livro
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–10
+        titulo: Aproximar-se de Deus
+        itens:
+          - titulo: As cinco ofertas
+            texto: Holocausto, oferta de cereais, oferta de comunhão, oferta pelo pecado e oferta pela culpa — cada uma com seu sentido.
+            ref: Levítico 1–7
+          - titulo: Consagração dos sacerdotes
+            texto: Arão e seus filhos são ordenados; o fogo de Deus consome a primeira oferta.
+            ref: Levítico 8–9
+          - titulo: O fogo estranho
+            texto: Nadabe e Abiú oferecem fogo não autorizado e morrem — lembrete de que Deus deve ser tratado como santo.
+            ref: Levítico 10
+      - cap: Bloco 2 · Cap. 11–16
+        titulo: Puro e impuro
+        itens:
+          - titulo: Alimentos puros e impuros
+            texto: Animais que podem ou não ser comidos, marcando Israel como povo separado.
+            ref: Levítico 11
+          - titulo: Purificação
+            texto: Regras após o parto, para doenças de pele, mofo e fluxos do corpo.
+            ref: Levítico 12–15
+          - titulo: O Dia da Expiação
+            texto: Uma vez por ano, o sumo sacerdote entra no Santo dos Santos; um bode é sacrificado e outro, o bode emissário, leva os pecados para o deserto.
+            ref: Levítico 16
+      - cap: Bloco 3 · Cap. 17–27
+        titulo: Santidade no dia a dia
+        itens:
+          - titulo: O sangue e a vida
+            texto: A vida está no sangue, que é dado para fazer expiação.
+            ref: Levítico 17
+          - titulo: Ética e amor ao próximo
+            texto: Leis sobre sexualidade, justiça e cuidado com o pobre e o estrangeiro — inclusive "ame o próximo como a si mesmo".
+            ref: Levítico 18–20
+          - titulo: Santidade dos sacerdotes
+            texto: Exigências especiais para quem serve no santuário.
+            ref: Levítico 21–22
+          - titulo: As festas anuais
+            texto: Sábado, Páscoa, Pentecostes, Trombetas, Expiação e Tabernáculos.
+            ref: Levítico 23
+          - titulo: Ano sabático e jubileu
+            texto: A terra descansa a cada sete anos; no jubileu, a cada cinquenta, terras voltam às famílias e escravos são libertos.
+            ref: Levítico 25
+          - titulo: Bênçãos, maldições e votos
+            texto: Consequências da obediência e da desobediência; regras sobre votos e ofertas dedicadas.
+            ref: Levítico 26–27
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Moisés
+        papel: jerusalem
+        funcao: Mediador das instruções
+        texto: Recebe de Deus as leis e conduz a consagração dos sacerdotes.
+        ref: Lv 1:1; 8
+      - nome: Arão
+        papel: jerusalem
+        funcao: Sumo sacerdote
+        texto: Consagrado para oferecer sacrifícios e realizar o Dia da Expiação.
+        ref: Lv 8–9; 16
+      - nome: Nadabe e Abiú
+        papel: antagonist
+        funcao: Filhos de Arão
+        texto: Logo após a ordenação, oferecem fogo estranho e morrem diante do Senhor.
+        ref: Lv 10:1-3
+        destaque: true
+      - nome: Eleazar e Itamar
+        papel: supporting
+        funcao: Sacerdotes
+        texto: Os filhos de Arão que continuam o serviço sacerdotal.
+        ref: Lv 10:6-20
+      - nome: O blasfemo
+        papel: antagonist
+        funcao: Filho de mãe israelita e pai egípcio
+        texto: Amaldiçoa o nome de Deus durante uma briga; o caso origina a lei sobre blasfêmia.
+        ref: Lv 24:10-23

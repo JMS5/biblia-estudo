@@ -1,0 +1,123 @@
+nome: Deuteronômio
+kicker: Guia de estudo pessoal · Pentateuco
+lede: Os discursos de despedida de Moisés à nova geração, às portas da terra prometida — relembrar o que Deus fez, renovar a aliança e escolher a vida, amando o Senhor de todo o coração.
+stats:
+  - n: '34'
+    l: capítulos
+  - n: 40º ano
+    l: nas planícies de Moabe
+  - n: '3'
+    l: grandes discursos
+  - n: Moisés
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Os discursos são atribuídos a Moisés; o relato de sua morte (cap. 34) foi acrescentado depois. Muitos estudiosos ligam a forma final ao "livro da lei" encontrado no tempo do rei Josias (2 Rs 22).
+    - titulo: Destinatário
+      texto: A nova geração de Israel, prestes a atravessar o Jordão.
+    - titulo: Data e local
+      texto: No fim dos quarenta anos no deserto, nas planícies de Moabe, pouco antes da morte de Moisés.
+    - titulo: Gênero
+      texto: Discursos e lei em forma de renovação de aliança, semelhante aos tratados do antigo Oriente.
+    - titulo: Tema central
+      texto: Amar e obedecer ao único Deus, lembrando de sua graça, para viver bem na terra.
+    - titulo: Jesus e Deuteronômio
+      texto: Jesus responde às três tentações no deserto citando Deuteronômio e o chama de primeiro mandamento (Mt 4:1-11; 22:37).
+  tese:
+    texto: Ouça, Israel — o Senhor é o nosso Deus, o único Senhor; ame-o de todo o coração, de toda a alma e com todas as forças.
+    ref: Deuteronômio 6:4-5
+  divisoes:
+    - cap: Cap. 1–4
+      titulo: Lembrar
+      texto: Primeiro discurso — a história desde o Sinai.
+    - cap: Cap. 5–26
+      titulo: Obedecer
+      texto: Segundo discurso — mandamentos e leis.
+    - cap: Cap. 27–34
+      titulo: Escolher a vida
+      texto: Bênçãos, maldições, sucessão e morte de Moisés.
+secoes:
+  - id: estrutura
+    nav: Estrutura
+    tag: Parte 2
+    titulo: Estrutura dos discursos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–4
+        titulo: O primeiro discurso
+        itens:
+          - titulo: Recordando a jornada
+            texto: Moisés lembra a saída de Horebe, a incredulidade em Cades e as vitórias a leste do Jordão.
+            ref: Deuteronômio 1–3
+          - titulo: Apelo à obediência
+            texto: Não acrescentar nem tirar dos mandamentos e não fazer imagens — Deus não foi visto em forma alguma no Sinai.
+            ref: Deuteronômio 4
+      - cap: Bloco 2 · Cap. 5–26
+        titulo: O segundo discurso
+        itens:
+          - titulo: Os dez mandamentos repetidos
+            texto: A aliança do Sinai é reafirmada para a nova geração.
+            ref: Deuteronômio 5
+          - titulo: O Shemá
+            texto: Amar a Deus e ensinar seus mandamentos aos filhos, em casa e pelo caminho.
+            ref: Deuteronômio 6
+          - titulo: Não esquecer na fartura
+            texto: O deserto ensinou que o ser humano não vive só de pão; na prosperidade, o perigo é esquecer de Deus.
+            ref: Deuteronômio 8
+          - titulo: Um só lugar de culto
+            texto: Destruir os altares pagãos e adorar no lugar que Deus escolher.
+            ref: Deuteronômio 12
+          - titulo: Um profeta como Moisés
+            texto: Deus promete levantar um profeta a quem o povo deve ouvir; critérios para reconhecer falsos profetas.
+            ref: Deuteronômio 18:15-22
+          - titulo: Justiça e cuidado social
+            texto: Leis de proteção ao estrangeiro, ao órfão e à viúva, salários justos e a oferta das primícias.
+            ref: Deuteronômio 24; 26
+      - cap: Bloco 3 · Cap. 27–34
+        titulo: Renovação da aliança
+        itens:
+          - titulo: Bênçãos e maldições
+            texto: Ritual nos montes Ebal e Gerizim; consequências da obediência e da desobediência.
+            ref: Deuteronômio 27–28
+          - titulo: Escolher a vida
+            texto: O mandamento não está distante; diante da vida e da morte, Moisés exorta a escolher a vida.
+            ref: Deuteronômio 30:11-20
+          - titulo: Josué e o cântico de Moisés
+            texto: Josué é encorajado a ser forte e corajoso; Moisés ensina um cântico como testemunho.
+            ref: Deuteronômio 31–32
+          - titulo: Bênção e morte de Moisés
+            texto: Moisés abençoa as tribos, vê a terra do alto do monte Nebo e morre; não houve profeta como ele.
+            ref: Deuteronômio 33–34
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Moisés
+        papel: jerusalem
+        funcao: Orador e legislador
+        texto: Aos 120 anos, faz seus últimos discursos e morre à vista da terra prometida.
+        ref: Dt 1:1-5; 34:1-7
+      - nome: Josué
+        papel: mission
+        funcao: Sucessor
+        texto: Cheio do espírito de sabedoria, recebe a missão de conduzir o povo à terra.
+        ref: Dt 31:1-8; 34:9
+      - nome: Calebe
+        papel: supporting
+        funcao: O espia fiel
+        texto: Lembrado como exceção da geração incrédula.
+        ref: Dt 1:34-36
+      - nome: Seom e Ogue
+        papel: antagonist
+        funcao: Reis amorreus
+        texto: Derrotados a leste do Jordão; Ogue é lembrado por sua enorme cama de ferro.
+        ref: Dt 2:26–3:11
+        destaque: true
+      - nome: Os levitas
+        papel: supporting
+        funcao: Tribo sacerdotal
+        texto: Sem herança de terra, vivem das ofertas e guardam o livro da lei.
+        ref: Dt 18:1-8; 31:24-26

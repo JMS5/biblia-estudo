@@ -1,0 +1,175 @@
+nome: Êxodo
+kicker: Guia de estudo pessoal · Pentateuco
+lede: Deus ouve o clamor de um povo escravizado no Egito, liberta-o com mão forte, faz aliança com ele no monte Sinai e passa a habitar no meio dele, no tabernáculo.
+stats:
+  - n: '40'
+    l: capítulos
+  - n: ~1446 ou ~1260 a.C.
+    l: data debatida do êxodo
+  - n: Libertação
+    l: tema central
+  - n: Moisés
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Tradicionalmente Moisés, que aparece escrevendo em alguns trechos (Êx 17:14; 24:4). Muitos estudiosos veem uma composição em etapas.
+    - titulo: Destinatário
+      texto: O povo de Israel, para lembrar sua libertação e as bases de sua aliança com Deus.
+    - titulo: Data
+      texto: A saída do Egito é datada por volta de 1446 a.C. (leitura de 1 Rs 6:1) ou de 1260 a.C. (dados arqueológicos); a questão segue em debate.
+    - titulo: Gênero
+      texto: Narrativa com grandes blocos de leis e instruções para o culto.
+    - titulo: Tema central
+      texto: Deus liberta seu povo para que ele o sirva e para habitar no meio dele.
+    - titulo: Páscoa
+      texto: A noite da libertação origina a festa da Páscoa, que o Novo Testamento liga à morte de Jesus, o Cordeiro.
+  tese:
+    texto: Deus lembra ao povo que o carregou como em asas de águia até si; se guardarem a aliança, serão sua propriedade especial, um reino de sacerdotes e uma nação santa.
+    ref: Êxodo 19:4-6
+  divisoes:
+    - cap: Cap. 1–18
+      titulo: Libertação
+      texto: Escravidão, pragas, Páscoa e travessia do mar.
+    - cap: Cap. 19–24
+      titulo: Aliança no Sinai
+      texto: Os dez mandamentos e as leis da aliança.
+    - cap: Cap. 25–40
+      titulo: Deus no meio do povo
+      texto: Tabernáculo, bezerro de ouro e glória.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–18
+        titulo: Do Egito ao deserto
+        itens:
+          - titulo: Escravidão e nascimento de Moisés
+            texto: Um novo faraó oprime os israelitas e manda matar os meninos; Moisés é salvo num cesto e criado no palácio.
+            ref: Êxodo 1–2
+          - titulo: A sarça ardente
+            texto: Deus se revela a Moisés como "Eu Sou" e o envia para libertar o povo.
+            ref: Êxodo 3–4
+          - titulo: As dez pragas
+            texto: Diante da resistência do faraó, Deus envia pragas que desmascaram os deuses do Egito.
+            ref: Êxodo 5–11
+          - titulo: A Páscoa e a saída
+            texto: O sangue do cordeiro protege as casas na noite da morte dos primogênitos; Israel deixa o Egito.
+            ref: Êxodo 12–13
+          - titulo: A travessia do mar
+            texto: Deus abre o mar para Israel passar e o fecha sobre o exército egípcio; Moisés e Miriã cantam.
+            ref: Êxodo 14–15
+          - titulo: Provisão no deserto
+            texto: Maná, codornizes, água da rocha e vitória sobre Amaleque; Jetro aconselha Moisés a dividir o trabalho.
+            ref: Êxodo 16–18
+      - cap: Bloco 2 · Capítulos 19–24
+        titulo: A aliança no Sinai
+        itens:
+          - titulo: Chegada ao monte
+            texto: Entre trovões e fumaça, Deus se manifesta e o povo se prepara para ouvi-lo.
+            ref: Êxodo 19
+          - titulo: Os dez mandamentos
+            texto: As palavras fundamentais da aliança, sobre a relação com Deus e com o próximo.
+            ref: Êxodo 20:1-21
+          - titulo: O livro da aliança
+            texto: Leis sobre escravos, violência, propriedade, justiça e festas.
+            ref: Êxodo 20:22–23:33
+          - titulo: A aliança selada
+            texto: O povo promete obedecer, a aliança é confirmada com sangue e os líderes veem a glória de Deus.
+            ref: Êxodo 24
+      - cap: Bloco 3 · Capítulos 25–40
+        titulo: A presença de Deus
+        itens:
+          - titulo: Instruções do tabernáculo
+            texto: Modelo da tenda, da arca, dos utensílios e das vestes sacerdotais, onde Deus encontrará o povo.
+            ref: Êxodo 25–31
+          - titulo: O bezerro de ouro
+            texto: Enquanto Moisés está no monte, o povo faz um ídolo; Moisés quebra as tábuas da lei.
+            ref: Êxodo 32
+          - titulo: Intercessão e glória
+            texto: Moisés pede que Deus continue com o povo e vê sua glória passar; a aliança é renovada.
+            ref: Êxodo 33–34
+          - titulo: A glória enche o tabernáculo
+            texto: O povo constrói tudo conforme o modelo, e a nuvem da glória de Deus enche a tenda.
+            ref: Êxodo 35–40
+  - id: jornada
+    nav: Jornada
+    tag: Parte 3
+    titulo: A jornada do Egito ao Sinai
+    tipo: viagens
+    viagens:
+      - titulo: Do Egito ao monte Sinai
+        ref: Êxodo 12:37 – 19:2
+        rota: [Ramessés, Sucote, Etã, mar, Mara, Elim, deserto de Sim, Refidim, Sinai]
+        paradas:
+          - local: Ramessés e Sucote
+            texto: Cerca de seiscentos mil homens, além de mulheres e crianças, saem do Egito.
+            ref: Êx 12:37-42
+          - local: O mar
+            texto: Travessia a pé enxuto do mar Vermelho (ou "mar dos Juncos"), guiados pela coluna de nuvem e de fogo.
+            ref: Êx 13:17–14:31
+          - local: Mara
+            texto: As águas amargas se tornam doces depois que Moisés lança nelas um pedaço de madeira.
+            ref: Êx 15:22-26
+          - local: Elim
+            texto: Um oásis com doze fontes e setenta palmeiras.
+            ref: Êx 15:27
+          - local: Deserto de Sim
+            texto: Diante das reclamações, Deus envia o maná e as codornizes.
+            ref: Êx 16
+          - local: Refidim
+            texto: Água brota da rocha; Israel vence Amaleque enquanto Moisés mantém as mãos erguidas.
+            ref: Êx 17
+          - local: Sinai
+            texto: Três meses após a saída, o povo acampa diante do monte.
+            ref: Êx 19:1-2
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Moisés
+        papel: jerusalem
+        funcao: Libertador e mediador
+        texto: Criado no palácio, foge para Midiã e é chamado por Deus para tirar Israel do Egito e mediar a aliança.
+        ref: Êx 2–40
+      - nome: Arão
+        papel: jerusalem
+        funcao: Porta-voz e sumo sacerdote
+        texto: Irmão de Moisés, fala ao faraó em seu nome; é consagrado sacerdote, mas cede ao povo no bezerro de ouro.
+        ref: Êx 4:14-16; 28; 32
+      - nome: Miriã
+        papel: supporting
+        funcao: Profetisa
+        texto: Vigia o irmão no Nilo e lidera as mulheres no cântico após a travessia do mar.
+        ref: Êx 2:4-8; 15:20-21
+      - nome: Sifrá e Puá
+        papel: supporting
+        funcao: Parteiras hebreias
+        texto: Desobedecem ao faraó e preservam os meninos; seus nomes são registrados, enquanto o do faraó não.
+        ref: Êx 1:15-21
+        destaque: true
+      - nome: Faraó
+        papel: antagonist
+        funcao: Rei do Egito
+        texto: Endurece o coração diante das pragas e persegue Israel até o mar.
+        ref: Êx 5–14
+      - nome: Jetro
+        papel: supporting
+        funcao: Sogro de Moisés
+        texto: Sacerdote de Midiã que aconselha Moisés a nomear juízes para dividir o trabalho.
+        ref: Êx 3:1; 18
+      - nome: Josué
+        papel: mission
+        funcao: Auxiliar de Moisés
+        texto: Comanda a batalha contra Amaleque e acompanha Moisés ao monte.
+        ref: Êx 17:8-14; 24:13
+      - nome: Bezalel
+        papel: supporting
+        funcao: Artesão do tabernáculo
+        texto: Cheio do Espírito de Deus para trabalhar com arte na construção da tenda.
+        ref: Êx 31:1-11

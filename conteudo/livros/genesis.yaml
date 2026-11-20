@@ -1,0 +1,206 @@
+nome: Gênesis
+kicker: Guia de estudo pessoal · Pentateuco
+lede: O livro dos começos — a criação, a queda e a dispersão da humanidade, e a resposta de Deus ao escolher uma família, a de Abraão, por meio da qual pretende abençoar todas as nações.
+stats:
+  - n: '50'
+    l: capítulos
+  - n: Origens
+    l: da criação a José
+  - n: '4'
+    l: gerações de patriarcas
+  - n: Moisés
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: A tradição judaica e cristã atribui o Pentateuco a Moisés. Muitos estudiosos entendem que o texto reúne tradições antigas, organizadas e editadas ao longo de séculos.
+    - titulo: Destinatário
+      texto: O povo de Israel, que precisava conhecer sua origem e o Deus que o chamou.
+    - titulo: Data
+      texto: A tradição situa a escrita no tempo de Moisés (séc. XV–XIII a.C.); para outros, a forma final é do período do exílio ou pouco depois. Os patriarcas viveram por volta de 2000–1700 a.C.
+    - titulo: Gênero
+      texto: Narrativa de origens, com genealogias que marcam as etapas ("estas são as gerações de...").
+    - titulo: Tema central
+      texto: Deus cria tudo bom, a humanidade se rebela, e Deus inicia um plano de restauração por meio de uma aliança com Abraão.
+    - titulo: Protagonistas
+      texto: Os capítulos 1–11 tratam da humanidade toda; os capítulos 12–50 acompanham quatro gerações — Abraão, Isaque, Jacó e José.
+  tese:
+    texto: Deus promete a Abrão fazer dele uma grande nação, abençoá-lo e, por meio dele, abençoar todas as famílias da terra.
+    ref: Gênesis 12:2-3
+  divisoes:
+    - cap: Cap. 1–11
+      titulo: História primitiva
+      texto: Criação, queda, dilúvio e Babel.
+    - cap: Cap. 12–36
+      titulo: Os patriarcas
+      texto: Abraão, Isaque e Jacó.
+    - cap: Cap. 37–50
+      titulo: José
+      texto: Da cisterna ao palácio; Israel no Egito.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–11
+        titulo: O mundo criado e ferido
+        itens:
+          - titulo: A criação
+            texto: Em seis dias Deus ordena e preenche o mundo; o ser humano é criado à sua imagem. No sétimo dia, Deus descansa.
+            ref: Gênesis 1:1–2:3
+          - titulo: O Éden e a queda
+            texto: Adão e Eva desobedecem, comendo do fruto proibido; a relação com Deus, entre eles e com a criação se rompe.
+            ref: Gênesis 2:4–3:24
+          - titulo: Caim e Abel
+            texto: O primeiro homicídio mostra como o pecado se espalha rapidamente.
+            ref: Gênesis 4
+          - titulo: O dilúvio
+            texto: Diante da violência na terra, Deus envia o dilúvio, preserva Noé e sua família na arca e faz aliança com a criação.
+            ref: Gênesis 6–9
+          - titulo: A torre de Babel
+            texto: A humanidade tenta alcançar o céu para fazer um nome para si; Deus confunde as línguas e dispersa os povos.
+            ref: Gênesis 11:1-9
+      - cap: Bloco 2 · Capítulos 12–36
+        titulo: A família da promessa
+        itens:
+          - titulo: O chamado de Abrão
+            texto: Deus chama Abrão a deixar sua terra rumo a Canaã, com a promessa de descendência, terra e bênção.
+            ref: Gênesis 12:1-9
+          - titulo: A aliança
+            texto: Abrão crê em Deus e isso lhe é atribuído como justiça; recebe o nome Abraão e a circuncisão como sinal.
+            ref: Gênesis 15; 17
+          - titulo: Sodoma e Gomorra
+            texto: Abraão intercede pelas cidades; Ló é resgatado antes da destruição.
+            ref: Gênesis 18–19
+          - titulo: Isaque, nascimento e prova
+            texto: O filho prometido nasce na velhice de Sara; anos depois, Deus prova Abraão pedindo Isaque em sacrifício e provê um carneiro.
+            ref: Gênesis 21:1-7; 22:1-19
+          - titulo: Jacó e Esaú
+            texto: Jacó compra a primogenitura por um prato de comida e obtém, com engano, a bênção do pai.
+            ref: Gênesis 25:19-34; 27
+          - titulo: Jacó em Harã e Peniel
+            texto: Em fuga, sonha com uma escada em Betel; casa-se com Lia e Raquel e, ao voltar, luta com Deus e recebe o nome Israel.
+            ref: Gênesis 28–32
+      - cap: Bloco 3 · Capítulos 37–50
+        titulo: José e a ida ao Egito
+        itens:
+          - titulo: Vendido pelos irmãos
+            texto: O filho preferido de Jacó, com seus sonhos, desperta inveja e é vendido como escravo.
+            ref: Gênesis 37
+          - titulo: Do cárcere ao governo
+            texto: Preso injustamente no Egito, José interpreta os sonhos do faraó e se torna governador.
+            ref: Gênesis 39–41
+          - titulo: Reencontro e reconciliação
+            texto: A fome traz os irmãos ao Egito; José os testa e depois se revela, perdoando-os.
+            ref: Gênesis 42–45
+          - titulo: Israel no Egito
+            texto: Jacó e família se estabelecem em Gósen; Jacó abençoa os filhos. José afirma que Deus transformou o mal em bem.
+            ref: Gênesis 46–50
+  - id: jornadas
+    nav: Jornadas
+    tag: Parte 3
+    titulo: As jornadas dos patriarcas
+    tipo: viagens
+    viagens:
+      - titulo: A jornada de Abraão
+        ref: Gênesis 11:31 – 22:19
+        rota: [Ur dos caldeus, Harã, Siquém, Betel, Egito, Hebrom, Moriá]
+        paradas:
+          - local: Ur e Harã
+            texto: Terá sai de Ur com a família; em Harã, Deus chama Abrão a seguir para Canaã.
+            ref: Gn 11:31–12:5
+          - local: Siquém e Betel
+            texto: Abrão chega a Canaã, recebe a promessa da terra e constrói altares.
+            ref: Gn 12:6-9
+          - local: Egito
+            texto: Fugindo da fome, apresenta Sarai como irmã por medo; o faraó a devolve.
+            ref: Gn 12:10-20
+          - local: Hebrom
+            texto: Estabelece-se junto aos carvalhos de Manre, onde recebe a visita dos três mensageiros.
+            ref: Gn 13:18; 18:1-15
+          - local: Moriá
+            texto: O monte onde Abraão é provado com o pedido de oferecer Isaque.
+            ref: Gn 22:1-19
+      - titulo: A jornada de Jacó
+        ref: Gênesis 28 – 35
+        rota: [Berseba, Betel, Harã, Peniel, Siquém, Betel]
+        paradas:
+          - local: Betel
+            texto: Fugindo de Esaú, sonha com uma escada até o céu e recebe a promessa feita a Abraão.
+            ref: Gn 28:10-22
+          - local: Harã
+            texto: Trabalha vinte anos para Labão, casa-se com Lia e Raquel e forma uma grande família.
+            ref: Gn 29–31
+          - local: Peniel
+            texto: Luta durante a noite com um homem misterioso, fica manco e recebe o nome Israel.
+            ref: Gn 32:22-32
+          - local: Betel, de novo
+            texto: Volta ao lugar do sonho, remove os ídolos da família e renova a aliança.
+            ref: Gn 35:1-15
+      - titulo: A descida ao Egito
+        ref: Gênesis 37; 46 – 47
+        rota: [Hebrom, Dotã, Egito, Gósen]
+        paradas:
+          - local: Dotã
+            texto: Os irmãos jogam José numa cisterna e o vendem a mercadores.
+            ref: Gn 37:17-28
+          - local: Egito
+            texto: José passa de escravo e prisioneiro a governador.
+            ref: Gn 39–41
+          - local: Gósen
+            texto: Jacó e cerca de setenta pessoas se estabelecem na região fértil do delta do Nilo.
+            ref: Gn 46:28–47:12
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Adão e Eva
+        papel: supporting
+        funcao: Primeiro casal
+        texto: Criados à imagem de Deus e colocados no jardim, desobedecem e são expulsos do Éden.
+        ref: Gn 2–3
+      - nome: Noé
+        papel: jerusalem
+        funcao: Justo em sua geração
+        texto: Constrói a arca, é preservado no dilúvio e recebe a aliança do arco-íris.
+        ref: Gn 6–9
+      - nome: Abraão
+        papel: jerusalem
+        funcao: Pai da fé
+        texto: Deixa sua terra confiando em Deus, recebe a aliança e se torna pai de muitas nações.
+        ref: Gn 12–25
+      - nome: Sara
+        papel: supporting
+        funcao: Mãe da promessa
+        texto: Estéril até a velhice, ri da promessa e depois dá à luz Isaque.
+        ref: Gn 17:15-19; 18:9-15; 21:1-7
+      - nome: Melquisedeque
+        papel: supporting
+        funcao: Rei de Salém e sacerdote
+        texto: Aparece uma única vez, abençoa Abraão e recebe dele o dízimo — depois retomado em Salmos e Hebreus.
+        ref: Gn 14:18-20
+        destaque: true
+      - nome: Isaque
+        papel: supporting
+        funcao: Filho prometido
+        texto: Nasce de forma milagrosa, é poupado em Moriá e herda a promessa.
+        ref: Gn 21–27
+      - nome: Jacó (Israel)
+        papel: mission
+        funcao: Pai das doze tribos
+        texto: Astuto e enganador, é transformado por Deus ao longo da vida; seus doze filhos originam as tribos de Israel.
+        ref: Gn 25–50
+      - nome: Esaú
+        papel: supporting
+        funcao: Irmão de Jacó
+        texto: Despreza a primogenitura, mas anos depois recebe o irmão com perdão.
+        ref: Gn 25:29-34; 33:1-17
+      - nome: José
+        papel: mission
+        funcao: Governador do Egito
+        texto: Vendido pelos irmãos, chega ao poder e salva sua família da fome, perdoando quem o feriu.
+        ref: Gn 37–50
