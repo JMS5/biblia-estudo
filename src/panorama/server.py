@@ -98,6 +98,16 @@ class SiteServer(ThreadingHTTPServer):
     daemon_threads = True
 
 
+def ip_local() -> str:
+    """IP desta máquina na rede local (sem enviar nada: UDP não conecta de fato)."""
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        try:
+            s.connect(("10.255.255.255", 1))
+            return s.getsockname()[0]
+        except OSError:
+            return "127.0.0.1"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Serve o Panorama Bíblico localmente.")
     parser.add_argument("--host", default="127.0.0.1", help="endereço (use 0.0.0.0 para a rede local)")
@@ -128,6 +138,8 @@ def main() -> None:
     with httpd:
         url = f"http://{'localhost' if args.host in ('127.0.0.1', '0.0.0.0') else args.host}:{args.port}/"
         print(f"Servindo dist/ em {url}  (Ctrl+C para parar)")
+        if args.host == "0.0.0.0":
+            print(f"Na rede local:    http://{ip_local()}:{args.port}/")
         if args.open:
             webbrowser.open(url)
         try:
