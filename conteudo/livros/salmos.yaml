@@ -1,0 +1,143 @@
+nome: Salmos
+kicker: Guia de estudo pessoal · Poético e sapiencial
+lede: O livro de orações e cânticos de Israel — lamentos, louvores, confissões e gritos de confiança que cobrem toda a experiência humana diante de Deus e caminham do choro ao aleluia final.
+stats:
+  - n: '150'
+    l: salmos
+  - n: ~1000–400 a.C.
+    l: período de composição
+  - n: '5'
+    l: livros do saltério
+  - n: Vários
+    l: Davi, Asafe, Corá e outros
+panorama:
+  cards:
+    - titulo: Autores
+      texto: Davi aparece no título de 73 salmos; outros são atribuídos a Asafe, aos filhos de Corá, a Salomão, Moisés, Hemã e Etã. Cerca de cinquenta são anônimos.
+    - titulo: Destinatário
+      texto: O povo de Deus em adoração, no templo e na vida pessoal; foi o hinário de Israel e da igreja.
+    - titulo: Data
+      texto: De Moisés (Sl 90) ao pós-exílio (Sl 137); a coleção final foi organizada depois da volta da Babilônia.
+    - titulo: Gênero
+      texto: Poesia hebraica, baseada em paralelismo — a segunda linha repete, contrasta ou completa a primeira.
+    - titulo: Tema central
+      texto: Deus reina e é digno de confiança e louvor em toda circunstância.
+    - titulo: Tipos de salmos
+      texto: Louvor, lamento (o tipo mais comum), gratidão, sabedoria, salmos reais, de peregrinação e imprecatórios (que pedem justiça contra os inimigos).
+  tese:
+    texto: O último salmo convida tudo o que tem fôlego a louvar o Senhor.
+    ref: Salmos 150:6
+  divisoes:
+    - cap: Livros I–II · Sl 1–72
+      titulo: Orações de Davi
+      texto: Lamento, confiança e o rei ungido.
+    - cap: Livro III · Sl 73–89
+      titulo: Crise
+      texto: Templo destruído e aliança em dúvida.
+    - cap: Livros IV–V · Sl 90–150
+      titulo: Deus reina
+      texto: Peregrinação, Palavra e aleluias.
+secoes:
+  - id: estrutura
+    nav: Os cinco livros
+    tag: Parte 2
+    titulo: Os cinco livros dos Salmos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Livros I e II · Salmos 1–72
+        titulo: A voz de Davi
+        itens:
+          - titulo: O portal do saltério
+            texto: Os dois caminhos — o justo que medita na lei e o ímpio que se perde — e o rei ungido que Deus estabelece.
+            ref: Salmos 1–2
+          - titulo: O lamento do abandonado
+            texto: Começa com a pergunta "por que me abandonaste?", repetida por Jesus na cruz, e termina em louvor.
+            ref: Salmos 22
+          - titulo: O Senhor é meu pastor
+            texto: Confiança no cuidado de Deus, até no vale da sombra da morte.
+            ref: Salmos 23
+          - titulo: Sede de Deus
+            texto: Como a corça anseia pelas águas, a alma deseja a presença de Deus em meio à tristeza.
+            ref: Salmos 42–43
+          - titulo: Um coração puro
+            texto: A oração de arrependimento de Davi após o pecado com Bate-Seba.
+            ref: Salmos 51
+          - titulo: Oração pelo rei
+            texto: Pedido de um reinado justo e universal; encerra as orações de Davi.
+            ref: Salmos 72
+      - cap: Bloco 2 · Livro III · Salmos 73–89
+        titulo: Quando a fé balança
+        itens:
+          - titulo: A prosperidade dos ímpios
+            texto: Asafe quase perde a fé ao ver os maus prosperarem, até entrar no santuário e entender o fim deles.
+            ref: Salmos 73
+          - titulo: O templo em ruínas
+            texto: Lamentos pela destruição de Jerusalém e do santuário.
+            ref: Salmos 74; 79
+          - titulo: Saudade da casa de Deus
+            texto: Um dia nos átrios do Senhor vale mais que mil em outro lugar.
+            ref: Salmos 84
+          - titulo: Onde está a aliança?
+            texto: Celebra a promessa a Davi e termina perguntando por que ela parece ter falhado.
+            ref: Salmos 89
+      - cap: Bloco 3 · Livros IV e V · Salmos 90–150
+        titulo: O Senhor reina
+        itens:
+          - titulo: A oração de Moisés
+            texto: A eternidade de Deus diante da brevidade humana — "ensina-nos a contar os nossos dias".
+            ref: Salmos 90
+          - titulo: Bendize, ó minha alma
+            texto: Gratidão por perdão, cura e compaixão de um Deus que lembra que somos pó.
+            ref: Salmos 103
+          - titulo: O rei-sacerdote
+            texto: O Senhor diz ao meu senhor que se assente à sua direita — o salmo mais citado no Novo Testamento.
+            ref: Salmos 110
+          - titulo: O grande salmo da Palavra
+            texto: Um acróstico de 176 versículos, com uma estrofe para cada letra do alfabeto hebraico.
+            ref: Salmos 119
+          - titulo: Cânticos de peregrinação
+            texto: Quinze salmos curtos cantados por quem subia a Jerusalém para as festas.
+            ref: Salmos 120–134
+          - titulo: Junto aos rios da Babilônia
+            texto: O lamento dos exilados que não conseguem cantar em terra estranha.
+            ref: Salmos 137
+          - titulo: Aleluias finais
+            texto: Cinco salmos de louvor crescente fecham o livro.
+            ref: Salmos 146–150
+  - id: pessoas
+    nav: Autores
+    tag: Anexo
+    titulo: Autores e figuras
+    tipo: pessoas
+    pessoas:
+      - nome: Davi
+        papel: jerusalem
+        funcao: O "suave salmista de Israel"
+        texto: Pastor, músico e rei; muitos de seus salmos estão ligados a momentos de sua vida.
+        ref: Sl 3; 18; 51; 2 Sm 23:1
+      - nome: Asafe
+        papel: supporting
+        funcao: Chefe dos cantores
+        texto: Levita do tempo de Davi; doze salmos levam seu nome, muitos questionando a justiça de Deus.
+        ref: Sl 50; 73–83
+      - nome: Os filhos de Corá
+        papel: supporting
+        funcao: Família de levitas
+        texto: Descendentes do rebelde Coré que se tornaram músicos do templo — prova de restauração.
+        ref: Sl 42–49; 84–88
+        destaque: true
+      - nome: Moisés
+        papel: jerusalem
+        funcao: Autor do salmo mais antigo
+        texto: O Salmo 90 é atribuído a ele.
+        ref: Sl 90
+      - nome: Salomão
+        papel: supporting
+        funcao: Rei sábio
+        texto: Associado a dois salmos, sobre o reinado justo e sobre depender de Deus.
+        ref: Sl 72; 127
+      - nome: Os inimigos
+        papel: antagonist
+        funcao: Presença constante
+        texto: Perseguidores, mentirosos e opressores aparecem em muitos lamentos — o salmista entrega a Deus o desejo de justiça.
+        ref: Sl 3; 35; 109

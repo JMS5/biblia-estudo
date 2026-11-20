@@ -1,0 +1,114 @@
+nome: Eclesiastes
+kicker: Guia de estudo pessoal · Poético e sapiencial
+lede: Um sábio examina tudo o que se faz "debaixo do sol" — trabalho, prazer, riqueza, sabedoria — e conclui que nada disso satisfaz por si só; a vida é breve e deve ser vivida com gratidão e temor a Deus.
+stats:
+  - n: '12'
+    l: capítulos
+  - n: Debatida
+    l: séc. X ou V–III a.C.
+  - n: '"Vaidade"'
+    l: cerca de 38 vezes
+  - n: Qohelet
+    l: "\"o Pregador\""
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Apresenta-se como Qohelet, "filho de Davi, rei em Jerusalém" — tradicionalmente Salomão. Muitos estudiosos pensam num autor posterior que usa a figura de Salomão.
+    - titulo: Destinatário
+      texto: Leitores que buscam sentido na vida, especialmente os jovens (11:9–12:1).
+    - titulo: Data
+      texto: Na leitura tradicional, fim do reinado de Salomão (séc. X a.C.); pela linguagem, muitos o situam entre os séculos V e III a.C.
+    - titulo: Gênero
+      texto: Reflexão sapiencial, com prosa, poesia e provérbios, em tom de diário filosófico.
+    - titulo: Tema central
+      texto: Tudo é passageiro e escapa ao controle humano; o sentido está em receber a vida como dom de Deus.
+    - titulo: '"Vaidade"'
+      texto: A palavra hebraica hevel significa vapor ou sopro — algo breve, que não se consegue agarrar.
+  tese:
+    texto: A conclusão de tudo o que se ouviu é esta — tema a Deus e guarde seus mandamentos, porque isso é o essencial do ser humano.
+    ref: Eclesiastes 12:13
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Tudo é vapor
+      texto: As experiências de Qohelet.
+    - cap: Cap. 3–10
+      titulo: Viver com limites
+      texto: Tempo, injustiça, riqueza e sabedoria.
+    - cap: Cap. 11–12
+      titulo: Aproveite e lembre-se
+      texto: Juventude, velhice e conclusão.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura do livro
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–2
+        titulo: A grande busca
+        itens:
+          - titulo: Vaidade de vaidades
+            texto: Gerações vêm e vão, o sol nasce e se põe, os rios correm para o mar — e nada é novo debaixo do sol.
+            ref: Eclesiastes 1:1-11
+          - titulo: Sabedoria, prazer e grandes obras
+            texto: Qohelet experimenta tudo e conclui que nada traz satisfação duradoura; comer, beber e trabalhar com alegria é dom de Deus.
+            ref: Eclesiastes 1:12–2:26
+      - cap: Bloco 2 · Cap. 3–10
+        titulo: A vida como ela é
+        itens:
+          - titulo: Tempo para tudo
+            texto: Há tempo de nascer e de morrer, de chorar e de rir; Deus pôs a eternidade no coração humano.
+            ref: Eclesiastes 3:1-15
+          - titulo: Opressão e companhia
+            texto: Lágrimas dos oprimidos sem consolador; melhor é serem dois do que um, e o cordão de três dobras não se rompe facilmente.
+            ref: Eclesiastes 4
+          - titulo: Palavras e riquezas
+            texto: Cuidado com promessas a Deus; quem ama o dinheiro nunca se farta.
+            ref: Eclesiastes 5
+          - titulo: Sabedoria e seus limites
+            texto: Provérbios sobre o que é "melhor"; nem o sábio consegue entender toda a obra de Deus.
+            ref: Eclesiastes 7–8
+          - titulo: A morte iguala a todos
+            texto: O mesmo destino espera justos e ímpios; por isso, aproveite a vida com quem você ama.
+            ref: Eclesiastes 9
+          - titulo: Pequenas tolices
+            texto: Como moscas mortas estragam o perfume, um pouco de insensatez arruína a sabedoria.
+            ref: Eclesiastes 10
+      - cap: Bloco 3 · Cap. 11–12
+        titulo: Conclusão
+        itens:
+          - titulo: Lançar o pão sobre as águas
+            texto: Diante da incerteza, seja generoso e continue semeando.
+            ref: Eclesiastes 11:1-6
+          - titulo: Lembre-se do Criador na juventude
+            texto: Alegre-se enquanto é jovem e lembre-se de Deus antes que venham os dias difíceis, descritos numa alegoria da velhice.
+            ref: Eclesiastes 11:7–12:8
+          - titulo: O dever de todos
+            texto: As palavras dos sábios são como aguilhões; tema a Deus, pois ele julgará todas as obras.
+            ref: Eclesiastes 12:9-14
+  - id: pessoas
+    nav: Figuras
+    tag: Anexo
+    titulo: Figuras do livro
+    tipo: pessoas
+    pessoas:
+      - nome: Qohelet, o Pregador
+        papel: jerusalem
+        funcao: Narrador sábio
+        texto: Rei que reuniu sabedoria e riqueza e decidiu investigar o sentido de tudo.
+        ref: Ec 1:1, 12-18; 12:9-10
+      - nome: O jovem
+        papel: mission
+        funcao: Destinatário dos conselhos
+        texto: Convidado a aproveitar a juventude sem esquecer que prestará contas a Deus.
+        ref: Ec 11:9–12:1
+      - nome: O pobre sábio
+        papel: supporting
+        funcao: Herói esquecido
+        texto: Salva uma pequena cidade sitiada com sua sabedoria, mas ninguém se lembra dele depois.
+        ref: Ec 9:13-16
+        destaque: true
+      - nome: O tolo
+        papel: antagonist
+        funcao: Contraexemplo
+        texto: Fala demais, trabalha sem rumo e mostra sua falta de juízo até no caminho.
+        ref: Ec 5:3; 10:2-3, 12-15

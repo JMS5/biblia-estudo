@@ -1,0 +1,122 @@
+nome: Jó
+kicker: Guia de estudo pessoal · Poético e sapiencial
+lede: Um homem justo perde tudo sem saber por quê — e, entre lamentos e debates com amigos que tentam explicar seu sofrimento, busca uma resposta que só encontra quando o próprio Deus fala.
+stats:
+  - n: '42'
+    l: capítulos
+  - n: Incerta
+    l: cenário patriarcal
+  - n: Sofrimento
+    l: e justiça de Deus
+  - n: Anônimo
+    l: autor desconhecido
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido. A tradição judaica chegou a atribuí-lo a Moisés; o texto não indica autor.
+    - titulo: Destinatário
+      texto: Todos que se perguntam por que os justos sofrem; não há um público específico.
+    - titulo: Data
+      texto: O cenário lembra a época dos patriarcas (riqueza em rebanhos, Jó oferecendo sacrifícios); a data da escrita é muito debatida, entre a monarquia e o pós-exílio.
+    - titulo: Gênero
+      texto: Poesia de sabedoria emoldurada por uma narrativa em prosa (caps. 1–2 e 42:7-17).
+    - titulo: Tema central
+      texto: O sofrimento nem sempre é castigo; Deus é soberano e sábio mesmo quando não explica seus caminhos.
+    - titulo: O erro dos amigos
+      texto: Os amigos defendem que todo sofrimento vem de pecado. Deus diz, no fim, que eles não falaram corretamente a seu respeito (Jó 42:7).
+  tese:
+    texto: Depois de ouvir a Deus, Jó confessa que antes o conhecia só por ouvir falar, mas agora seus olhos o veem.
+    ref: Jó 42:5
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Prólogo
+      texto: A prova de Jó no céu e na terra.
+    - cap: Cap. 3–37
+      titulo: Diálogos
+      texto: Jó, seus três amigos e Eliú.
+    - cap: Cap. 38–42
+      titulo: Deus responde
+      texto: Discursos de Deus e restauração.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura do livro
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–2
+        titulo: O teste
+        itens:
+          - titulo: Um homem íntegro
+            texto: Jó, da terra de Uz, é justo, temente a Deus e muito rico, com dez filhos.
+            ref: Jó 1:1-5
+          - titulo: A primeira prova
+            texto: O Acusador diz que Jó só é fiel por interesse; Jó perde bens e filhos, mas adora a Deus.
+            ref: Jó 1:6-22
+          - titulo: A segunda prova
+            texto: Coberto de feridas, Jó recusa amaldiçoar a Deus; três amigos chegam e ficam sete dias em silêncio.
+            ref: Jó 2
+      - cap: Bloco 2 · Cap. 3–37
+        titulo: Por que eu?
+        itens:
+          - titulo: O lamento de Jó
+            texto: Jó amaldiçoa o dia em que nasceu e deseja nunca ter existido.
+            ref: Jó 3
+          - titulo: Três ciclos de debates
+            texto: Elifaz, Bildade e Zofar insistem que Jó deve ter pecado; Jó defende sua inocência e pede uma audiência com Deus.
+            ref: Jó 4–27
+          - titulo: Onde está a sabedoria?
+            texto: Um poema afirma que a sabedoria não se encontra nas minas nem se compra; temer a Deus é a sabedoria.
+            ref: Jó 28
+          - titulo: A defesa final de Jó
+            texto: Jó lembra sua vida passada, descreve sua miséria atual e jura inocência.
+            ref: Jó 29–31
+          - titulo: Os discursos de Eliú
+            texto: Um jovem intervém, irritado com todos, e sugere que o sofrimento pode ser instrução de Deus.
+            ref: Jó 32–37
+      - cap: Bloco 3 · Cap. 38–42
+        titulo: A voz do redemoinho
+        itens:
+          - titulo: Deus fala da criação
+            texto: Em vez de explicar, Deus faz perguntas sobre a origem do mundo, as estrelas e os animais selvagens.
+            ref: Jó 38–39
+          - titulo: Beemote e Leviatã
+            texto: Duas criaturas poderosas mostram que só Deus domina o que o ser humano não controla.
+            ref: Jó 40–41
+          - titulo: Jó se humilha
+            texto: Jó reconhece que falou do que não entendia e se arrepende diante de Deus.
+            ref: Jó 42:1-6
+          - titulo: Restauração
+            texto: Deus repreende os amigos, Jó ora por eles e recebe o dobro do que tinha, além de novos filhos.
+            ref: Jó 42:7-17
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Jó
+        papel: mission
+        funcao: O justo que sofre
+        texto: Não entende o motivo de sua dor, mas não abandona o diálogo com Deus, mesmo protestando.
+        ref: Jó 1:1; 42:7-8
+      - nome: O Acusador
+        papel: antagonist
+        funcao: Adversário
+        texto: Questiona a sinceridade da fé de Jó e recebe permissão limitada para prová-lo.
+        ref: Jó 1:6-12; 2:1-7
+      - nome: A esposa de Jó
+        papel: supporting
+        funcao: Companheira no sofrimento
+        texto: Também perdeu os filhos; em desespero, sugere que Jó amaldiçoe a Deus e morra.
+        ref: Jó 2:9-10
+      - nome: Elifaz, Bildade e Zofar
+        papel: supporting
+        funcao: Os três amigos
+        texto: Começam bem, chorando em silêncio, mas depois acusam Jó com uma teologia rígida.
+        ref: Jó 2:11-13; 42:7-9
+      - nome: Eliú
+        papel: supporting
+        funcao: O jovem
+        texto: Surge de repente com longos discursos e não é mencionado no final do livro.
+        ref: Jó 32–37
+        destaque: true

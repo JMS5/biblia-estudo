@@ -1,0 +1,132 @@
+nome: Provérbios
+kicker: Guia de estudo pessoal · Poético e sapiencial
+lede: Uma coleção de conselhos curtos e certeiros para viver bem diante de Deus e das pessoas — sobre palavras, trabalho, dinheiro, amizades e família —, tudo a partir do temor do Senhor.
+stats:
+  - n: '31'
+    l: capítulos
+  - n: ~950–700 a.C.
+    l: período das coleções
+  - n: Sabedoria
+    l: para a vida diária
+  - n: Salomão
+    l: e outros sábios
+panorama:
+  cards:
+    - titulo: Autores
+      texto: Salomão é o principal (1:1; 10:1; 25:1), mas há seções de "sábios" anônimos, de Agur e do rei Lemuel.
+    - titulo: Destinatário
+      texto: Os jovens em primeiro lugar ("meu filho"), e todo aquele que quer crescer em sabedoria.
+    - titulo: Data
+      texto: As coleções começaram com Salomão (~950 a.C.) e foram ampliadas pelos homens do rei Ezequias (~700 a.C.); a edição final pode ser posterior.
+    - titulo: Gênero
+      texto: Literatura de sabedoria — discursos e frases curtas com paralelismo e imagens do cotidiano.
+    - titulo: Tema central
+      texto: A verdadeira sabedoria começa com o temor do Senhor e se expressa em escolhas práticas.
+    - titulo: Como ler
+      texto: Provérbios são princípios gerais, não promessas automáticas. Alguns até se equilibram de propósito, como 26:4-5.
+  tese:
+    texto: O temor do Senhor é o começo do conhecimento; só os insensatos desprezam a sabedoria e a disciplina.
+    ref: Provérbios 1:7
+  divisoes:
+    - cap: Cap. 1–9
+      titulo: Conselhos de pai
+      texto: Discursos sobre buscar a sabedoria.
+    - cap: Cap. 10–29
+      titulo: Provérbios
+      texto: Coleções de Salomão e dos sábios.
+    - cap: Cap. 30–31
+      titulo: Apêndices
+      texto: Agur, Lemuel e a mulher virtuosa.
+secoes:
+  - id: estrutura
+    tag: Parte 2
+    titulo: Estrutura do livro
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1–9
+        titulo: Escolha a sabedoria
+        itens:
+          - titulo: Propósito e lema
+            texto: O livro existe para dar prudência aos simples e conhecimento aos jovens; tudo começa no temor do Senhor.
+            ref: Provérbios 1:1-7
+          - titulo: A Sabedoria grita nas ruas
+            texto: Personificada como mulher, ela chama os ingênuos e adverte quem a rejeita.
+            ref: Provérbios 1:20-33
+          - titulo: Confiar de todo o coração
+            texto: Não se apoiar no próprio entendimento e reconhecer a Deus em todos os caminhos.
+            ref: Provérbios 3:5-12
+          - titulo: Alerta contra a adúltera
+            texto: Avisos repetidos contra a sedução e a infidelidade conjugal.
+            ref: Provérbios 5–7
+          - titulo: A Sabedoria na criação
+            texto: A Sabedoria diz que estava com Deus quando ele formou o mundo.
+            ref: Provérbios 8
+          - titulo: Dois banquetes
+            texto: A Sabedoria e a Loucura convidam o mesmo jovem; uma leva à vida, a outra à morte.
+            ref: Provérbios 9
+      - cap: Bloco 2 · Cap. 10–29
+        titulo: Frases para a vida
+        itens:
+          - titulo: Provérbios de Salomão
+            texto: Centenas de frases contrastando o justo e o ímpio, o sábio e o tolo, o diligente e o preguiçoso.
+            ref: Provérbios 10:1–22:16
+          - titulo: Palavras dos sábios
+            texto: Conselhos agrupados, com semelhanças com a sabedoria egípcia de Amenemope.
+            ref: Provérbios 22:17–24:34
+          - titulo: A coleção de Ezequias
+            texto: Mais provérbios de Salomão, copiados pelos escribas do rei; muitas comparações com a natureza.
+            ref: Provérbios 25–29
+      - cap: Bloco 3 · Cap. 30–31
+        titulo: Vozes finais
+        itens:
+          - titulo: As palavras de Agur
+            texto: Reflexão humilde sobre os limites humanos e listas numéricas ("três coisas... e quatro").
+            ref: Provérbios 30
+          - titulo: Conselhos de uma mãe
+            texto: A mãe do rei Lemuel o ensina a evitar excessos e a defender os pobres.
+            ref: Provérbios 31:1-9
+          - titulo: A mulher virtuosa
+            texto: Um poema acróstico sobre uma mulher forte, trabalhadora, generosa e temente a Deus.
+            ref: Provérbios 31:10-31
+  - id: pessoas
+    nav: Figuras
+    tag: Anexo
+    titulo: Pessoas e figuras
+    tipo: pessoas
+    pessoas:
+      - nome: Salomão
+        papel: jerusalem
+        funcao: Rei sábio
+        texto: Autor principal; segundo 1 Reis, compôs três mil provérbios.
+        ref: Pv 1:1; 10:1; 1 Rs 4:32
+      - nome: A Sabedoria
+        papel: mission
+        funcao: Personagem poética
+        texto: Retratada como mulher que convida, ensina e oferece vida.
+        ref: Pv 1:20-33; 8–9
+      - nome: A Loucura
+        papel: antagonist
+        funcao: Rival da Sabedoria
+        texto: Barulhenta e sedutora, convida os ingênuos para um banquete que termina em morte.
+        ref: Pv 9:13-18
+      - nome: O preguiçoso
+        papel: antagonist
+        funcao: Tipo cômico
+        texto: Inventa desculpas como "há um leão lá fora" e vira na cama como a porta nas dobradiças.
+        ref: Pv 6:6-11; 26:13-16
+      - nome: Agur
+        papel: supporting
+        funcao: Sábio desconhecido
+        texto: Começa reconhecendo sua ignorância e pede nem pobreza nem riqueza.
+        ref: Pv 30:1-9
+      - nome: A mãe de Lemuel
+        papel: supporting
+        funcao: Conselheira do rei
+        texto: Uma das poucas vozes femininas que ensinam diretamente na Bíblia.
+        ref: Pv 31:1-9
+        destaque: true
+      - nome: Os homens de Ezequias
+        papel: supporting
+        funcao: Escribas do rei
+        texto: Copiaram e preservaram parte dos provérbios de Salomão.
+        ref: Pv 25:1

@@ -1,0 +1,120 @@
+nome: Cantares de Salomão
+kicker: Guia de estudo pessoal · Poético e sapiencial
+lede: Um poema de amor entre um homem e uma mulher, cheio de imagens da natureza, desejo e saudade — que celebra o amor humano como algo bom e forte, e que a tradição também leu como imagem do amor de Deus.
+stats:
+  - n: '8'
+    l: capítulos
+  - n: ~séc. X a.C.
+    l: data tradicional
+  - n: Amor
+    l: tema central
+  - n: Salomão
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O título o liga a Salomão (1:1), que aparece no poema. A expressão pode indicar autoria, dedicação ou estilo; muitos estudiosos pensam numa coleção posterior.
+    - titulo: Destinatário
+      texto: Israel, como celebração do amor e da sexualidade dentro da aliança.
+    - titulo: Data
+      texto: Tradicionalmente do tempo de Salomão (séc. X a.C.); a linguagem leva alguns a uma data posterior.
+    - titulo: Gênero
+      texto: Poesia lírica de amor, em forma de diálogo entre a amada, o amado e um coro.
+    - titulo: Tema central
+      texto: A beleza, a intensidade e a exclusividade do amor entre homem e mulher.
+    - titulo: Interpretação
+      texto: Judeus e cristãos leram o livro como alegoria do amor de Deus por Israel ou de Cristo pela igreja; hoje muitos leem primeiro como poesia de amor humano, que também aponta para o amor divino.
+  tese:
+    texto: A amada pede para ser posta como selo no coração do amado, porque o amor é forte como a morte, e nem muitas águas conseguem apagá-lo.
+    ref: Cantares de Salomão 8:6-7
+  divisoes:
+    - cap: Cap. 1:1–3:5
+      titulo: Desejo
+      texto: Atração, encontros e busca.
+    - cap: Cap. 3:6–5:1
+      titulo: União
+      texto: O cortejo e o casamento.
+    - cap: Cap. 5:2–8:14
+      titulo: Amor maduro
+      texto: Separação, reencontro e compromisso.
+secoes:
+  - id: estrutura
+    nav: Estrutura
+    tag: Parte 2
+    titulo: Estrutura do poema
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1:1–3:5
+        titulo: O despertar do amor
+        itens:
+          - titulo: Desejo mútuo
+            texto: A amada expressa seu desejo e se descreve morena, queimada pelo sol; os dois trocam elogios.
+            ref: Cantares de Salomão 1
+          - titulo: A primavera chegou
+            texto: O amado a chama para sair, pois o inverno passou; ela diz que ele é dela e ela é dele.
+            ref: Cantares de Salomão 2
+          - titulo: Busca na noite
+            texto: Ela procura o amado pela cidade até encontrá-lo; o refrão pede que não se desperte o amor antes do tempo.
+            ref: Cantares de Salomão 3:1-5
+      - cap: Bloco 2 · Cap. 3:6–5:1
+        titulo: O casamento
+        itens:
+          - titulo: O cortejo de Salomão
+            texto: Uma procissão real sobe do deserto no dia do casamento.
+            ref: Cantares de Salomão 3:6-11
+          - titulo: O jardim fechado
+            texto: O amado descreve a beleza da noiva com imagens de rebanhos, torres e jardins.
+            ref: Cantares de Salomão 4
+          - titulo: A união
+            texto: O amado entra no jardim; o coro convida os amantes a se alegrarem.
+            ref: Cantares de Salomão 5:1
+      - cap: Bloco 3 · Cap. 5:2–8:14
+        titulo: Um amor que permanece
+        itens:
+          - titulo: O segundo sonho
+            texto: Ela hesita em abrir a porta, o amado vai embora e ela o procura, sendo ferida pelos guardas.
+            ref: Cantares de Salomão 5:2-8
+          - titulo: Retrato do amado
+            texto: Questionada pelas filhas de Jerusalém, ela descreve o amado com admiração.
+            ref: Cantares de Salomão 5:9-16
+          - titulo: Reencontro
+            texto: Os dois se reencontram e renovam os elogios e o desejo.
+            ref: Cantares de Salomão 6–7
+          - titulo: Forte como a morte
+            texto: O ponto alto do poema — o amor verdadeiro não se compra nem se apaga.
+            ref: Cantares de Salomão 8:5-7
+          - titulo: Final
+            texto: Lembranças dos irmãos e um último convite ao amado.
+            ref: Cantares de Salomão 8:8-14
+  - id: pessoas
+    nav: Personagens
+    tag: Anexo
+    titulo: Vozes do poema
+    tipo: pessoas
+    pessoas:
+      - nome: A amada (sulamita)
+        papel: mission
+        funcao: Voz principal
+        texto: Fala mais do que qualquer outro personagem e expressa com liberdade seu amor e desejo.
+        ref: Ct 1:5-7; 6:13
+      - nome: O amado
+        papel: jerusalem
+        funcao: Pastor e rei
+        texto: Descrito como pastor e às vezes associado a Salomão; corre como gazela sobre os montes.
+        ref: Ct 2:8-17; 5:10-16
+      - nome: As filhas de Jerusalém
+        papel: supporting
+        funcao: O coro
+        texto: Ouvem as confidências da amada, fazem perguntas e recebem o refrão de advertência.
+        ref: Ct 2:7; 5:8-9; 8:4
+      - nome: Os irmãos dela
+        papel: supporting
+        funcao: Família protetora
+        texto: Puseram-na para guardar as vinhas e se preocupam com seu futuro.
+        ref: Ct 1:6; 8:8-9
+        destaque: true
+      - nome: Salomão
+        papel: supporting
+        funcao: Rei
+        texto: Aparece no cortejo nupcial e em uma comparação com sua vinha.
+        ref: Ct 3:6-11; 8:11-12
