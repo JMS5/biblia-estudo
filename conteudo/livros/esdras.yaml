@@ -1,0 +1,121 @@
+nome: Esdras
+kicker: Guia de estudo pessoal · Histórico
+lede: A volta do exílio — um primeiro grupo reconstrói o templo apesar da oposição, e décadas depois o escriba Esdras chega para restaurar a vida do povo segundo a lei de Deus.
+stats:
+  - n: '10'
+    l: capítulos
+  - n: 538–~457 a.C.
+    l: período narrado
+  - n: '2'
+    l: retornos do exílio
+  - n: Esdras
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: A tradição atribui o livro a Esdras, que narra parte dele em primeira pessoa (caps. 7–9). Esdras e Neemias formavam uma única obra.
+    - titulo: Destinatário
+      texto: A comunidade judaica restaurada, em Jerusalém e na dispersão.
+    - titulo: Data
+      texto: Do decreto de Ciro (538 a.C.) à chegada de Esdras (~457 a.C., no reinado de Artaxerxes).
+    - titulo: Gênero
+      texto: Narrativa histórica com listas e documentos oficiais em aramaico.
+    - titulo: Tema central
+      texto: Deus cumpre a promessa de restauração, movendo até reis estrangeiros, e chama o povo à fidelidade.
+    - titulo: Cronologia
+      texto: O trecho de 4:6-23 é um parêntese que reúne oposições de anos posteriores; o relato principal retoma em 4:24.
+  tese:
+    texto: Esdras dedicou o coração a estudar a lei do Senhor, a praticá-la e a ensiná-la em Israel.
+    ref: Esdras 7:10
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: O primeiro retorno
+      texto: Decreto de Ciro e lista dos que voltaram.
+    - cap: Cap. 3–6
+      titulo: O templo reconstruído
+      texto: Alicerces, oposição e conclusão.
+    - cap: Cap. 7–10
+      titulo: Esdras e a reforma
+      texto: O escriba chega e o povo se arrepende.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–2
+        titulo: A volta para casa
+        itens:
+          - titulo: O decreto de Ciro
+            texto: O rei persa autoriza os judeus a voltarem e devolve os utensílios do templo levados por Nabucodonosor.
+            ref: Esdras 1
+          - titulo: Os que voltaram
+            texto: Cerca de cinquenta mil pessoas retornam com Zorobabel e o sacerdote Jesua.
+            ref: Esdras 2
+      - cap: Bloco 2 · Capítulos 3–6
+        titulo: Reconstruindo o templo
+        itens:
+          - titulo: O altar e os alicerces
+            texto: O culto recomeça; ao lançarem os alicerces, os jovens gritam de alegria e os idosos choram lembrando o templo antigo.
+            ref: Esdras 3
+          - titulo: Oposição e paralisação
+            texto: Povos vizinhos tentam atrapalhar e conseguem interromper a obra por anos.
+            ref: Esdras 4
+          - titulo: Ageu, Zacarias e a conclusão
+            texto: Os profetas animam o povo; o rei Dario confirma o decreto, e o templo é dedicado em 516 a.C.
+            ref: Esdras 5–6
+      - cap: Bloco 3 · Capítulos 7–10
+        titulo: A reforma de Esdras
+        itens:
+          - titulo: Esdras chega a Jerusalém
+            texto: Com cartas de Artaxerxes e um grupo de exilados, viaja confiando na proteção de Deus, sem escolta militar.
+            ref: Esdras 7–8
+          - titulo: Oração de confissão
+            texto: Ao saber de casamentos com povos idólatras, Esdras rasga as vestes e confessa os pecados do povo.
+            ref: Esdras 9
+          - titulo: O compromisso
+            texto: O povo se arrepende e decide desfazer os casamentos mistos, numa medida dura e polêmica.
+            ref: Esdras 10
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Ciro
+        papel: supporting
+        funcao: Rei da Pérsia
+        texto: Permite o retorno e financia a reconstrução, cumprindo profecias de Isaías e Jeremias.
+        ref: Ed 1:1-4
+      - nome: Zorobabel
+        papel: mission
+        funcao: Governador
+        texto: Descendente de Davi, lidera o primeiro retorno e a reconstrução do templo.
+        ref: Ed 2:2; 3:8; 5:2
+      - nome: Jesua
+        papel: jerusalem
+        funcao: Sumo sacerdote
+        texto: Restaura o altar e o culto ao lado de Zorobabel.
+        ref: Ed 3:2-9
+      - nome: Ageu e Zacarias
+        papel: supporting
+        funcao: Profetas
+        texto: Encorajam o povo a retomar a obra parada.
+        ref: Ed 5:1-2; 6:14
+      - nome: Reum e Sinsai
+        papel: antagonist
+        funcao: Oficiais persas
+        texto: Escrevem ao rei acusando Jerusalém de rebelde e conseguem embargar a obra.
+        ref: Ed 4:8-23
+      - nome: Esdras
+        papel: jerusalem
+        funcao: Sacerdote e escriba
+        texto: Especialista na lei de Moisés, conduz a reforma espiritual.
+        ref: Ed 7–10
+      - nome: Os jovens e os idosos
+        papel: supporting
+        funcao: Os que viram os alicerces
+        texto: Gritos de alegria e choro se misturam tanto que não se distingue um do outro.
+        ref: Ed 3:11-13
+        destaque: true

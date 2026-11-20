@@ -1,0 +1,136 @@
+nome: 1 Reis
+kicker: Guia de estudo pessoal · Histórico
+lede: Do auge do reino com Salomão e o templo à divisão entre Israel e Judá, terminando com o confronto entre o profeta Elias e o rei Acabe pela fidelidade do povo ao Senhor.
+stats:
+  - n: '22'
+    l: capítulos
+  - n: ~970–850 a.C.
+    l: período aproximado
+  - n: Reino dividido
+    l: Israel e Judá
+  - n: Anônimo
+    l: tradição aponta Jeremias
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido; a tradição judaica cita Jeremias. O autor usa fontes como as "crônicas dos reis" de Israel e de Judá. 1 e 2 Reis eram um só livro.
+    - titulo: Destinatário
+      texto: Israel no exílio, que precisava entender por que perdeu a terra e o templo.
+    - titulo: Data
+      texto: Da morte de Davi (~970 a.C.) ao reinado de Acazias de Israel (~850 a.C.). A obra completa foi concluída depois de 560 a.C. (2 Rs 25:27).
+    - titulo: Gênero
+      texto: História teológica — cada rei é avaliado por sua fidelidade a Deus, não por conquistas.
+    - titulo: Tema central
+      texto: A fidelidade à aliança traz bênção; a idolatria leva à ruína.
+    - titulo: Profetas
+      texto: Elias e outros profetas aparecem como a consciência do reino, confrontando os reis.
+  tese:
+    texto: No monte Carmelo, Elias pergunta ao povo até quando vão hesitar entre duas opções — se o Senhor é Deus, sigam-no; se Baal, sigam a Baal.
+    ref: 1 Reis 18:21
+  divisoes:
+    - cap: Cap. 1–11
+      titulo: Salomão
+      texto: Sabedoria, templo e desvio.
+    - cap: Cap. 12–16
+      titulo: O reino dividido
+      texto: Roboão, Jeroboão e seus sucessores.
+    - cap: Cap. 17–22
+      titulo: Elias e Acabe
+      texto: O profeta contra a idolatria.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–11
+        titulo: A glória de Salomão
+        itens:
+          - titulo: Salomão sucede Davi
+            texto: Em meio a disputas pelo trono, Salomão é ungido e consolida o poder.
+            ref: 1 Reis 1–2
+          - titulo: O pedido de sabedoria
+            texto: Salomão pede discernimento; Deus concede, e ele resolve o caso das duas mulheres que disputam um bebê.
+            ref: 1 Reis 3
+          - titulo: O templo
+            texto: Construção do templo em Jerusalém e sua dedicação, quando a glória de Deus enche a casa.
+            ref: 1 Reis 6–8
+          - titulo: A rainha de Sabá
+            texto: A rainha visita Salomão para testar sua sabedoria e fica impressionada.
+            ref: 1 Reis 10
+          - titulo: O coração desviado
+            texto: Suas muitas esposas estrangeiras o levam à idolatria; Deus anuncia a divisão do reino.
+            ref: 1 Reis 11
+      - cap: Bloco 2 · Capítulos 12–16
+        titulo: Um reino partido ao meio
+        itens:
+          - titulo: A divisão
+            texto: Roboão endurece os impostos; as dez tribos do norte seguem Jeroboão. Judá fica com a casa de Davi.
+            ref: 1 Reis 12:1-24
+          - titulo: Os bezerros de Jeroboão
+            texto: Para que o povo não vá a Jerusalém, Jeroboão faz bezerros de ouro em Betel e Dã — o "pecado de Jeroboão".
+            ref: 1 Reis 12:25-33
+          - titulo: Reis em sequência
+            texto: Golpes e dinastias curtas no norte; em Judá, reis bons e maus se alternam.
+            ref: 1 Reis 14–16
+      - cap: Bloco 3 · Capítulos 17–22
+        titulo: Elias contra Baal
+        itens:
+          - titulo: Seca e a viúva de Sarepta
+            texto: Elias anuncia a seca; é alimentado por corvos e por uma viúva estrangeira, cujo filho ele ressuscita.
+            ref: 1 Reis 17
+          - titulo: O monte Carmelo
+            texto: Elias desafia os profetas de Baal; o fogo de Deus consome o sacrifício encharcado.
+            ref: 1 Reis 18
+          - titulo: Elias no Horebe
+            texto: Ameaçado por Jezabel, Elias foge desanimado; Deus o encontra num sussurro suave e lhe dá nova missão.
+            ref: 1 Reis 19
+          - titulo: A vinha de Nabote
+            texto: Jezabel manda matar Nabote para que Acabe fique com sua vinha; Elias anuncia o juízo.
+            ref: 1 Reis 21
+          - titulo: A morte de Acabe
+            texto: Ignorando o profeta Micaías, Acabe vai à guerra disfarçado e é morto por uma flecha "ao acaso".
+            ref: 1 Reis 22
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Salomão
+        papel: jerusalem
+        funcao: Rei sábio
+        texto: Constrói o templo e é famoso pela sabedoria, mas termina a vida dividido entre Deus e os ídolos.
+        ref: 1 Rs 3–11
+      - nome: A rainha de Sabá
+        papel: supporting
+        funcao: Visitante real
+        texto: Viaja de longe para conhecer a sabedoria de Salomão e louva o Deus de Israel.
+        ref: 1 Rs 10:1-13
+      - nome: Jeroboão
+        papel: antagonist
+        funcao: Primeiro rei do norte
+        texto: Cria um culto alternativo que se torna o padrão de infidelidade dos reis de Israel.
+        ref: 1 Rs 11:26–14:20
+      - nome: Elias
+        papel: mission
+        funcao: Profeta de fogo
+        texto: Enfrenta sozinho centenas de profetas de Baal e depois enfrenta o próprio desânimo.
+        ref: 1 Rs 17–19; 21
+      - nome: Acabe
+        papel: antagonist
+        funcao: Rei de Israel
+        texto: Promove o culto a Baal sob influência da esposa, Jezabel.
+        ref: 1 Rs 16:29–22:40
+      - nome: Jezabel
+        papel: antagonist
+        funcao: Rainha fenícia
+        texto: Persegue os profetas do Senhor e arma a morte de Nabote.
+        ref: 1 Rs 18:4; 19:1-2; 21
+      - nome: A viúva de Sarepta
+        papel: supporting
+        funcao: Estrangeira hospitaleira
+        texto: Divide o último punhado de farinha com Elias e vê o azeite não acabar; Jesus a cita em Lucas 4:25-26.
+        ref: 1 Rs 17:8-24
+        destaque: true

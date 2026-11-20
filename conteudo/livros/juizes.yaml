@@ -1,0 +1,132 @@
+nome: Juízes
+kicker: Guia de estudo pessoal · Histórico
+lede: Um período de altos e baixos em que Israel repete um ciclo — abandona a Deus, é oprimido, clama e é libertado por líderes improváveis —, enquanto a vida moral do povo afunda cada vez mais.
+stats:
+  - n: '21'
+    l: capítulos
+  - n: ~1380–1050 a.C.
+    l: período aproximado
+  - n: '12'
+    l: juízes
+  - n: Anônimo
+    l: tradição aponta Samuel
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Anônimo. A tradição judaica atribui o livro a Samuel; a frase "naquele tempo não havia rei" sugere escrita no início da monarquia.
+    - titulo: Destinatário
+      texto: Israel, mostrando as consequências de abandonar a aliança e preparando o caminho para a monarquia.
+    - titulo: Data
+      texto: Cobre o período entre a morte de Josué e o surgimento de Samuel, cerca de 1380–1050 a.C. (ou mais curto, se o êxodo for datado no séc. XIII a.C.).
+    - titulo: Gênero
+      texto: Narrativa histórica organizada em ciclos, com relatos de heróis cheios de falhas.
+    - titulo: Tema central
+      texto: A fidelidade de Deus, que liberta repetidamente um povo infiel.
+    - titulo: O ciclo
+      texto: Pecado → opressão por um inimigo → clamor → Deus levanta um juiz → paz → e tudo recomeça (Jz 2:11-19).
+  tese:
+    texto: Naqueles dias não havia rei em Israel, e cada um fazia o que lhe parecia certo.
+    ref: Juízes 21:25
+  divisoes:
+    - cap: Cap. 1:1–3:6
+      titulo: Conquista incompleta
+      texto: Os cananeus permanecem; o ciclo é apresentado.
+    - cap: Cap. 3:7–16:31
+      titulo: Os juízes
+      texto: De Otniel a Sansão.
+    - cap: Cap. 17–21
+      titulo: Caos moral
+      texto: Idolatria, violência e guerra civil.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–3
+        titulo: Uma terra dividida
+        itens:
+          - titulo: A conquista incompleta
+            texto: As tribos não expulsam os cananeus de várias regiões e passam a conviver com seus deuses.
+            ref: Juízes 1
+          - titulo: O ciclo anunciado
+            texto: Surge uma geração que não conhece o Senhor; o padrão de queda e libertação é descrito.
+            ref: Juízes 2:6–3:6
+      - cap: Bloco 2 · Capítulos 3–16
+        titulo: Libertadores improváveis
+        itens:
+          - titulo: Otniel, Eúde e Sangar
+            texto: Eúde, um canhoto, mata o rei moabita Eglom com uma espada escondida.
+            ref: Juízes 3:7-31
+          - titulo: Débora, Baraque e Jael
+            texto: A profetisa Débora convoca Baraque; Jael mata o general Sísera. O capítulo 5 é um cântico de vitória.
+            ref: Juízes 4–5
+          - titulo: Gideão
+            texto: Inseguro, pede sinais com a lã; com apenas trezentos homens, vence os midianitas — mas depois faz um ídolo.
+            ref: Juízes 6–8
+          - titulo: Abimeleque
+            texto: Filho de Gideão, mata seus irmãos para ser rei e morre atingido por uma pedra de moinho.
+            ref: Juízes 9
+          - titulo: Jefté
+            texto: Rejeitado pela família, lidera Israel contra os amonitas, mas faz um voto precipitado que atinge sua filha.
+            ref: Juízes 10:6–12:7
+          - titulo: Sansão
+            texto: Nazireu de força extraordinária, vive guiado por desejos; traído por Dalila, morre derrubando o templo filisteu.
+            ref: Juízes 13–16
+      - cap: Bloco 3 · Capítulos 17–21
+        titulo: Cada um faz o que quer
+        itens:
+          - titulo: O ídolo de Mica e os danitas
+            texto: Um homem contrata um levita como sacerdote particular; a tribo de Dã rouba os dois e funda um culto idólatra.
+            ref: Juízes 17–18
+          - titulo: O levita e a guerra contra Benjamim
+            texto: Um crime brutal em Gibeá leva as tribos a uma guerra que quase extingue Benjamim.
+            ref: Juízes 19–21
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Débora
+        papel: jerusalem
+        funcao: Profetisa e juíza
+        texto: Julga Israel debaixo de uma palmeira e conduz a vitória sobre os cananeus.
+        ref: Jz 4–5
+      - nome: Jael
+        papel: supporting
+        funcao: Mulher de Héber
+        texto: Recebe o general inimigo em sua tenda e o mata com uma estaca — celebrada no cântico de Débora.
+        ref: Jz 4:17-22; 5:24-27
+        destaque: true
+      - nome: Eúde
+        papel: mission
+        funcao: Juiz canhoto
+        texto: Liberta Israel dos moabitas com uma ação ousada no palácio de Eglom.
+        ref: Jz 3:12-30
+      - nome: Gideão
+        papel: mission
+        funcao: Juiz relutante
+        texto: Vence os midianitas com poucos homens, mostrando que a vitória vem de Deus.
+        ref: Jz 6–8
+      - nome: Jefté
+        papel: mission
+        funcao: Guerreiro rejeitado
+        texto: Expulso pelos irmãos, volta para libertar Israel e faz um voto trágico.
+        ref: Jz 11
+      - nome: Sansão
+        papel: mission
+        funcao: Nazireu forte
+        texto: Sua força vem de Deus, mas sua vida é marcada por impulsos e escolhas ruins.
+        ref: Jz 13–16
+      - nome: Dalila
+        papel: antagonist
+        funcao: Mulher do vale de Soreque
+        texto: Subornada pelos filisteus, descobre o segredo da força de Sansão.
+        ref: Jz 16:4-21
+      - nome: Abimeleque
+        papel: antagonist
+        funcao: Rei usurpador
+        texto: Mata setenta irmãos para reinar em Siquém e tem um fim violento.
+        ref: Jz 9

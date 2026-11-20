@@ -1,0 +1,120 @@
+nome: Ester
+kicker: Guia de estudo pessoal · Histórico
+lede: Uma jovem judia que se torna rainha da Pérsia e arrisca a vida para impedir o extermínio do seu povo — uma história cheia de reviravoltas em que Deus não é citado, mas sua providência aparece em cada detalhe.
+stats:
+  - n: '10'
+    l: capítulos
+  - n: ~483–473 a.C.
+    l: reinado de Xerxes I
+  - n: '0'
+    l: menções diretas a Deus
+  - n: Anônimo
+    l: autor desconhecido
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido; provavelmente um judeu que vivia na Pérsia e conhecia bem a corte.
+    - titulo: Destinatário
+      texto: Judeus da dispersão, explicando a origem da festa de Purim.
+    - titulo: Data
+      texto: Os fatos ocorrem no reinado de Assuero (Xerxes I), entre 483 e 473 a.C., em Susã; a escrita é posterior.
+    - titulo: Gênero
+      texto: Narrativa histórica com estrutura de reviravolta — o plano do vilão se volta contra ele.
+    - titulo: Tema central
+      texto: Deus preserva seu povo por meio de pessoas e "coincidências", mesmo quando parece ausente.
+    - titulo: Curiosidade
+      texto: É o único livro da Bíblia que não menciona Deus diretamente; as versões gregas acrescentaram orações e citações.
+  tese:
+    texto: Mardoqueu diz a Ester que, se ela se calar, o livramento virá de outro lugar — e quem sabe se ela não chegou à posição de rainha justamente para aquele momento?
+    ref: Ester 4:14
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Ester rainha
+      texto: Vasti é deposta; Ester é escolhida.
+    - cap: Cap. 3–7
+      titulo: O plano de Hamã
+      texto: Decreto de morte e coragem de Ester.
+    - cap: Cap. 8–10
+      titulo: Livramento
+      texto: Vitória dos judeus e a festa de Purim.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–2
+        titulo: Uma rainha improvável
+        itens:
+          - titulo: Vasti deposta
+            texto: A rainha se recusa a aparecer no banquete do rei e perde a coroa.
+            ref: Ester 1
+          - titulo: Ester escolhida
+            texto: Órfã criada pelo primo Mardoqueu, Ester ganha o favor do rei sem revelar que é judia.
+            ref: Ester 2:1-18
+          - titulo: Mardoqueu salva o rei
+            texto: Ele descobre uma conspiração e o fato é registrado nas crônicas, mas fica sem recompensa.
+            ref: Ester 2:19-23
+      - cap: Bloco 2 · Capítulos 3–7
+        titulo: A coragem de Ester
+        itens:
+          - titulo: O decreto de Hamã
+            texto: Ofendido porque Mardoqueu não se curva, Hamã consegue um decreto para matar todos os judeus num dia sorteado.
+            ref: Ester 3
+          - titulo: '"Para um momento como este"'
+            texto: Mardoqueu convence Ester a interceder; ela pede jejum e decide ir ao rei, mesmo arriscando a vida.
+            ref: Ester 4
+          - titulo: Os banquetes
+            texto: O rei recebe Ester, que o convida com Hamã para banquetes; Hamã prepara uma forca para Mardoqueu.
+            ref: Ester 5
+          - titulo: A noite sem sono
+            texto: Insone, o rei lê as crônicas, descobre a lealdade de Mardoqueu e manda Hamã homenageá-lo.
+            ref: Ester 6
+          - titulo: Hamã desmascarado
+            texto: Ester revela ser judia e denuncia Hamã, que é executado na forca que preparara.
+            ref: Ester 7
+      - cap: Bloco 3 · Capítulos 8–10
+        titulo: Do luto à festa
+        itens:
+          - titulo: Um novo decreto
+            texto: Como a lei persa não podia ser revogada, um novo decreto permite aos judeus se defenderem.
+            ref: Ester 8
+          - titulo: Vitória e Purim
+            texto: Os judeus se defendem dos inimigos; a data se torna a festa de Purim, de "pur", sorte.
+            ref: Ester 9
+          - titulo: Mardoqueu exaltado
+            texto: O primo de Ester se torna o segundo no reino e trabalha pelo bem do seu povo.
+            ref: Ester 10
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Ester (Hadassa)
+        papel: mission
+        funcao: Rainha da Pérsia
+        texto: Jovem órfã que, com coragem e estratégia, salva seu povo.
+        ref: Et 2; 4–5; 7
+      - nome: Mardoqueu
+        papel: jerusalem
+        funcao: Primo e tutor de Ester
+        texto: Recusa-se a se curvar diante de Hamã e orienta Ester no momento decisivo.
+        ref: Et 2:5-7; 3:2; 4:13-14; 10
+      - nome: Assuero
+        papel: supporting
+        funcao: Rei da Pérsia (Xerxes I)
+        texto: Poderoso e impulsivo, toma decisões em banquetes e é guiado pelos conselheiros.
+        ref: Et 1; 3:8-11; 6
+      - nome: Hamã
+        papel: antagonist
+        funcao: Primeiro-ministro
+        texto: Orgulhoso e vingativo, planeja o genocídio dos judeus e acaba vítima do próprio plano.
+        ref: Et 3; 5:9-14; 7
+      - nome: Vasti
+        papel: supporting
+        funcao: Rainha deposta
+        texto: Recusa-se a ser exibida diante dos convidados do rei e perde o trono.
+        ref: Et 1:10-22
+        destaque: true

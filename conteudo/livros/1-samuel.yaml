@@ -1,0 +1,147 @@
+nome: 1 Samuel
+kicker: Guia de estudo pessoal · Histórico
+lede: A passagem dos juízes para a monarquia — Samuel, o último juiz; Saul, o rei que começa bem e termina mal; e Davi, o jovem pastor escolhido por Deus que olha o coração.
+stats:
+  - n: '31'
+    l: capítulos
+  - n: ~1100–1010 a.C.
+    l: período aproximado
+  - n: '3'
+    l: Samuel, Saul e Davi
+  - n: Anônimo
+    l: autor desconhecido
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido. A tradição judaica atribui partes a Samuel e aos profetas Natã e Gade (1 Cr 29:29). Originalmente, 1 e 2 Samuel eram um só livro.
+    - titulo: Destinatário
+      texto: Israel, explicando a origem da monarquia e por que a dinastia de Davi foi escolhida.
+    - titulo: Data
+      texto: Cobre cerca de um século, do nascimento de Samuel à morte de Saul (~1010 a.C.).
+    - titulo: Gênero
+      texto: Narrativa histórica com personagens complexos e diálogos marcantes.
+    - titulo: Tema central
+      texto: Deus é o verdadeiro rei; ele exalta os humildes e rejeita os que desobedecem.
+    - titulo: Contrastes
+      texto: O livro opõe pares — Ana e Penina, Samuel e os filhos de Eli, Saul e Davi — para mostrar o que agrada a Deus.
+  tese:
+    texto: Ao escolher o novo rei, Deus diz a Samuel que não olhe a aparência; o ser humano vê o exterior, mas o Senhor vê o coração.
+    ref: 1 Samuel 16:7
+  divisoes:
+    - cap: Cap. 1–7
+      titulo: Samuel
+      texto: O último juiz e profeta.
+    - cap: Cap. 8–15
+      titulo: Saul
+      texto: O primeiro rei e sua rejeição.
+    - cap: Cap. 16–31
+      titulo: Saul e Davi
+      texto: O ungido em fuga e o rei em declínio.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–7
+        titulo: Samuel, o profeta
+        itens:
+          - titulo: Ana e o nascimento de Samuel
+            texto: Estéril e humilhada, Ana ora no santuário; Deus lhe dá um filho, que ela consagra ao Senhor. Seu cântico celebra a inversão de destinos.
+            ref: 1 Samuel 1:1–2:11
+          - titulo: Eli, seus filhos e o chamado de Samuel
+            texto: Os filhos de Eli corrompem o sacerdócio; o menino Samuel ouve a voz de Deus durante a noite.
+            ref: 1 Samuel 2:12–3:21
+          - titulo: A arca capturada
+            texto: Os filisteus tomam a arca; Eli e os filhos morrem. A arca causa pragas e é devolvida.
+            ref: 1 Samuel 4–6
+          - titulo: Vitória em Mispá
+            texto: Samuel chama o povo ao arrependimento; Israel vence os filisteus e ergue a pedra Ebenézer.
+            ref: 1 Samuel 7
+      - cap: Bloco 2 · Capítulos 8–15
+        titulo: Saul, o rei pedido
+        itens:
+          - titulo: "\"Queremos um rei\""
+            texto: O povo quer ser como as nações; Samuel adverte sobre os custos de um rei, mas Deus permite.
+            ref: 1 Samuel 8
+          - titulo: Saul ungido e aclamado
+            texto: O jovem alto da tribo de Benjamim é ungido em segredo e depois escolhido por sorteio.
+            ref: 1 Samuel 9–11
+          - titulo: Impaciência em Gilgal
+            texto: Saul oferece o sacrifício sem esperar Samuel e ouve que seu reino não vai durar.
+            ref: 1 Samuel 13
+          - titulo: Jônatas e a vitória
+            texto: O filho de Saul ataca os filisteus com coragem; um juramento precipitado do pai quase lhe custa a vida.
+            ref: 1 Samuel 14
+          - titulo: Obedecer é melhor que sacrificar
+            texto: Saul poupa o rei amalequita e o melhor dos animais; Deus o rejeita como rei.
+            ref: 1 Samuel 15
+      - cap: Bloco 3 · Capítulos 16–31
+        titulo: A ascensão de Davi
+        itens:
+          - titulo: Davi ungido
+            texto: O caçula de Jessé, um pastor, é ungido; Saul passa a ser atormentado e Davi toca harpa para ele.
+            ref: 1 Samuel 16
+          - titulo: Davi e Golias
+            texto: Com uma funda e confiança em Deus, Davi vence o gigante filisteu.
+            ref: 1 Samuel 17
+          - titulo: Amizade e ciúme
+            texto: Jônatas faz aliança com Davi, enquanto Saul tenta matá-lo por inveja.
+            ref: 1 Samuel 18–20
+          - titulo: Fugitivo que poupa o rei
+            texto: Duas vezes Davi tem Saul em suas mãos e se recusa a ferir o ungido do Senhor.
+            ref: 1 Samuel 24; 26
+          - titulo: Abigail
+            texto: A sábia esposa de Nabal impede Davi de se vingar e depois se torna sua mulher.
+            ref: 1 Samuel 25
+          - titulo: En-Dor e Gilboa
+            texto: Desesperado, Saul consulta uma médium; no dia seguinte, ele e Jônatas morrem na batalha contra os filisteus.
+            ref: 1 Samuel 28; 31
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Ana
+        papel: supporting
+        funcao: Mãe de Samuel
+        texto: Ora com tanta intensidade que Eli a julga embriagada; seu cântico inspira o de Maria (Lc 1:46-55).
+        ref: 1 Sm 1–2
+      - nome: Eli
+        papel: jerusalem
+        funcao: Sacerdote em Silo
+        texto: Orienta o menino Samuel, mas não corrige os próprios filhos.
+        ref: 1 Sm 1–4
+      - nome: Samuel
+        papel: jerusalem
+        funcao: Profeta e último juiz
+        texto: Unge os dois primeiros reis de Israel e confronta Saul.
+        ref: 1 Sm 3; 8–16
+      - nome: Saul
+        papel: antagonist
+        funcao: Primeiro rei
+        texto: Começa humilde, mas a impaciência, a desobediência e a inveja o levam à ruína.
+        ref: 1 Sm 9–31
+      - nome: Davi
+        papel: mission
+        funcao: O ungido em fuga
+        texto: Pastor, músico e guerreiro, espera o tempo de Deus sem tomar o trono à força.
+        ref: 1 Sm 16–30
+      - nome: Jônatas
+        papel: supporting
+        funcao: Filho de Saul
+        texto: Herdeiro do trono que, em vez de rival, se torna o amigo mais leal de Davi.
+        ref: 1 Sm 14; 18:1-4; 20
+      - nome: Golias
+        papel: antagonist
+        funcao: Gigante de Gate
+        texto: Desafia os exércitos de Israel por quarenta dias, até enfrentar Davi.
+        ref: 1 Sm 17
+      - nome: Abigail
+        papel: supporting
+        funcao: Esposa de Nabal
+        texto: Com prudência e coragem, evita um massacre e lembra a Davi seu chamado.
+        ref: 1 Sm 25
+        destaque: true

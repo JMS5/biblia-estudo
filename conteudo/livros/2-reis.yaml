@@ -1,0 +1,141 @@
+nome: 2 Reis
+kicker: Guia de estudo pessoal · Histórico
+lede: Os últimos séculos dos reinos de Israel e Judá — os milagres de Eliseu, reformas que não duram e a recusa em ouvir os profetas, até a queda de Samaria para a Assíria e de Jerusalém para a Babilônia.
+stats:
+  - n: '25'
+    l: capítulos
+  - n: ~850–560 a.C.
+    l: período aproximado
+  - n: 722 e 586 a.C.
+    l: as duas quedas
+  - n: Anônimo
+    l: tradição aponta Jeremias
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido; continuação de 1 Reis. A tradição judaica atribui a obra a Jeremias.
+    - titulo: Destinatário
+      texto: Os exilados na Babilônia, para explicarem a si mesmos o motivo do exílio.
+    - titulo: Data
+      texto: Termina com a libertação do rei Joaquim na prisão, por volta de 560 a.C.
+    - titulo: Gênero
+      texto: História teológica, avaliando cada rei pela fidelidade ao Senhor.
+    - titulo: Tema central
+      texto: Deus é paciente e envia profetas, mas a infidelidade persistente traz o juízo anunciado.
+    - titulo: Esperança final
+      texto: O livro termina com um descendente de Davi vivo e honrado no exílio — sinal de que a promessa não morreu.
+  tese:
+    texto: O Senhor advertiu Israel e Judá por meio de todos os profetas para que deixassem seus maus caminhos, mas eles não quiseram ouvir.
+    ref: 2 Reis 17:13-14
+  divisoes:
+    - cap: Cap. 1–8
+      titulo: Eliseu
+      texto: O sucessor de Elias e seus milagres.
+    - cap: Cap. 9–17
+      titulo: A queda de Israel
+      texto: Jeú, Atalia e a conquista assíria.
+    - cap: Cap. 18–25
+      titulo: Judá até o exílio
+      texto: Ezequias, Josias e a destruição de Jerusalém.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–8
+        titulo: O ministério de Eliseu
+        itens:
+          - titulo: Elias levado ao céu
+            texto: Um carro de fogo separa os dois profetas e Elias sobe num redemoinho; Eliseu recebe porção dobrada de seu espírito.
+            ref: 2 Reis 2:1-15
+          - titulo: A viúva e a sunamita
+            texto: O azeite da viúva enche todas as vasilhas; o filho da mulher de Suném é ressuscitado.
+            ref: 2 Reis 4
+          - titulo: A cura de Naamã
+            texto: O general sírio leproso, orientado por uma menina israelita, mergulha sete vezes no Jordão e é curado.
+            ref: 2 Reis 5
+          - titulo: O cerco de Samaria
+            texto: Fome terrível na cidade sitiada, até que os sírios fogem de repente e há comida para todos.
+            ref: 2 Reis 6:24–7:20
+      - cap: Bloco 2 · Capítulos 9–17
+        titulo: O fim do reino do norte
+        itens:
+          - titulo: Jeú
+            texto: Ungido rei, elimina a casa de Acabe e Jezabel e os adoradores de Baal, mas mantém os bezerros de ouro.
+            ref: 2 Reis 9–10
+          - titulo: Atalia e o menino Joás
+            texto: A rainha tenta exterminar a família real de Judá; o pequeno Joás é escondido no templo e coroado aos sete anos.
+            ref: 2 Reis 11–12
+          - titulo: A queda de Samaria
+            texto: Em 722 a.C., a Assíria conquista Israel e deporta o povo; o texto explica a queda pela idolatria persistente.
+            ref: 2 Reis 17
+      - cap: Bloco 3 · Capítulos 18–25
+        titulo: Os últimos reis de Judá
+        itens:
+          - titulo: Ezequias e Senaqueribe
+            texto: Cercado pelos assírios, Ezequias ora no templo e o exército inimigo é derrotado.
+            ref: 2 Reis 18–19
+          - titulo: Doença de Ezequias
+            texto: Deus acrescenta quinze anos à vida do rei; ele mostra seus tesouros aos babilônios.
+            ref: 2 Reis 20
+          - titulo: Manassés
+            texto: O rei mais longo e mais idólatra de Judá enche Jerusalém de violência.
+            ref: 2 Reis 21
+          - titulo: A reforma de Josias
+            texto: O livro da lei é encontrado no templo; Josias purifica o culto e celebra a Páscoa.
+            ref: 2 Reis 22–23
+          - titulo: A queda de Jerusalém
+            texto: Nabucodonosor deporta líderes e, em 586 a.C., destrói a cidade e o templo.
+            ref: 2 Reis 24:1–25:21
+          - titulo: Joaquim libertado
+            texto: No exílio, o rei de Judá é solto da prisão e come à mesa do rei da Babilônia.
+            ref: 2 Reis 25:27-30
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Eliseu
+        papel: mission
+        funcao: Profeta sucessor de Elias
+        texto: Realiza muitos milagres de cuidado com pessoas comuns e também com estrangeiros.
+        ref: 2 Rs 2–8; 13:14-21
+      - nome: A sunamita
+        papel: supporting
+        funcao: Mulher hospitaleira
+        texto: Prepara um quarto para Eliseu e recebe de volta o filho ressuscitado.
+        ref: 2 Rs 4:8-37; 8:1-6
+      - nome: Naamã
+        papel: supporting
+        funcao: General sírio
+        texto: Curado da lepra após vencer o orgulho; Jesus o cita como exemplo de fé estrangeira (Lc 4:27).
+        ref: 2 Rs 5
+        destaque: true
+      - nome: Atalia
+        papel: antagonist
+        funcao: Rainha usurpadora
+        texto: Filha de Acabe, toma o trono de Judá e tenta eliminar a linhagem de Davi.
+        ref: 2 Rs 11
+      - nome: Ezequias
+        papel: jerusalem
+        funcao: Rei fiel de Judá
+        texto: Confia em Deus diante da Assíria e promove reformas no culto.
+        ref: 2 Rs 18–20
+      - nome: Manassés
+        papel: antagonist
+        funcao: Rei idólatra
+        texto: Desfaz as reformas do pai e é apontado como causa principal do exílio.
+        ref: 2 Rs 21:1-18; 24:3-4
+      - nome: Josias
+        papel: jerusalem
+        funcao: Rei reformador
+        texto: Ao ouvir a lei, rasga as vestes e conduz a maior reforma religiosa de Judá.
+        ref: 2 Rs 22–23
+      - nome: Nabucodonosor
+        papel: antagonist
+        funcao: Rei da Babilônia
+        texto: Conquista Jerusalém, destrói o templo e leva o povo ao exílio.
+        ref: 2 Rs 24–25

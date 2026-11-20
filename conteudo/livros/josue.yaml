@@ -1,0 +1,139 @@
+nome: Josué
+kicker: Guia de estudo pessoal · Histórico
+lede: A entrada de Israel na terra prometida sob a liderança de Josué — travessia do Jordão, conquista, divisão da terra entre as tribos e um chamado final a servir somente ao Senhor.
+stats:
+  - n: '24'
+    l: capítulos
+  - n: ~1400 ou ~1200 a.C.
+    l: data debatida
+  - n: Conquista
+    l: e herança da terra
+  - n: Josué
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: A tradição judaica atribui o livro a Josué (Js 24:26), com acréscimos posteriores, como o relato de sua morte. Muitos estudiosos o veem como parte de uma grande história que vai de Josué a Reis.
+    - titulo: Destinatário
+      texto: Israel, para lembrar que a terra foi dom de Deus e que a permanência nela dependia da fidelidade.
+    - titulo: Data
+      texto: Os eventos se situam por volta de 1400 a.C. ou de 1200 a.C., conforme a data adotada para o êxodo.
+    - titulo: Gênero
+      texto: Narrativa histórica com longas listas de fronteiras e cidades.
+    - titulo: Tema central
+      texto: Deus cumpre a promessa feita aos patriarcas e dá a terra ao seu povo.
+    - titulo: Tema difícil
+      texto: A destruição dos povos cananeus é uma das questões éticas mais debatidas da Bíblia; a tradição a vê como juízo específico sobre a corrupção desses povos (Gn 15:16), e há várias leituras entre estudiosos.
+  tese:
+    texto: Nenhuma das boas promessas que o Senhor fez a Israel deixou de se cumprir; todas se realizaram.
+    ref: Josué 21:45
+  divisoes:
+    - cap: Cap. 1–12
+      titulo: A conquista
+      texto: Jordão, Jericó, Ai e as campanhas.
+    - cap: Cap. 13–21
+      titulo: A divisão da terra
+      texto: Herança das tribos e cidades de refúgio.
+    - cap: Cap. 22–24
+      titulo: Fidelidade à aliança
+      texto: Despedida de Josué e renovação em Siquém.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–12
+        titulo: Entrando na terra
+        itens:
+          - titulo: Josué comissionado
+            texto: Após a morte de Moisés, Deus chama Josué a ser forte e corajoso e a meditar na lei.
+            ref: Josué 1
+          - titulo: Raabe e os espias
+            texto: Uma mulher de Jericó esconde os espias israelitas e pede proteção para sua família.
+            ref: Josué 2
+          - titulo: A travessia do Jordão
+            texto: As águas param quando os sacerdotes com a arca entram no rio; doze pedras servem de memorial.
+            ref: Josué 3–4
+          - titulo: A queda de Jericó
+            texto: Depois de sete dias de marcha ao redor da cidade, as muralhas caem; Raabe é poupada.
+            ref: Josué 6
+          - titulo: Acã e a batalha de Ai
+            texto: Israel é derrotado porque Acã guardou despojos proibidos; depois do juízo, Ai é conquistada.
+            ref: Josué 7–8
+          - titulo: Gibeonitas e o sol parado
+            texto: Os gibeonitas enganam Israel e fazem aliança; na defesa deles, o dia se prolonga até a vitória.
+            ref: Josué 9–10
+          - titulo: Campanhas do sul e do norte
+            texto: Coalizões de reis cananeus são vencidas; o capítulo 12 lista os reis derrotados.
+            ref: Josué 11–12
+      - cap: Bloco 2 · Capítulos 13–21
+        titulo: A herança das tribos
+        itens:
+          - titulo: Terra ainda por conquistar
+            texto: Josué já está velho e muitas regiões permanecem com os cananeus; a Transjordânia é confirmada a Rúben, Gade e Manassés.
+            ref: Josué 13
+          - titulo: Calebe pede Hebrom
+            texto: Aos 85 anos, Calebe lembra a promessa de Moisés e recebe a região montanhosa.
+            ref: Josué 14:6-15
+          - titulo: Divisão por sorteio
+            texto: As tribos recebem seus territórios em Silo, diante do tabernáculo.
+            ref: Josué 15–19
+          - titulo: Refúgio e cidades levíticas
+            texto: Seis cidades acolhem quem matou sem intenção; os levitas recebem 48 cidades.
+            ref: Josué 20–21
+      - cap: Bloco 3 · Capítulos 22–24
+        titulo: Escolham a quem servir
+        itens:
+          - titulo: O altar junto ao Jordão
+            texto: As tribos do leste constroem um altar memorial e quase provocam uma guerra civil, até explicarem sua intenção.
+            ref: Josué 22
+          - titulo: A despedida de Josué
+            texto: Josué lembra a fidelidade de Deus e adverte contra misturar-se com os povos e seus deuses.
+            ref: Josué 23
+          - titulo: Renovação em Siquém
+            texto: Josué desafia o povo a escolher a quem servir e declara que ele e sua casa servirão ao Senhor.
+            ref: Josué 24:1-28
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Josué
+        papel: mission
+        funcao: Sucessor de Moisés
+        texto: Antigo espia fiel, conduz a travessia, a conquista e a divisão da terra.
+        ref: Js 1; 24
+      - nome: Raabe
+        papel: supporting
+        funcao: Mulher de Jericó
+        texto: Cananeia que confia no Deus de Israel, salva os espias e é poupada com sua família; aparece na genealogia de Jesus (Mt 1:5).
+        ref: Js 2; 6:22-25
+        destaque: true
+      - nome: Calebe
+        papel: supporting
+        funcao: Herói veterano
+        texto: Seguiu a Deus de todo o coração e, já idoso, conquista Hebrom.
+        ref: Js 14:6-15; 15:13-19
+      - nome: Eleazar
+        papel: jerusalem
+        funcao: Sumo sacerdote
+        texto: Filho de Arão, preside a divisão da terra ao lado de Josué.
+        ref: Js 14:1; 24:33
+      - nome: Acã
+        papel: antagonist
+        funcao: Israelita desobediente
+        texto: Esconde despojos de Jericó, causando a derrota em Ai.
+        ref: Js 7
+      - nome: Os gibeonitas
+        papel: supporting
+        funcao: Povo astuto
+        texto: Fingem vir de longe para fazer aliança com Israel e passam a servir no santuário.
+        ref: Js 9
+      - nome: Adoni-Zedeque
+        papel: antagonist
+        funcao: Rei de Jerusalém
+        texto: Lidera a coalizão de cinco reis contra Gibeom e é derrotado.
+        ref: Js 10:1-27

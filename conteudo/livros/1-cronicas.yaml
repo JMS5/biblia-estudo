@@ -1,0 +1,130 @@
+nome: 1 Crônicas
+kicker: Guia de estudo pessoal · Histórico
+lede: A história de Israel recontada para os que voltaram do exílio — das genealogias desde Adão ao reinado de Davi, com foco na escolha divina, no culto e na preparação para o templo.
+stats:
+  - n: '29'
+    l: capítulos
+  - n: ~450–400 a.C.
+    l: data da escrita
+  - n: Genealogias
+    l: e o reinado de Davi
+  - n: O Cronista
+    l: tradição aponta Esdras
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido, chamado de "o Cronista". A tradição judaica atribui a obra a Esdras. 1 e 2 Crônicas formavam um só livro.
+    - titulo: Destinatário
+      texto: A comunidade judaica que voltou da Babilônia e reconstruía sua identidade em torno do templo.
+    - titulo: Data
+      texto: Escrito por volta de 450–400 a.C.; narra o período até a morte de Davi (~970 a.C.).
+    - titulo: Gênero
+      texto: História sagrada com longas genealogias e listas de funções no culto.
+    - titulo: Tema central
+      texto: Deus escolheu Davi e sua casa e estabeleceu o culto em Jerusalém; o povo restaurado continua essa história.
+    - titulo: Diferença de Samuel
+      texto: Crônicas omite episódios como o pecado com Bate-Seba e destaca a organização do culto e da música no templo.
+  tese:
+    texto: Na oração final, Davi reconhece que ao Senhor pertencem a grandeza, o poder, a glória e a majestade, porque tudo no céu e na terra é dele.
+    ref: 1 Crônicas 29:11
+  divisoes:
+    - cap: Cap. 1–9
+      titulo: Genealogias
+      texto: De Adão aos que voltaram do exílio.
+    - cap: Cap. 10–21
+      titulo: O reinado de Davi
+      texto: Jerusalém, a arca e a aliança.
+    - cap: Cap. 22–29
+      titulo: Preparação do templo
+      texto: Materiais, levitas e sucessão.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–9
+        titulo: Raízes de um povo
+        itens:
+          - titulo: De Adão a Jacó
+            texto: Uma linha rápida das origens da humanidade até os filhos de Israel.
+            ref: 1 Crônicas 1
+          - titulo: As tribos de Israel
+            texto: Genealogias com destaque para Judá (linhagem de Davi) e Levi (linhagem sacerdotal); no meio delas, a breve oração de Jabez.
+            ref: 1 Crônicas 2–8
+          - titulo: Os que voltaram
+            texto: Lista dos que se estabeleceram em Jerusalém após o exílio.
+            ref: 1 Crônicas 9
+      - cap: Bloco 2 · Capítulos 10–21
+        titulo: Davi, o rei escolhido
+        itens:
+          - titulo: A morte de Saul
+            texto: Saul morre por sua infidelidade; o reino passa a Davi.
+            ref: 1 Crônicas 10
+          - titulo: Jerusalém e os valentes
+            texto: Davi é ungido rei de todo Israel e conquista Jerusalém; lista dos seus heróis.
+            ref: 1 Crônicas 11–12
+          - titulo: A arca e a música
+            texto: Após a morte de Uzá, a arca chega a Jerusalém com louvor organizado pelos levitas.
+            ref: 1 Crônicas 13; 15–16
+          - titulo: A aliança com Davi
+            texto: Deus promete um descendente que construirá a casa de Deus e terá um reino eterno.
+            ref: 1 Crônicas 17
+          - titulo: Vitórias e o censo
+            texto: Davi vence os inimigos; depois do censo e da praga, compra a eira de Ornã para o altar.
+            ref: 1 Crônicas 18–21
+      - cap: Bloco 3 · Capítulos 22–29
+        titulo: Tudo pronto para o templo
+        itens:
+          - titulo: Materiais e encargo a Salomão
+            texto: Davi não pode construir por ter derramado sangue, mas reúne os materiais e instrui o filho.
+            ref: 1 Crônicas 22
+          - titulo: Organização do culto
+            texto: Divisões de levitas, sacerdotes, cantores e porteiros.
+            ref: 1 Crônicas 23–26
+          - titulo: Ofertas do povo e oração de Davi
+            texto: Líderes e povo dão com alegria; Davi louva a Deus, Salomão é confirmado e Davi morre.
+            ref: 1 Crônicas 29
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Davi
+        papel: jerusalem
+        funcao: Rei e organizador do culto
+        texto: Retratado sobretudo como quem prepara o templo e a adoração de Israel.
+        ref: 1 Cr 11–29
+      - nome: Salomão
+        papel: mission
+        funcao: Herdeiro escolhido
+        texto: Designado por Deus para construir o templo.
+        ref: 1 Cr 22:6-13; 28:5-6
+      - nome: Jabez
+        papel: supporting
+        funcao: Homem da oração
+        texto: Em meio a listas de nomes, uma pausa para registrar seu pedido de bênção e proteção, que Deus atendeu.
+        ref: 1 Cr 4:9-10
+        destaque: true
+      - nome: Os valentes de Davi
+        papel: mission
+        funcao: Heróis do exército
+        texto: Guerreiros que apoiaram Davi desde o tempo de fuga.
+        ref: 1 Cr 11:10-47
+      - nome: Asafe
+        papel: supporting
+        funcao: Músico levita
+        texto: Chefe dos cantores diante da arca; vários salmos levam seu nome.
+        ref: 1 Cr 16:4-7
+      - nome: Ornã
+        papel: supporting
+        funcao: Dono da eira
+        texto: Oferece sua eira de graça, mas Davi insiste em pagar; ali seria o templo.
+        ref: 1 Cr 21:18-28
+      - nome: Saul
+        papel: antagonist
+        funcao: Primeiro rei
+        texto: Sua morte é apresentada como consequência da infidelidade.
+        ref: 1 Cr 10:13-14

@@ -1,0 +1,136 @@
+nome: 2 Samuel
+kicker: Guia de estudo pessoal · Histórico
+lede: O reinado de Davi em toda a sua grandeza e fragilidade — a unificação de Israel, a promessa de uma dinastia eterna, o pecado com Bate-Seba e as feridas que ele deixa na família e no reino.
+stats:
+  - n: '24'
+    l: capítulos
+  - n: ~1010–970 a.C.
+    l: reinado de Davi
+  - n: '40'
+    l: anos de reinado
+  - n: Anônimo
+    l: autor desconhecido
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Desconhecido; continuação de 1 Samuel. A tradição menciona registros dos profetas Natã e Gade (1 Cr 29:29).
+    - titulo: Destinatário
+      texto: Israel, apresentando Davi como modelo de rei — e também mostrando suas falhas sem disfarce.
+    - titulo: Data
+      texto: Do início do reinado de Davi em Hebrom (~1010 a.C.) até o fim de sua vida (~970 a.C.).
+    - titulo: Gênero
+      texto: Narrativa histórica, com cânticos e listas no final (caps. 21–24).
+    - titulo: Tema central
+      texto: A aliança de Deus com Davi e as consequências do pecado, mesmo para um homem segundo o coração de Deus.
+    - titulo: Aliança davídica
+      texto: A promessa do capítulo 7, de um descendente com reino eterno, é a base da esperança no Messias "filho de Davi".
+  tese:
+    texto: Pelo profeta Natã, Deus promete a Davi que sua casa e seu reino permanecerão para sempre e que seu trono será estabelecido eternamente.
+    ref: 2 Samuel 7:16
+  divisoes:
+    - cap: Cap. 1–10
+      titulo: Davi se firma
+      texto: Rei de Judá, depois de todo Israel.
+    - cap: Cap. 11–12
+      titulo: A grande queda
+      texto: Bate-Seba, Urias e a repreensão de Natã.
+    - cap: Cap. 13–24
+      titulo: Crises no reino
+      texto: Amnom, Absalão e outras revoltas.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–10
+        titulo: Um reino unido
+        itens:
+          - titulo: Lamento por Saul e Jônatas
+            texto: Davi chora a morte do rei e do amigo num cântico comovente.
+            ref: 2 Samuel 1
+          - titulo: Rei em Hebrom
+            texto: Judá unge Davi; segue-se uma longa guerra com a casa de Saul.
+            ref: 2 Samuel 2–4
+          - titulo: Rei sobre todo Israel
+            texto: Davi conquista Jerusalém dos jebuseus e a torna capital.
+            ref: 2 Samuel 5
+          - titulo: A arca em Jerusalém
+            texto: Uzá morre ao tocar a arca; depois, ela entra na cidade com Davi dançando diante do Senhor.
+            ref: 2 Samuel 6
+          - titulo: A aliança com Davi
+            texto: Davi quer construir um templo, mas Deus promete construir para ele uma "casa" — uma dinastia eterna.
+            ref: 2 Samuel 7
+          - titulo: Bondade com Mefibosete
+            texto: Davi acolhe o filho aleijado de Jônatas à sua mesa.
+            ref: 2 Samuel 9
+      - cap: Bloco 2 · Capítulos 11–12
+        titulo: O pecado do rei
+        itens:
+          - titulo: Bate-Seba e Urias
+            texto: Davi adultera com a mulher de um de seus soldados e, para esconder a gravidez, manda matá-lo na guerra.
+            ref: 2 Samuel 11
+          - titulo: '"Você é esse homem"'
+            texto: Natã conta a parábola da ovelhinha; Davi se arrepende, mas a espada não sairá de sua casa.
+            ref: 2 Samuel 12:1-15
+          - titulo: Morte do filho e nascimento de Salomão
+            texto: O primeiro filho morre; depois nasce Salomão, amado pelo Senhor.
+            ref: 2 Samuel 12:15-25
+      - cap: Bloco 3 · Capítulos 13–24
+        titulo: A espada na família
+        itens:
+          - titulo: Amnom e Tamar
+            texto: Amnom violenta a meia-irmã; dois anos depois, Absalão o mata e foge.
+            ref: 2 Samuel 13
+          - titulo: A revolta de Absalão
+            texto: Absalão conquista o povo e toma Jerusalém; Davi foge. Na batalha, Absalão fica preso numa árvore e é morto por Joabe.
+            ref: 2 Samuel 15–18
+          - titulo: Retorno e nova revolta
+            texto: Davi volta ao trono, mas enfrenta a rebelião de Seba.
+            ref: 2 Samuel 19–20
+          - titulo: O censo e a praga
+            texto: Davi conta o povo por orgulho; após a praga, compra a eira de Araúna, futuro local do templo.
+            ref: 2 Samuel 24
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Davi
+        papel: mission
+        funcao: Rei de Israel
+        texto: Unifica o reino e recebe a aliança eterna, mas seu pecado traz consequências duradouras.
+        ref: 2 Sm 5; 7; 11–12
+      - nome: Natã
+        papel: jerusalem
+        funcao: Profeta da corte
+        texto: Anuncia a aliança e, com coragem, confronta o rei pelo seu pecado.
+        ref: 2 Sm 7; 12
+      - nome: Bate-Seba
+        papel: supporting
+        funcao: Esposa de Urias, depois de Davi
+        texto: Mãe de Salomão; seu caso é o ponto de virada do reinado.
+        ref: 2 Sm 11:2-5; 12:24
+      - nome: Urias, o heteu
+        papel: supporting
+        funcao: Soldado leal
+        texto: Estrangeiro mais íntegro que o rei, recusa-se a ir para casa enquanto seus companheiros estão em campanha.
+        ref: 2 Sm 11:6-17
+        destaque: true
+      - nome: Joabe
+        papel: supporting
+        funcao: Comandante do exército
+        texto: Leal a Davi, mas violento; mata Abner e Absalão contra a vontade do rei.
+        ref: 2 Sm 3:22-30; 18:9-15
+      - nome: Absalão
+        papel: antagonist
+        funcao: Filho rebelde
+        texto: Belo e carismático, rouba o coração do povo e tenta tomar o trono do pai.
+        ref: 2 Sm 13–18
+      - nome: Mefibosete
+        papel: supporting
+        funcao: Filho de Jônatas
+        texto: Aleijado dos pés, recebe a bondade de Davi por causa da aliança com Jônatas.
+        ref: 2 Sm 9

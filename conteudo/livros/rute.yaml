@@ -1,0 +1,119 @@
+nome: Rute
+kicker: Guia de estudo pessoal · Histórico
+lede: Uma história curta e delicada de lealdade em tempos difíceis — uma estrangeira moabita que se une ao povo de Deus, encontra um resgatador em Boaz e se torna bisavó do rei Davi.
+stats:
+  - n: '4'
+    l: capítulos
+  - n: Época dos juízes
+    l: ~séc. XII–XI a.C.
+  - n: Lealdade
+    l: tema central
+  - n: Anônimo
+    l: tradição aponta Samuel
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Anônimo. A tradição judaica o atribui a Samuel; a genealogia final, que chega a Davi, indica escrita no período da monarquia ou depois.
+    - titulo: Destinatário
+      texto: Israel, mostrando a ação discreta de Deus e a origem da família de Davi.
+    - titulo: Data
+      texto: Os fatos ocorrem "no tempo dos juízes"; a data da escrita é debatida — da monarquia ao pós-exílio.
+    - titulo: Gênero
+      texto: Narrativa curta, bem construída, com diálogos e reviravoltas.
+    - titulo: Tema central
+      texto: A bondade leal (em hebraico, hesed) de Deus, refletida nas atitudes de Rute e Boaz.
+    - titulo: O resgatador
+      texto: O parente próximo (go'el) podia resgatar terras e garantir descendência à família de um falecido — papel que Boaz assume.
+  tese:
+    texto: Rute declara a Noemi que irá aonde ela for e ficará onde ela ficar; o povo de Noemi será o seu povo, e o Deus dela, o seu Deus.
+    ref: Rute 1:16
+  divisoes:
+    - cap: Cap. 1
+      titulo: Perda e retorno
+      texto: Noemi volta de Moabe com Rute.
+    - cap: Cap. 2–3
+      titulo: Rute e Boaz
+      texto: A colheita e o encontro na eira.
+    - cap: Cap. 4
+      titulo: Resgate
+      texto: Casamento e a linhagem de Davi.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulo 1
+        titulo: Do vazio à esperança
+        itens:
+          - titulo: Fome e perdas em Moabe
+            texto: Elimeleque leva a família para Moabe; ele e os dois filhos morrem, deixando três viúvas.
+            ref: Rute 1:1-5
+          - titulo: A escolha de Rute
+            texto: Orfa volta para sua família, mas Rute se apega a Noemi e decide acompanhá-la a Belém.
+            ref: Rute 1:6-18
+          - titulo: Chegada a Belém
+            texto: Amargurada, Noemi pede para ser chamada Mara. Elas chegam no início da colheita da cevada.
+            ref: Rute 1:19-22
+      - cap: Bloco 2 · Capítulos 2–3
+        titulo: Um encontro nos campos
+        itens:
+          - titulo: Rute colhe nos campos de Boaz
+            texto: Rute recolhe as espigas que sobram e, "por acaso", vai parar no campo de um parente de Elimeleque.
+            ref: Rute 2:1-7
+          - titulo: A generosidade de Boaz
+            texto: Boaz protege Rute, oferece comida e manda deixar espigas extras para ela.
+            ref: Rute 2:8-23
+          - titulo: Na eira, à noite
+            texto: Orientada por Noemi, Rute pede a Boaz que a cubra com sua capa — um pedido de casamento e resgate.
+            ref: Rute 3
+      - cap: Bloco 3 · Capítulo 4
+        titulo: O resgate
+        itens:
+          - titulo: Negociação na porta da cidade
+            texto: O parente mais próximo abre mão do direito de resgate; Boaz assume diante dos anciãos.
+            ref: Rute 4:1-12
+          - titulo: Nasce Obede
+            texto: Boaz e Rute se casam e têm um filho; as mulheres celebram com Noemi.
+            ref: Rute 4:13-17
+          - titulo: A genealogia de Davi
+            texto: De Perez a Davi, a lista mostra que a estrangeira se tornou parte da linhagem real.
+            ref: Rute 4:18-22
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Rute
+        papel: mission
+        funcao: Moabita leal
+        texto: Deixa sua terra para cuidar da sogra e se torna bisavó de Davi e antepassada de Jesus (Mt 1:5).
+        ref: Rt 1:16-17; 4:13
+      - nome: Noemi
+        papel: supporting
+        funcao: Sogra de Rute
+        texto: Perde marido e filhos, volta amargurada e reencontra alegria com o neto.
+        ref: Rt 1:20-21; 4:14-17
+      - nome: Boaz
+        papel: jerusalem
+        funcao: Resgatador
+        texto: Proprietário generoso e íntegro que acolhe Rute e assume o resgate da família.
+        ref: Rt 2–4
+      - nome: Orfa
+        papel: supporting
+        funcao: Outra nora
+        texto: Despede-se de Noemi e volta ao seu povo e aos seus deuses.
+        ref: Rt 1:14-15
+      - nome: O parente mais próximo
+        papel: supporting
+        funcao: Resgatador que desistiu
+        texto: Tem prioridade no resgate, mas recusa para não prejudicar sua herança; o texto nem registra seu nome.
+        ref: Rt 4:1-8
+        destaque: true
+      - nome: Obede
+        papel: supporting
+        funcao: Filho de Rute e Boaz
+        texto: Avô do rei Davi.
+        ref: Rt 4:17

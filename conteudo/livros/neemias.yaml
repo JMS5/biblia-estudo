@@ -1,0 +1,128 @@
+nome: Neemias
+kicker: Guia de estudo pessoal · Histórico
+lede: Um copeiro do rei persa que se torna governador e reconstrói os muros de Jerusalém em 52 dias, apesar da oposição — e depois ajuda a renovar a vida espiritual e social do povo.
+stats:
+  - n: '13'
+    l: capítulos
+  - n: ~445–430 a.C.
+    l: período narrado
+  - n: 52 dias
+    l: para erguer os muros
+  - n: Neemias
+    l: memórias pessoais
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Grande parte é escrita em primeira pessoa, nas memórias de Neemias; o conjunto foi editado com Esdras, com quem formava uma só obra.
+    - titulo: Destinatário
+      texto: A comunidade judaica restaurada.
+    - titulo: Data
+      texto: Do 20º ano de Artaxerxes (~445 a.C.) até o segundo mandato de Neemias (~430 a.C.).
+    - titulo: Gênero
+      texto: Memórias e narrativa histórica, com listas e orações curtas.
+    - titulo: Tema central
+      texto: Oração e ação caminham juntas na reconstrução da cidade e do povo de Deus.
+    - titulo: Liderança
+      texto: Neemias é um modelo de líder que ora, planeja, enfrenta oposição e cuida dos pobres.
+  tese:
+    texto: Diante do povo que chorava ao ouvir a lei, os líderes dizem que aquele era um dia de festa e que a alegria do Senhor seria a força deles.
+    ref: Neemias 8:10
+  divisoes:
+    - cap: Cap. 1–7
+      titulo: Os muros
+      texto: Oração, planejamento e reconstrução.
+    - cap: Cap. 8–10
+      titulo: A renovação
+      texto: Leitura da lei e pacto.
+    - cap: Cap. 11–13
+      titulo: Reformas
+      texto: Repovoamento, dedicação e correções.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–7
+        titulo: Reconstruindo os muros
+        itens:
+          - titulo: A notícia e a oração
+            texto: Em Susã, Neemias sabe que os muros estão em ruínas, chora e ora por dias.
+            ref: Neemias 1
+          - titulo: Permissão do rei
+            texto: Artaxerxes autoriza a viagem; em Jerusalém, Neemias inspeciona os muros à noite.
+            ref: Neemias 2
+          - titulo: Cada família em seu trecho
+            texto: O trabalho é dividido por famílias e grupos, cada um perto de sua casa.
+            ref: Neemias 3
+          - titulo: Oposição
+            texto: Diante de zombarias e ameaças, metade trabalha e metade vigia; os construtores levam a arma consigo.
+            ref: Neemias 4
+          - titulo: Justiça para os pobres
+            texto: Neemias confronta os nobres que exploravam os irmãos com juros e escravidão.
+            ref: Neemias 5
+          - titulo: Muros concluídos
+            texto: Apesar de armadilhas, a obra termina em 52 dias e os inimigos reconhecem a mão de Deus.
+            ref: Neemias 6
+      - cap: Bloco 2 · Capítulos 8–10
+        titulo: Renovando o povo
+        itens:
+          - titulo: A leitura da lei
+            texto: Esdras lê a lei do amanhecer ao meio-dia; os levitas explicam o sentido e o povo chora e depois celebra.
+            ref: Neemias 8
+          - titulo: Confissão
+            texto: Uma longa oração relembra a fidelidade de Deus e a infidelidade do povo ao longo da história.
+            ref: Neemias 9
+          - titulo: O pacto
+            texto: Os líderes assinam um compromisso de guardar a lei, o sábado e sustentar o templo.
+            ref: Neemias 10
+      - cap: Bloco 3 · Capítulos 11–13
+        titulo: Cidade e reformas
+        itens:
+          - titulo: Repovoando Jerusalém
+            texto: Um em cada dez moradores é sorteado para morar na cidade.
+            ref: Neemias 11
+          - titulo: Dedicação dos muros
+            texto: Dois coros caminham sobre os muros em direções opostas; a alegria é ouvida de longe.
+            ref: Neemias 12:27-43
+          - titulo: O segundo mandato
+            texto: Neemias volta e encontra Tobias morando no templo, o sábado desrespeitado e casamentos mistos; ele corrige com firmeza.
+            ref: Neemias 13
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Neemias
+        papel: mission
+        funcao: Copeiro e governador
+        texto: Homem de oração e ação, lidera a reconstrução e reformas sociais.
+        ref: Ne 1–2; 5; 13
+      - nome: Esdras
+        papel: jerusalem
+        funcao: Escriba
+        texto: Lê e explica a lei ao povo reunido.
+        ref: Ne 8:1-9
+      - nome: Artaxerxes
+        papel: supporting
+        funcao: Rei da Pérsia
+        texto: Percebe a tristeza de seu copeiro e autoriza a missão.
+        ref: Ne 2:1-8
+      - nome: Sambalate, Tobias e Gesém
+        papel: antagonist
+        funcao: Opositores
+        texto: Líderes regionais que zombam, ameaçam e tramam contra Neemias.
+        ref: Ne 2:19; 4:1-8; 6:1-14
+      - nome: As filhas de Salum
+        papel: supporting
+        funcao: Construtoras
+        texto: Numa lista de trabalhadores quase só masculina, aparecem reparando um trecho do muro com o pai.
+        ref: Ne 3:12
+        destaque: true
+      - nome: Eliasibe
+        papel: antagonist
+        funcao: Sacerdote
+        texto: Na ausência de Neemias, cede a Tobias uma sala do templo.
+        ref: Ne 13:4-9

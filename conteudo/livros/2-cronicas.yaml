@@ -1,0 +1,133 @@
+nome: 2 Crônicas
+kicker: Guia de estudo pessoal · Histórico
+lede: A história do templo e dos reis de Judá, de Salomão ao exílio — um chamado constante a buscar a Deus, com a promessa de que ele ouve, perdoa e restaura quem se humilha.
+stats:
+  - n: '36'
+    l: capítulos
+  - n: ~450–400 a.C.
+    l: data da escrita
+  - n: Reis de Judá
+    l: foco no reino do sul
+  - n: O Cronista
+    l: tradição aponta Esdras
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O mesmo "Cronista" de 1 Crônicas; tradicionalmente Esdras.
+    - titulo: Destinatário
+      texto: A comunidade pós-exílio, convidada a aprender com os reis fiéis e infiéis do passado.
+    - titulo: Data
+      texto: Escrito por volta de 450–400 a.C.; narra de Salomão (~970 a.C.) ao decreto de Ciro (538 a.C.).
+    - titulo: Gênero
+      texto: História sagrada centrada em Judá e no templo; o reino do norte quase não aparece.
+    - titulo: Tema central
+      texto: Buscar a Deus traz bênção; abandoná-lo traz derrota — mas o arrependimento sempre abre caminho.
+    - titulo: Fim aberto
+      texto: O livro, último da Bíblia hebraica, termina com o decreto de Ciro permitindo a volta a Jerusalém.
+  tese:
+    texto: Se o povo que leva o nome de Deus se humilhar, orar, buscar sua face e deixar seus maus caminhos, ele ouvirá do céu, perdoará e sarará a terra.
+    ref: 2 Crônicas 7:14
+  divisoes:
+    - cap: Cap. 1–9
+      titulo: Salomão e o templo
+      texto: Construção, dedicação e glória.
+    - cap: Cap. 10–28
+      titulo: Reis de Judá
+      texto: Altos e baixos depois da divisão.
+    - cap: Cap. 29–36
+      titulo: Reformas e exílio
+      texto: Ezequias, Josias e a queda.
+secoes:
+  - id: linha-do-tempo
+    nav: Linha do tempo
+    tag: Parte 2
+    titulo: Linha do tempo e esboço explicativo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–9
+        titulo: A casa de Deus
+        itens:
+          - titulo: Sabedoria e riqueza
+            texto: Salomão pede sabedoria em Gibeom e recebe também riqueza e honra.
+            ref: 2 Crônicas 1
+          - titulo: A construção do templo
+            texto: Com a ajuda de Hirão de Tiro, o templo é erguido no monte Moriá.
+            ref: 2 Crônicas 2–4
+          - titulo: A dedicação
+            texto: A glória de Deus enche o templo; Salomão ora, e Deus responde com promessas e advertências.
+            ref: 2 Crônicas 5–7
+          - titulo: Fama de Salomão
+            texto: A rainha de Sabá visita o rei; o esplendor do reino é descrito.
+            ref: 2 Crônicas 9
+      - cap: Bloco 2 · Capítulos 10–28
+        titulo: Buscar ou abandonar a Deus
+        itens:
+          - titulo: A divisão do reino
+            texto: Roboão rejeita o conselho dos anciãos e perde as tribos do norte.
+            ref: 2 Crônicas 10
+          - titulo: Asa
+            texto: Começa confiando em Deus, mas no fim busca alianças humanas e médicos em vez do Senhor.
+            ref: 2 Crônicas 14–16
+          - titulo: Josafá e a vitória com louvor
+            texto: Cercado por inimigos, Josafá ora; o povo marcha cantando e os inimigos se destroem entre si.
+            ref: 2 Crônicas 17–20
+          - titulo: Joás e Uzias
+            texto: Joás restaura o templo, mas depois manda matar o profeta Zacarias; Uzias prospera e é ferido de lepra ao entrar no templo por orgulho.
+            ref: 2 Crônicas 24; 26
+      - cap: Bloco 3 · Capítulos 29–36
+        titulo: Reformas e queda
+        itens:
+          - titulo: Ezequias
+            texto: Purifica o templo, celebra uma grande Páscoa convidando até o norte e é livrado dos assírios.
+            ref: 2 Crônicas 29–32
+          - titulo: Manassés arrependido
+            texto: Levado preso à Babilônia, o rei mais idólatra se humilha e Deus o restaura — episódio contado só em Crônicas.
+            ref: 2 Crônicas 33:1-20
+          - titulo: Josias
+            texto: Reforma o culto, encontra o livro da lei e celebra a Páscoa como não se via desde Samuel.
+            ref: 2 Crônicas 34–35
+          - titulo: Queda e decreto de Ciro
+            texto: O povo zomba dos profetas, Jerusalém é destruída e a terra descansa setenta anos; Ciro autoriza o retorno.
+            ref: 2 Crônicas 36
+  - id: personagens
+    nav: Personagens
+    tag: Anexo
+    titulo: Principais personagens
+    tipo: pessoas
+    pessoas:
+      - nome: Salomão
+        papel: jerusalem
+        funcao: Construtor do templo
+        texto: Retratado sobretudo pela construção e dedicação da casa de Deus.
+        ref: 2 Cr 1–9
+      - nome: Josafá
+        papel: jerusalem
+        funcao: Rei que buscou a Deus
+        texto: Envia levitas para ensinar a lei e vence uma batalha pela fé e pelo louvor.
+        ref: 2 Cr 17–20
+      - nome: Uzias
+        papel: supporting
+        funcao: Rei próspero
+        texto: Fortalece o reino, mas o orgulho o leva a usurpar a função sacerdotal.
+        ref: 2 Cr 26
+      - nome: Ezequias
+        papel: jerusalem
+        funcao: Rei reformador
+        texto: Restaura o culto e confia em Deus diante da Assíria.
+        ref: 2 Cr 29–32
+      - nome: Manassés
+        papel: supporting
+        funcao: Idólatra arrependido
+        texto: Depois de décadas de idolatria, se humilha no cativeiro e é restaurado ao trono.
+        ref: 2 Cr 33:10-16
+        destaque: true
+      - nome: Josias
+        papel: jerusalem
+        funcao: Último grande rei
+        texto: Conduz a reforma mais completa, mas morre em batalha contra o faraó Neco.
+        ref: 2 Cr 34–35
+      - nome: Ciro
+        papel: supporting
+        funcao: Rei da Pérsia
+        texto: Autoriza os judeus a voltarem e reconstruírem o templo.
+        ref: 2 Cr 36:22-23
