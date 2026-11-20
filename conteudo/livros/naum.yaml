@@ -1,0 +1,105 @@
+nome: Naum
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Um poema vigoroso anunciando a queda de Nínive, capital do cruel império assírio — boa notícia para os oprimidos e lembrete de que Deus é paciente, mas não deixa a violência impune.
+stats:
+  - n: '3'
+    l: capítulos
+  - n: ~663–612 a.C.
+    l: entre Tebas e Nínive
+  - n: Queda de Nínive
+    l: tema central
+  - n: Naum
+    l: de Elcós
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Naum, de Elcós, localidade de origem incerta. Seu nome significa "consolo".
+    - titulo: Destinatário
+      texto: Dirigido a Nínive, mas escrito para consolar Judá, dominado pela Assíria.
+    - titulo: Data
+      texto: Entre a queda de Tebas (663 a.C.), citada em 3:8, e a destruição de Nínive (612 a.C.).
+    - titulo: Gênero
+      texto: Oráculo contra uma nação, em poesia muito viva, com imagens de batalha.
+    - titulo: Tema central
+      texto: Deus é justo e julga os opressores; ele é refúgio para quem confia nele.
+    - titulo: Contraste com Jonas
+      texto: Cerca de um século antes, Nínive se arrependeu com Jonas; agora, sem arrependimento, vem o juízo.
+  tese:
+    texto: O Senhor é bom, uma fortaleza no dia da angústia, e conhece os que nele se refugiam.
+    ref: Naum 1:7
+  divisoes:
+    - cap: Cap. 1
+      titulo: O juiz zeloso
+      texto: Deus paciente, mas justo.
+    - cap: Cap. 2
+      titulo: A queda
+      texto: O ataque contra Nínive.
+    - cap: Cap. 3
+      titulo: Ai da cidade sanguinária
+      texto: Os motivos do juízo.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulo 1
+        titulo: Quem é o Senhor
+        itens:
+          - titulo: Lento para irar-se, mas justo
+            texto: Deus controla mares e montes; é paciente, mas não deixa o culpado sem castigo.
+            ref: Naum 1:1-8
+          - titulo: Boas-novas sobre os montes
+            texto: O jugo assírio será quebrado; os pés do mensageiro anunciam paz a Judá.
+            ref: Naum 1:9-15
+      - cap: Bloco 2 · Capítulo 2
+        titulo: O cerco
+        itens:
+          - titulo: A batalha
+            texto: Escudos vermelhos, carros em chamas e portões abertos — Nínive é saqueada.
+            ref: Naum 2:1-10
+          - titulo: A toca dos leões
+            texto: A cidade que caçava como leão é destruída.
+            ref: Naum 2:11-13
+      - cap: Bloco 3 · Capítulo 3
+        titulo: Os motivos do juízo
+        itens:
+          - titulo: Ai da cidade sanguinária
+            texto: Nínive é acusada de mentira, roubo, violência e de seduzir as nações.
+            ref: Naum 3:1-7
+          - titulo: Como Tebas
+            texto: Se a poderosa Tebas do Egito caiu, Nínive também cairá; todos que ouvirem baterão palmas.
+            ref: Naum 3:8-19
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Naum
+        papel: mission
+        funcao: Profeta
+        texto: Sua mensagem é "consolo" para os oprimidos pela Assíria.
+        ref: Na 1:1
+      - nome: Nínive
+        papel: antagonist
+        funcao: Capital da Assíria
+        texto: Centro de um império famoso pela crueldade com os povos conquistados.
+        ref: Na 2:8; 3:1
+      - nome: O rei da Assíria
+        papel: antagonist
+        funcao: Governante do império
+        texto: Seus pastores dormem e seu povo se espalha pelos montes.
+        ref: Na 3:18-19
+      - nome: Judá
+        papel: supporting
+        funcao: Povo oprimido
+        texto: Convidado a celebrar suas festas, pois o opressor não voltará.
+        ref: Na 1:15
+      - nome: Tebas (Nô-Amom)
+        papel: supporting
+        funcao: Cidade egípcia
+        texto: Grande cidade às margens do Nilo, conquistada pela própria Assíria — usada como exemplo contra ela.
+        ref: Na 3:8-10
+        destaque: true

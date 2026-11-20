@@ -1,0 +1,128 @@
+nome: Zacarias
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Visões noturnas e oráculos que encorajam os exilados a reconstruir o templo e olham bem além dele — para um rei humilde montado num jumento, um pastor rejeitado e o dia em que o Senhor reinará sobre toda a terra.
+stats:
+  - n: '14'
+    l: capítulos
+  - n: 520–~480 a.C.
+    l: período provável
+  - n: '8'
+    l: visões noturnas
+  - n: Zacarias
+    l: autor tradicional
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Zacarias, filho de Berequias, sacerdote e profeta contemporâneo de Ageu. Muitos estudiosos atribuem os caps. 9–14 a um autor posterior.
+    - titulo: Destinatário
+      texto: Os judeus que voltaram do exílio e estavam desanimados com a reconstrução.
+    - titulo: Data
+      texto: Os caps. 1–8 são datados entre 520 e 518 a.C.; os caps. 9–14 podem ser de algumas décadas depois.
+    - titulo: Gênero
+      texto: Profecia com visões simbólicas (estilo apocalíptico) e oráculos poéticos.
+    - titulo: Tema central
+      texto: Deus volta para Jerusalém, purifica seu povo e trará seu rei e seu reino.
+    - titulo: Nos evangelhos
+      texto: A entrada de Jesus em Jerusalém num jumento e as trinta moedas de prata cumprem textos de Zacarias (Mt 21:5; 27:9-10).
+  tese:
+    texto: A obra não será feita por força nem por poder humano, mas pelo Espírito de Deus, diz o Senhor dos Exércitos.
+    ref: Zacarias 4:6
+  divisoes:
+    - cap: Cap. 1–6
+      titulo: Oito visões
+      texto: Mensagens noturnas de restauração.
+    - cap: Cap. 7–8
+      titulo: Jejum e promessa
+      texto: Justiça verdadeira e Jerusalém renovada.
+    - cap: Cap. 9–14
+      titulo: O rei e o reino
+      texto: O rei humilde, o pastor e o dia do Senhor.
+secoes:
+  - id: oraculos
+    nav: Visões e oráculos
+    tag: Parte 2
+    titulo: Visões e oráculos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–6
+        titulo: As visões da noite
+        itens:
+          - titulo: Voltem para mim
+            texto: Deus chama o povo a não repetir o erro dos pais que não ouviram os profetas.
+            ref: Zacarias 1:1-6
+          - titulo: Cavaleiros, chifres e medidor
+            texto: Deus vê o mundo, quebra o poder das nações e promete ser um muro de fogo ao redor de Jerusalém.
+            ref: Zacarias 1:7–2:13
+          - titulo: Josué com vestes sujas
+            texto: O Acusador se opõe ao sumo sacerdote, mas Deus troca suas roupas sujas por vestes limpas.
+            ref: Zacarias 3
+          - titulo: O candelabro e as oliveiras
+            texto: A obra de Zorobabel será concluída pelo Espírito; ninguém deve desprezar o dia dos pequenos começos.
+            ref: Zacarias 4
+          - titulo: Rolo, cesto e carros
+            texto: O pecado é removido da terra e os carros de Deus percorrem o mundo.
+            ref: Zacarias 5:1–6:8
+          - titulo: A coroa e o Renovo
+            texto: Josué é coroado como sinal do "Renovo", que será rei e sacerdote e construirá o templo.
+            ref: Zacarias 6:9-15
+      - cap: Bloco 2 · Capítulos 7–8
+        titulo: O jejum que Deus quer
+        itens:
+          - titulo: Justiça e misericórdia
+            texto: Perguntados sobre os jejuns, Deus responde que deseja justiça, bondade e cuidado com viúvas, órfãos e estrangeiros.
+            ref: Zacarias 7
+          - titulo: Jerusalém restaurada
+            texto: Idosos sentados nas praças e crianças brincando; povos dirão "queremos ir com vocês, pois Deus está com vocês".
+            ref: Zacarias 8
+      - cap: Bloco 3 · Capítulos 9–14
+        titulo: O rei que vem
+        itens:
+          - titulo: O rei humilde
+            texto: O rei de Sião vem justo e salvador, humilde, montado num jumento.
+            ref: Zacarias 9:9-10
+          - titulo: O pastor rejeitado
+            texto: O profeta encena um pastor desvalorizado, pago com trinta moedas de prata, lançadas ao oleiro.
+            ref: Zacarias 11:4-14
+          - titulo: Olharão para o traspassado
+            texto: Deus derramará espírito de graça, e o povo chorará por aquele a quem feriram; uma fonte será aberta para purificar.
+            ref: Zacarias 12:10–13:1
+          - titulo: O Senhor será rei
+            texto: Num último dia, águas vivas sairão de Jerusalém e o Senhor reinará sobre toda a terra.
+            ref: Zacarias 14
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e figuras
+    tipo: pessoas
+    pessoas:
+      - nome: Zacarias
+        papel: mission
+        funcao: Sacerdote e profeta
+        texto: Recebe visões que um anjo intérprete explica.
+        ref: Zc 1:1, 7-9
+      - nome: Josué
+        papel: jerusalem
+        funcao: Sumo sacerdote
+        texto: Purificado na visão e coroado como sinal do Renovo.
+        ref: Zc 3; 6:11-13
+      - nome: Zorobabel
+        papel: jerusalem
+        funcao: Governador
+        texto: Começou e terminará o templo pelo poder do Espírito.
+        ref: Zc 4:6-10
+      - nome: O Acusador
+        papel: antagonist
+        funcao: Satanás
+        texto: Tenta acusar Josué, mas é repreendido pelo Senhor.
+        ref: Zc 3:1-2
+      - nome: O anjo intérprete
+        papel: supporting
+        funcao: Guia das visões
+        texto: Responde às perguntas do profeta sobre o significado de cada visão.
+        ref: Zc 1:9; 4:1-5
+      - nome: O rei humilde
+        papel: jerusalem
+        funcao: O rei prometido
+        texto: Chega de forma pacífica, num jumento — cena cumprida na entrada de Jesus em Jerusalém.
+        ref: Zc 9:9; Mt 21:4-5
+        destaque: true

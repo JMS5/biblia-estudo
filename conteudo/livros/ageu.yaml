@@ -1,0 +1,102 @@
+nome: Ageu
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Quatro mensagens curtas, com data marcada, que tiram o povo da acomodação — eles moram em casas bem acabadas enquanto o templo continua em ruínas — e o animam a reconstruir a casa de Deus.
+stats:
+  - n: '2'
+    l: capítulos
+  - n: 520 a.C.
+    l: 2º ano de Dario
+  - n: '4'
+    l: mensagens datadas
+  - n: Ageu
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: O profeta Ageu, que atuou ao lado de Zacarias (Ed 5:1; 6:14).
+    - titulo: Destinatário
+      texto: Zorobabel, governador de Judá; Josué, o sumo sacerdote; e o povo que voltou do exílio.
+    - titulo: Data
+      texto: Quatro mensagens entre agosto e dezembro de 520 a.C., no segundo ano do rei Dario.
+    - titulo: Gênero
+      texto: Profecia em prosa, com mensagens curtas e práticas.
+    - titulo: Tema central
+      texto: Pôr Deus em primeiro lugar; a reconstrução do templo é sinal de que ele está com seu povo.
+    - titulo: Contexto
+      texto: Os alicerces foram lançados em 536 a.C., mas a obra parou por cerca de dezesseis anos por causa da oposição e do desânimo.
+  tese:
+    texto: A glória deste novo templo será maior do que a do primeiro, e neste lugar Deus dará a paz.
+    ref: Ageu 2:9
+  divisoes:
+    - cap: Cap. 1
+      titulo: Reconstruam
+      texto: Prioridades invertidas e resposta do povo.
+    - cap: Cap. 2:1-9
+      titulo: Glória futura
+      texto: Coragem diante da aparência modesta.
+    - cap: Cap. 2:10-23
+      titulo: Bênção e promessa
+      texto: Pureza e o anel de selar.
+secoes:
+  - id: oraculos
+    nav: Mensagens
+    tag: Parte 2
+    titulo: As quatro mensagens
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulo 1
+        titulo: Primeira mensagem
+        itens:
+          - titulo: Casas forradas, templo em ruínas
+            texto: O povo diz que ainda não é hora de construir; Deus pergunta se é hora de eles morarem em casas confortáveis.
+            ref: Ageu 1:1-11
+          - titulo: O povo obedece
+            texto: Zorobabel, Josué e o povo retomam a obra; Deus diz "eu estou com vocês".
+            ref: Ageu 1:12-15
+      - cap: Bloco 2 · Capítulo 2:1-9
+        titulo: Segunda mensagem
+        itens:
+          - titulo: Sejam fortes
+            texto: Aos que achavam o novo templo pequeno, Deus promete encher a casa de glória.
+            ref: Ageu 2:1-9
+      - cap: Bloco 3 · Capítulo 2:10-23
+        titulo: Terceira e quarta mensagens
+        itens:
+          - titulo: Do impuro ao abençoado
+            texto: Uma pergunta aos sacerdotes mostra que a impureza contamina; mas, a partir daquele dia, Deus abençoará.
+            ref: Ageu 2:10-19
+          - titulo: O anel de selar
+            texto: Deus escolhe Zorobabel e o fará como um anel de selar — sinal de que a linhagem de Davi continua.
+            ref: Ageu 2:20-23
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Ageu
+        papel: mission
+        funcao: Mensageiro do Senhor
+        texto: Profeta prático, cuja pregação leva a uma resposta imediata do povo.
+        ref: Ag 1:1, 13
+      - nome: Zorobabel
+        papel: jerusalem
+        funcao: Governador de Judá
+        texto: Descendente de Davi, recebe a promessa do "anel de selar", que inverte o juízo sobre seu avô Joaquim (Jr 22:24).
+        ref: Ag 2:20-23
+        destaque: true
+      - nome: Josué
+        papel: jerusalem
+        funcao: Sumo sacerdote
+        texto: Lidera a reconstrução ao lado de Zorobabel.
+        ref: Ag 1:1, 12-14
+      - nome: O remanescente do povo
+        papel: supporting
+        funcao: Os que voltaram do exílio
+        texto: Teme ao Senhor, ouve o profeta e volta ao trabalho.
+        ref: Ag 1:12-14
+      - nome: Dario
+        papel: supporting
+        funcao: Rei da Pérsia
+        texto: Seu reinado serve de referência para datar as mensagens.
+        ref: Ag 1:1

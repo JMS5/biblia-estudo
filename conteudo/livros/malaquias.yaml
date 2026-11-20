@@ -1,0 +1,117 @@
+nome: Malaquias
+kicker: Guia de estudo pessoal · Profeta menor
+lede: A última voz profética do Antigo Testamento, em forma de debate — um povo cansado e cético pergunta "em quê?" a cada acusação, e Deus responde com amor, cobrança e a promessa de um mensageiro que prepararia o caminho.
+stats:
+  - n: '4'
+    l: capítulos
+  - n: ~460–430 a.C.
+    l: período provável
+  - n: '6'
+    l: debates com o povo
+  - n: Malaquias
+    l: "\"meu mensageiro\""
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Malaquias, nome que significa "meu mensageiro"; alguns pensam que é um título e não um nome próprio.
+    - titulo: Destinatário
+      texto: Os judeus de Jerusalém, especialmente os sacerdotes, décadas depois da reconstrução do templo.
+    - titulo: Data
+      texto: Por volta de 460–430 a.C., na época de Esdras e Neemias, cujos problemas são os mesmos — sacerdotes negligentes, dízimos e casamentos mistos.
+    - titulo: Gênero
+      texto: Profecia em forma de disputa — Deus afirma, o povo questiona e Deus explica.
+    - titulo: Tema central
+      texto: Deus continua amando e sendo fiel; o povo deve voltar a honrá-lo de coração.
+    - titulo: Capítulos
+      texto: Na Bíblia hebraica, o livro tem 3 capítulos (o cap. 4 faz parte do 3). Depois dele vêm cerca de quatro séculos sem novos profetas, até João Batista.
+  tese:
+    texto: Deus enviará seu mensageiro para preparar o caminho diante dele; e de repente o Senhor que buscam virá ao seu templo.
+    ref: Malaquias 3:1
+  divisoes:
+    - cap: Cap. 1:1–2:9
+      titulo: Os sacerdotes
+      texto: Amor de Deus e culto desprezado.
+    - cap: Cap. 2:10–3:15
+      titulo: O povo
+      texto: Infidelidade, cansaço e dízimos.
+    - cap: Cap. 3:16–4:6
+      titulo: O dia do Senhor
+      texto: Livro memorial e a vinda de Elias.
+secoes:
+  - id: oraculos
+    nav: Debates
+    tag: Parte 2
+    titulo: Os debates de Malaquias
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1:1–2:9
+        titulo: Honra a quem é devida
+        itens:
+          - titulo: "\"Eu amei vocês\""
+            texto: O povo pergunta "em quê?"; Deus aponta sua escolha de Jacó.
+            ref: Malaquias 1:1-5
+          - titulo: Sacrifícios defeituosos
+            texto: Oferecem animais cegos e doentes, que nem o governador aceitaria; seria melhor fechar as portas do templo.
+            ref: Malaquias 1:6-14
+          - titulo: Advertência aos sacerdotes
+            texto: Os lábios do sacerdote deveriam guardar o conhecimento, mas eles desviaram muitos.
+            ref: Malaquias 2:1-9
+      - cap: Bloco 2 · Cap. 2:10–3:15
+        titulo: Um povo cansado
+        itens:
+          - titulo: Infidelidade e divórcio
+            texto: Casamentos com adoradores de outros deuses e o abandono da esposa da juventude; Deus odeia o divórcio.
+            ref: Malaquias 2:10-16
+          - titulo: O mensageiro que vem
+            texto: Ao povo que pergunta "onde está o Deus da justiça?", Deus anuncia um mensageiro e sua vinda para purificar.
+            ref: Malaquias 2:17–3:5
+          - titulo: Roubar a Deus
+            texto: Retendo dízimos e ofertas, o povo rouba a Deus; ele os desafia a prová-lo.
+            ref: Malaquias 3:6-12
+          - titulo: "\"Servir a Deus é inútil\""
+            texto: O povo diz que os arrogantes prosperam; Deus responde que fará diferença entre justo e ímpio.
+            ref: Malaquias 3:13-15
+      - cap: Bloco 3 · Cap. 3:16–4:6
+        titulo: O dia que vem
+        itens:
+          - titulo: O livro memorial
+            texto: Os que temem ao Senhor conversam entre si, e Deus registra seus nomes; eles serão seu tesouro.
+            ref: Malaquias 3:16-18
+          - titulo: O sol da justiça
+            texto: Para os ímpios, o dia queimará como fornalha; para os que temem a Deus, nascerá o sol da justiça.
+            ref: Malaquias 4:1-3
+          - titulo: Elias virá
+            texto: Lembrar a lei de Moisés; antes do grande dia, Deus enviará Elias para converter o coração de pais e filhos.
+            ref: Malaquias 4:4-6
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Malaquias
+        papel: mission
+        funcao: O mensageiro
+        texto: Conduz o debate entre Deus e o povo no fim do período profético.
+        ref: Ml 1:1
+      - nome: Os sacerdotes
+        papel: antagonist
+        funcao: Líderes do culto
+        texto: Desprezam o nome de Deus com ofertas defeituosas e ensino parcial.
+        ref: Ml 1:6–2:9
+      - nome: Os que temem ao Senhor
+        papel: supporting
+        funcao: O remanescente fiel
+        texto: Têm seus nomes escritos num livro memorial diante de Deus.
+        ref: Ml 3:16-18
+      - nome: Jacó e Esaú
+        papel: supporting
+        funcao: Os irmãos
+        texto: Usados para mostrar a escolha e o amor de Deus por Israel.
+        ref: Ml 1:2-3; Rm 9:13
+      - nome: O mensageiro e Elias
+        papel: supporting
+        funcao: O precursor prometido
+        texto: Jesus identifica João Batista como o Elias que havia de vir (Mt 11:10-14).
+        ref: Ml 3:1; 4:5-6
+        destaque: true

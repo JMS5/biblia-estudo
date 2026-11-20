@@ -1,0 +1,108 @@
+nome: Miquéias
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Um profeta do interior que denuncia líderes corruptos e ricos gananciosos, anuncia a queda de Samaria e Jerusalém e aponta para um governante que nascerá na pequena Belém.
+stats:
+  - n: '7'
+    l: capítulos
+  - n: ~735–700 a.C.
+    l: ministério do profeta
+  - n: Justiça e esperança
+    l: temas centrais
+  - n: Miquéias
+    l: de Moresete
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Miquéias, da pequena cidade de Moresete, no interior de Judá; contemporâneo de Isaías.
+    - titulo: Destinatário
+      texto: Judá e Israel, especialmente os líderes de Jerusalém e Samaria.
+    - titulo: Data
+      texto: Nos reinados de Jotão, Acaz e Ezequias, por volta de 735–700 a.C.
+    - titulo: Gênero
+      texto: Profecia em poesia, alternando juízo e esperança, com até um "processo judicial" de Deus contra o povo.
+    - titulo: Tema central
+      texto: Deus condena a injustiça e a corrupção, mas promete um rei pastor e o perdão dos pecados.
+    - titulo: Belém
+      texto: A profecia do governante que sairia de Belém é citada pelos sábios a Herodes no nascimento de Jesus (Mt 2:5-6).
+  tese:
+    texto: Deus já mostrou o que é bom e o que ele pede — praticar a justiça, amar a misericórdia e andar humildemente com o seu Deus.
+    ref: Miquéias 6:8
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Juízo
+      texto: Samaria, Jerusalém e os gananciosos.
+    - cap: Cap. 3–5
+      titulo: Líderes e o rei de Belém
+      texto: Corrupção hoje, paz no futuro.
+    - cap: Cap. 6–7
+      titulo: O processo e o perdão
+      texto: O que Deus pede e quem é como ele.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–2
+        titulo: Ouçam, povos
+        itens:
+          - titulo: Samaria e Jerusalém
+            texto: Deus desce para julgar as duas capitais, centros da idolatria.
+            ref: Miquéias 1
+          - titulo: Os que planejam o mal na cama
+            texto: Ricos cobiçam campos e casas e os tomam à força; não querem ouvir profetas incômodos.
+            ref: Miquéias 2
+      - cap: Bloco 2 · Capítulos 3–5
+        titulo: Corrupção e esperança
+        itens:
+          - titulo: Líderes que devoram o povo
+            texto: Chefes, sacerdotes e profetas trabalham por dinheiro; por isso, Sião será arada como um campo.
+            ref: Miquéias 3
+          - titulo: O monte do Senhor
+            texto: Nos últimos dias, as nações virão aprender de Deus e transformarão espadas em arados.
+            ref: Miquéias 4:1-5
+          - titulo: O governante de Belém
+            texto: Da pequena Belém sairá um governante de origem antiga, que pastoreará com a força do Senhor e será a paz.
+            ref: Miquéias 5:2-5
+      - cap: Bloco 3 · Capítulos 6–7
+        titulo: O que Deus pede
+        itens:
+          - titulo: O processo de Deus
+            texto: Deus lembra o que fez pelo povo; não quer milhares de sacrifícios, mas justiça, misericórdia e humildade.
+            ref: Miquéias 6:1-8
+          - titulo: Quem é como tu?
+            texto: Após lamentar a corrupção geral, o profeta celebra o Deus que perdoa e lança os pecados no fundo do mar.
+            ref: Miquéias 7:7-20
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Miquéias
+        papel: mission
+        funcao: Profeta do interior
+        texto: Cheio do Espírito para denunciar o pecado com coragem.
+        ref: Mq 1:1; 3:8
+      - nome: Os líderes de Jerusalém
+        papel: antagonist
+        funcao: Chefes, sacerdotes e profetas
+        texto: Julgam por suborno e ensinam por dinheiro, dizendo que nada de mal vai acontecer.
+        ref: Mq 3:1-11
+      - nome: Os ricos gananciosos
+        papel: antagonist
+        funcao: Proprietários
+        texto: Tomam campos e casas dos pequenos agricultores.
+        ref: Mq 2:1-2
+      - nome: O governante de Belém
+        papel: jerusalem
+        funcao: Rei pastor prometido
+        texto: Virá de uma cidade pequena para trazer segurança e paz; o Novo Testamento o identifica com Jesus.
+        ref: Mq 5:2-5; Mt 2:6
+      - nome: Ezequias
+        papel: supporting
+        funcao: Rei que ouviu
+        texto: Um século depois, os anciãos lembram que Ezequias levou a sério a profecia de Miquéias — e isso salva a vida de Jeremias.
+        ref: Jr 26:17-19
+        destaque: true

@@ -1,0 +1,103 @@
+nome: Habacuque
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Em vez de falar ao povo em nome de Deus, o profeta questiona Deus em nome do povo — por que a injustiça não para? — e termina aprendendo a confiar e a se alegrar no Senhor, mesmo sem ver resultados.
+stats:
+  - n: '3'
+    l: capítulos
+  - n: ~609–598 a.C.
+    l: antes da invasão babilônica
+  - n: Fé
+    l: diante do mal
+  - n: Habacuque
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Habacuque, chamado de "o profeta"; o salmo final, com indicações musicais, sugere ligação com o culto do templo.
+    - titulo: Destinatário
+      texto: Judá, perplexo diante da violência interna e da ameaça babilônica.
+    - titulo: Data
+      texto: Provavelmente entre a morte de Josias (609 a.C.) e a primeira invasão babilônica (597 a.C.).
+    - titulo: Gênero
+      texto: Diálogo entre o profeta e Deus, seguido de "ais" e de uma oração em forma de salmo.
+    - titulo: Tema central
+      texto: O justo vive pela fé, confiando que Deus age no tempo certo, mesmo quando não entende.
+    - titulo: No Novo Testamento
+      texto: '"O justo viverá pela fé" é citado por Paulo (Rm 1:17; Gl 3:11) e em Hebreus (10:38).'
+  tese:
+    texto: O orgulhoso não tem o coração reto, mas o justo viverá pela sua fé.
+    ref: Habacuque 2:4
+  divisoes:
+    - cap: Cap. 1
+      titulo: Perguntas
+      texto: Duas queixas a Deus.
+    - cap: Cap. 2
+      titulo: Respostas
+      texto: Esperar e os cinco "ais".
+    - cap: Cap. 3
+      titulo: Oração
+      texto: Memória, temor e alegria.
+secoes:
+  - id: oraculos
+    nav: Diálogo
+    tag: Parte 2
+    titulo: Estrutura do diálogo
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulo 1
+        titulo: Até quando, Senhor?
+        itens:
+          - titulo: Primeira queixa
+            texto: O profeta clama contra a violência e a injustiça em Judá, e Deus parece não ouvir.
+            ref: Habacuque 1:1-4
+          - titulo: A resposta surpreendente
+            texto: Deus vai usar os babilônios, um povo ainda mais violento, para julgar Judá.
+            ref: Habacuque 1:5-11
+          - titulo: Segunda queixa
+            texto: Como um Deus santo pode usar os ímpios contra quem é menos ímpio que eles?
+            ref: Habacuque 1:12-17
+      - cap: Bloco 2 · Capítulo 2
+        titulo: Espere
+        itens:
+          - titulo: Na torre de vigia
+            texto: Deus manda escrever a visão de forma clara; ela pode demorar, mas virá. O justo viverá pela fé.
+            ref: Habacuque 2:1-5
+          - titulo: Os cinco ais
+            texto: Contra quem acumula o alheio, constrói com violência, humilha o próximo e adora ídolos mudos. O Senhor está no seu templo; cale-se toda a terra.
+            ref: Habacuque 2:6-20
+      - cap: Bloco 3 · Capítulo 3
+        titulo: Ainda que...
+        itens:
+          - titulo: Lembrar as obras de Deus
+            texto: O profeta pede que Deus renove seus feitos e lembra o êxodo em imagens grandiosas.
+            ref: Habacuque 3:1-15
+          - titulo: Alegria sem colheita
+            texto: Mesmo que a figueira não floresça e falte gado no curral, ele se alegrará no Deus da sua salvação.
+            ref: Habacuque 3:16-19
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Habacuque
+        papel: mission
+        funcao: O profeta que pergunta
+        texto: Leva a Deus suas dúvidas com honestidade e espera a resposta como sentinela.
+        ref: Hc 1:2-4; 2:1
+      - nome: Os caldeus (babilônios)
+        papel: antagonist
+        funcao: Instrumento de juízo
+        texto: Rápidos e terríveis, fazem da própria força o seu deus.
+        ref: Hc 1:6-11
+      - nome: Os ímpios de Judá
+        papel: antagonist
+        funcao: Opressores internos
+        texto: Por causa deles a lei perde a força e a justiça sai torta.
+        ref: Hc 1:2-4
+      - nome: O justo
+        papel: supporting
+        funcao: Quem vive pela fé
+        texto: Figura central da resposta de Deus, contrastada com o orgulhoso.
+        ref: Hc 2:4
+        destaque: true

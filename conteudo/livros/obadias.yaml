@@ -1,0 +1,97 @@
+nome: Obadias
+kicker: Guia de estudo pessoal · Profeta menor
+lede: O menor livro do Antigo Testamento, um oráculo contra Edom, que se alegrou e se aproveitou da queda de Jerusalém — o orgulho será derrubado e o reino pertencerá ao Senhor.
+stats:
+  - n: '1'
+    l: capítulo
+  - n: ~586 a.C.
+    l: após a queda de Jerusalém
+  - n: '21'
+    l: versículos
+  - n: Obadias
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Obadias, cujo nome significa "servo do Senhor"; nada mais se sabe sobre ele.
+    - titulo: Destinatário
+      texto: Dirigido a Edom, mas escrito para consolar Judá.
+    - titulo: Data
+      texto: Provavelmente pouco depois de 586 a.C., quando Edom ajudou os babilônios contra Jerusalém; alguns propõem uma data anterior.
+    - titulo: Gênero
+      texto: Oráculo profético contra uma nação estrangeira.
+    - titulo: Tema central
+      texto: Deus julga o orgulho e a crueldade e restaura seu povo.
+    - titulo: Irmãos rivais
+      texto: Edom descende de Esaú e Israel de Jacó; a rivalidade dos gêmeos de Gênesis continua entre os povos.
+  tese:
+    texto: O dia do Senhor está próximo para todas as nações; o que Edom fez será feito a ele, e suas ações cairão sobre a sua própria cabeça.
+    ref: Obadias 15
+  divisoes:
+    - cap: Vers. 1–9
+      titulo: A queda de Edom
+      texto: O orgulho dos que moram nas rochas.
+    - cap: Vers. 10–14
+      titulo: O crime
+      texto: Violência contra o irmão Jacó.
+    - cap: Vers. 15–21
+      titulo: O dia do Senhor
+      texto: Juízo das nações e reino de Deus.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Vers. 1–9
+        titulo: O ninho entre as estrelas
+        itens:
+          - titulo: O orgulho de Edom
+            texto: Seguro em suas fortalezas nas montanhas, Edom se acha intocável; Deus diz que o derrubará de lá.
+            ref: Obadias 1-4
+          - titulo: Traído pelos aliados
+            texto: Ladrões deixariam algo; Edom será saqueado por completo, enganado pelos próprios aliados.
+            ref: Obadias 5-9
+      - cap: Bloco 2 · Vers. 10–14
+        titulo: Contra o irmão
+        itens:
+          - titulo: O que Edom fez
+            texto: Ficou olhando, alegrou-se, saqueou e entregou os fugitivos de Judá no dia da desgraça.
+            ref: Obadias 10-14
+      - cap: Bloco 3 · Vers. 15–21
+        titulo: O reino será do Senhor
+        itens:
+          - titulo: Colher o que plantou
+            texto: Como Edom fez, assim lhe será feito.
+            ref: Obadias 15-16
+          - titulo: Restauração de Sião
+            texto: Os exilados voltarão e possuirão a terra; o monte de Esaú será julgado, e o reino pertencerá ao Senhor.
+            ref: Obadias 17-21
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Obadias
+        papel: mission
+        funcao: Profeta
+        texto: Recebe uma "visão" sobre Edom.
+        ref: Ob 1
+      - nome: Edom
+        papel: antagonist
+        funcao: Povo de Esaú
+        texto: Morava em fortalezas nas rochas (região de Petra) e traiu Judá na hora da queda.
+        ref: Ob 3-4, 10-14
+      - nome: Esaú e Jacó
+        papel: supporting
+        funcao: Os irmãos de Gênesis
+        texto: A disputa entre os gêmeos se repete séculos depois entre seus descendentes.
+        ref: Ob 10, 18; Gn 25:23
+        destaque: true
+      - nome: Os exilados de Jerusalém
+        papel: supporting
+        funcao: O povo restaurado
+        texto: Voltarão para possuir a terra e o monte Sião.
+        ref: Ob 17-20

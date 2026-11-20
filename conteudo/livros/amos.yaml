@@ -1,0 +1,114 @@
+nome: Amós
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Um criador de ovelhas de Judá enviado ao próspero reino do norte para denunciar a injustiça social e o culto vazio — Deus não quer festas religiosas, quer justiça correndo como um rio.
+stats:
+  - n: '9'
+    l: capítulos
+  - n: ~760–750 a.C.
+    l: ministério do profeta
+  - n: Justiça social
+    l: tema central
+  - n: Amós
+    l: pastor de Tecoa
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Amós, pastor e cultivador de sicômoros de Tecoa, em Judá; não era profeta de profissão (Am 7:14-15).
+    - titulo: Destinatário
+      texto: O reino de Israel (norte), especialmente a elite rica de Samaria e o santuário de Betel.
+    - titulo: Data
+      texto: No reinado de Jeroboão II, cerca de 760–750 a.C., "dois anos antes do terremoto" (Am 1:1).
+    - titulo: Gênero
+      texto: Profecia com oráculos, visões e imagens do campo, muitas vezes irônicas.
+    - titulo: Tema central
+      texto: Deus exige justiça; culto sem cuidado com o pobre é inútil.
+    - titulo: Contexto
+      texto: Época de prosperidade e paz para Israel — mas a riqueza se concentrava e os pobres eram vendidos "por um par de sandálias".
+  tese:
+    texto: Deus quer que o direito corra como as águas e a justiça como um ribeiro que nunca seca.
+    ref: Amós 5:24
+  divisoes:
+    - cap: Cap. 1–2
+      titulo: Oráculos às nações
+      texto: Os vizinhos — e depois Israel.
+    - cap: Cap. 3–6
+      titulo: Sermões
+      texto: Contra o luxo, a opressão e o culto vazio.
+    - cap: Cap. 7–9
+      titulo: Visões
+      texto: Juízo inevitável e restauração final.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–2
+        titulo: Ninguém escapa
+        itens:
+          - titulo: Os crimes das nações
+            texto: Damasco, Gaza, Tiro, Edom, Amom, Moabe e Judá são acusados "por três transgressões e por quatro".
+            ref: Amós 1:1–2:5
+          - titulo: A surpresa — Israel
+            texto: O povo que aplaudia o juízo dos vizinhos é o alvo principal, por vender o pobre e oprimir o fraco.
+            ref: Amós 2:6-16
+      - cap: Bloco 2 · Capítulos 3–6
+        titulo: Contra o luxo e o culto vazio
+        itens:
+          - titulo: As vacas de Basã
+            texto: As mulheres ricas de Samaria, que oprimem os pobres e pedem bebida aos maridos.
+            ref: Amós 4:1-3
+          - titulo: Busquem-me e vivam
+            texto: Deus rejeita festas e cânticos; quer justiça como um rio.
+            ref: Amós 5
+          - titulo: Ai dos tranquilos
+            texto: Deitados em camas de marfim, não se afligem com a ruína do povo.
+            ref: Amós 6
+      - cap: Bloco 3 · Capítulos 7–9
+        titulo: Visões e esperança
+        itens:
+          - titulo: Gafanhotos, fogo e prumo
+            texto: Amós intercede e Deus suspende dois juízos; o prumo mostra que o muro está torto.
+            ref: Amós 7:1-9
+          - titulo: Confronto em Betel
+            texto: O sacerdote Amazias manda Amós voltar para Judá; o profeta responde que foi Deus quem o tirou do rebanho.
+            ref: Amós 7:10-17
+          - titulo: Fome da palavra
+            texto: Um cesto de frutas maduras indica que o fim chegou; virá fome de ouvir a palavra do Senhor.
+            ref: Amós 8
+          - titulo: A tenda de Davi restaurada
+            texto: Depois do juízo, Deus reerguerá a casa de Davi e o povo plantará e colherá.
+            ref: Amós 9:11-15
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Amós
+        papel: mission
+        funcao: Pastor e profeta
+        texto: Um homem do campo, sem credenciais religiosas, que fala com coragem na capital do reino vizinho.
+        ref: Am 1:1; 7:14-15
+      - nome: Amazias
+        papel: antagonist
+        funcao: Sacerdote de Betel
+        texto: Acusa Amós de conspiração e tenta expulsá-lo do santuário real.
+        ref: Am 7:10-17
+      - nome: Jeroboão II
+        papel: antagonist
+        funcao: Rei de Israel
+        texto: Reina num período de prosperidade marcado pela desigualdade.
+        ref: Am 1:1; 7:9-11
+      - nome: As "vacas de Basã"
+        papel: antagonist
+        funcao: Elite de Samaria
+        texto: Apelido irônico para mulheres ricas que vivem no luxo explorando os pobres.
+        ref: Am 4:1-3
+        destaque: true
+      - nome: Os pobres
+        papel: supporting
+        funcao: Vítimas da injustiça
+        texto: Vendidos por dívidas mínimas e pisados no pó — o centro da preocupação de Deus no livro.
+        ref: Am 2:6-7; 8:4-6

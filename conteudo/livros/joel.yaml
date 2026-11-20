@@ -1,0 +1,105 @@
+nome: Joel
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Uma praga de gafanhotos devasta a terra e se torna um aviso do dia do Senhor — com um chamado a rasgar o coração e a promessa de que Deus derramará seu Espírito sobre todas as pessoas.
+stats:
+  - n: '3'
+    l: capítulos
+  - n: Incerta
+    l: séc. IX a IV a.C.
+  - n: Dia do Senhor
+    l: tema central
+  - n: Joel
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Joel, filho de Petuel; nada mais se sabe sobre ele.
+    - titulo: Destinatário
+      texto: Judá e Jerusalém, com destaque para sacerdotes, anciãos e todo o povo reunido.
+    - titulo: Data
+      texto: Muito debatida — de antes do exílio (séc. IX a.C.) ao pós-exílio (séc. V–IV a.C.); o livro não menciona reis.
+    - titulo: Gênero
+      texto: Profecia em poesia, com descrições vivas da praga e chamados à oração.
+    - titulo: Tema central
+      texto: O dia do Senhor traz juízo, mas também salvação para quem invoca seu nome.
+    - titulo: Em Pentecostes
+      texto: Pedro cita Joel 2:28-32 para explicar a vinda do Espírito Santo (At 2:16-21).
+  tese:
+    texto: Deus promete derramar seu Espírito sobre todas as pessoas; filhos e filhas profetizarão, e até sobre os servos ele derramará seu Espírito.
+    ref: Joel 2:28-29
+  divisoes:
+    - cap: Cap. 1:1–2:17
+      titulo: Gafanhotos
+      texto: A praga e o chamado ao arrependimento.
+    - cap: Cap. 2:18-32
+      titulo: Restauração
+      texto: Fartura e o derramar do Espírito.
+    - cap: Cap. 3
+      titulo: Juízo e paz
+      texto: As nações julgadas; Jerusalém segura.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1:1–2:17
+        titulo: A terra devastada
+        itens:
+          - titulo: A praga de gafanhotos
+            texto: Ondas de gafanhotos destroem tudo; até as ofertas do templo param.
+            ref: Joel 1
+          - titulo: Rasguem o coração
+            texto: Um exército terrível se aproxima; Deus chama a voltar para ele com sinceridade, e não só rasgando as roupas.
+            ref: Joel 2:1-17
+      - cap: Bloco 2 · Cap. 2:18-32
+        titulo: Deus responde
+        itens:
+          - titulo: Os anos devolvidos
+            texto: Deus promete restituir o que os gafanhotos comeram.
+            ref: Joel 2:18-27
+          - titulo: O Espírito sobre todos
+            texto: Sonhos e visões para jovens e velhos; todo aquele que invocar o nome do Senhor será salvo.
+            ref: Joel 2:28-32
+      - cap: Bloco 3 · Cap. 3
+        titulo: O vale da decisão
+        itens:
+          - titulo: As nações julgadas
+            texto: No vale de Josafá, Deus julga os povos que oprimiram Israel.
+            ref: Joel 3:1-16
+          - titulo: Jerusalém santa
+            texto: Os montes destilarão vinho novo e uma fonte sairá da casa do Senhor.
+            ref: Joel 3:17-21
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Joel
+        papel: mission
+        funcao: Profeta
+        texto: Interpreta uma catástrofe natural como chamado espiritual.
+        ref: Jl 1:1
+      - nome: Sacerdotes e anciãos
+        papel: supporting
+        funcao: Líderes convocados
+        texto: Devem proclamar jejum e chorar entre o pórtico e o altar.
+        ref: Jl 1:13-14; 2:15-17
+      - nome: Os gafanhotos
+        papel: antagonist
+        funcao: O "grande exército" de Deus
+        texto: Descritos como um exército disciplinado que nada consegue deter.
+        ref: Jl 1:4; 2:4-11, 25
+        destaque: true
+      - nome: Filhos e filhas
+        papel: supporting
+        funcao: Os que profetizarão
+        texto: Sinal de que o Espírito não ficará restrito a profetas e líderes.
+        ref: Jl 2:28-29
+      - nome: As nações
+        papel: antagonist
+        funcao: Opressores de Judá
+        texto: Venderam o povo de Deus e serão julgadas.
+        ref: Jl 3:2-8

@@ -1,0 +1,108 @@
+nome: Sofonias
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Um anúncio duro do dia do Senhor contra Judá e as nações, que termina numa das imagens mais ternas da Bíblia — Deus se alegrando com seu povo restaurado e cantando sobre ele.
+stats:
+  - n: '3'
+    l: capítulos
+  - n: ~640–609 a.C.
+    l: reinado de Josias
+  - n: Dia do Senhor
+    l: tema central
+  - n: Sofonias
+    l: bisneto de Ezequias
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Sofonias, cuja genealogia chega ao rei Ezequias (1:1) — provavelmente membro da família real.
+    - titulo: Destinatário
+      texto: Judá e Jerusalém, ainda marcados pela idolatria dos reinados de Manassés e Amom.
+    - titulo: Data
+      texto: No reinado de Josias (640–609 a.C.), provavelmente antes da grande reforma de 622 a.C.
+    - titulo: Gênero
+      texto: Profecia em poesia, com oráculos de juízo e de salvação.
+    - titulo: Tema central
+      texto: O dia do Senhor purifica — destrói o orgulho e preserva um remanescente humilde.
+    - titulo: Do juízo à alegria
+      texto: O livro vai do "dia de ira" (1:15), que inspirou o hino medieval Dies Irae, ao cântico de alegria do cap. 3.
+  tese:
+    texto: O Senhor, seu Deus, está no meio dela como guerreiro que salva; ele se alegrará em você, renovará seu amor e cantará de alegria por sua causa.
+    ref: Sofonias 3:17
+  divisoes:
+    - cap: Cap. 1:1–2:3
+      titulo: O dia de ira
+      texto: Juízo sobre Judá e chamado a buscar a Deus.
+    - cap: Cap. 2:4–3:8
+      titulo: As nações e Jerusalém
+      texto: Ninguém escapa do juízo.
+    - cap: Cap. 3:9-20
+      titulo: Restauração
+      texto: Um povo humilde e um Deus que canta.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Cap. 1:1–2:3
+        titulo: O grande dia
+        itens:
+          - titulo: Juízo sobre Judá
+            texto: Contra os que adoram Baal e os astros e os que dizem que Deus não faz nem o bem nem o mal.
+            ref: Sofonias 1:1-13
+          - titulo: Dia de ira
+            texto: Um dia de angústia, escuridão e trombeta, que nem prata nem ouro podem evitar.
+            ref: Sofonias 1:14-18
+          - titulo: Busquem a humildade
+            texto: Talvez os humildes sejam protegidos no dia da ira do Senhor.
+            ref: Sofonias 2:1-3
+      - cap: Bloco 2 · Cap. 2:4–3:8
+        titulo: Nações e capital
+        itens:
+          - titulo: As nações vizinhas
+            texto: Filístia, Moabe, Amom, Etiópia e até a orgulhosa Nínive serão julgadas.
+            ref: Sofonias 2:4-15
+          - titulo: Ai de Jerusalém
+            texto: A cidade não ouve, não confia, e seus líderes são como lobos e leões.
+            ref: Sofonias 3:1-8
+      - cap: Bloco 3 · Cap. 3:9-20
+        titulo: Canto de alegria
+        itens:
+          - titulo: Lábios purificados
+            texto: Os povos invocarão o nome do Senhor; restará um povo humilde que confia nele.
+            ref: Sofonias 3:9-13
+          - titulo: Deus canta sobre seu povo
+            texto: Sião é chamada a cantar, pois Deus está no meio dela, reúne os dispersos e traz de volta os exilados.
+            ref: Sofonias 3:14-20
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Sofonias
+        papel: mission
+        funcao: Profeta de sangue real
+        texto: Sua genealogia de quatro gerações até o rei Ezequias é incomum entre os profetas.
+        ref: Sf 1:1
+        destaque: true
+      - nome: Josias
+        papel: jerusalem
+        funcao: Rei de Judá
+        texto: O profeta atua em seu reinado, talvez preparando o terreno para a reforma.
+        ref: Sf 1:1; 2 Rs 22–23
+      - nome: Os líderes de Jerusalém
+        papel: antagonist
+        funcao: Príncipes, juízes, profetas e sacerdotes
+        texto: Comparados a leões que rugem e lobos que nada deixam para a manhã.
+        ref: Sf 3:3-4
+      - nome: O remanescente humilde
+        papel: supporting
+        funcao: O povo preservado
+        texto: Pessoas simples que confiam no nome do Senhor e não praticam a mentira.
+        ref: Sf 3:12-13
+      - nome: Nínive
+        papel: antagonist
+        funcao: Cidade orgulhosa
+        texto: Dizia "eu, e mais ninguém", mas se tornará deserto.
+        ref: Sf 2:13-15

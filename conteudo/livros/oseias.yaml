@@ -1,0 +1,111 @@
+nome: Oséias
+kicker: Guia de estudo pessoal · Profeta menor
+lede: Um profeta a quem Deus manda casar com uma mulher infiel — e cujo casamento vira uma parábola viva do amor de Deus por Israel, que o trai com outros deuses mas continua sendo procurado e chamado de volta.
+stats:
+  - n: '14'
+    l: capítulos
+  - n: ~755–715 a.C.
+    l: ministério do profeta
+  - n: Amor fiel
+    l: diante da infidelidade
+  - n: Oséias
+    l: autor
+panorama:
+  cards:
+    - titulo: Autor
+      texto: Oséias, filho de Beeri, profeta do reino do norte; único profeta escritor nascido em Israel (norte).
+    - titulo: Destinatário
+      texto: O reino de Israel, chamado muitas vezes de "Efraim", nos últimos anos antes da queda para a Assíria.
+    - titulo: Data
+      texto: Do fim do reinado de Jeroboão II (~755 a.C.) até perto da queda de Samaria (722 a.C.).
+    - titulo: Gênero
+      texto: Profecia em poesia intensa, com imagens de casamento, família e agricultura.
+    - titulo: Tema central
+      texto: A idolatria é adultério espiritual; ainda assim, o amor leal de Deus busca restaurar o povo.
+    - titulo: O casamento
+      texto: Há debate se Gômer já era infiel ao casar ou se tornou depois; em todo caso, a história encena a relação de Deus com Israel.
+  tese:
+    texto: Deus diz que deseja amor leal, e não sacrifícios; conhecimento de Deus, mais do que holocaustos.
+    ref: Oséias 6:6
+  divisoes:
+    - cap: Cap. 1–3
+      titulo: O casamento de Oséias
+      texto: Gômer, os filhos e o resgate.
+    - cap: Cap. 4–10
+      titulo: A acusação
+      texto: Idolatria, injustiça e alianças políticas.
+    - cap: Cap. 11–14
+      titulo: O amor que não desiste
+      texto: Compaixão e convite à volta.
+secoes:
+  - id: oraculos
+    nav: Oráculos
+    tag: Parte 2
+    titulo: Blocos proféticos
+    tipo: esboco
+    blocos:
+      - cap: Bloco 1 · Capítulos 1–3
+        titulo: Uma família como mensagem
+        itens:
+          - titulo: Gômer e os filhos
+            texto: Os filhos recebem nomes simbólicos — Jezreel, "Não amada" e "Não meu povo" —, anunciando o juízo.
+            ref: Oséias 1
+          - titulo: A esposa infiel
+            texto: Israel correu atrás de outros amantes; Deus promete atraí-la ao deserto e falar ao seu coração.
+            ref: Oséias 2
+          - titulo: O resgate
+            texto: Oséias compra Gômer de volta, como Deus fará com seu povo.
+            ref: Oséias 3
+      - cap: Bloco 2 · Capítulos 4–10
+        titulo: A acusação de Deus
+        itens:
+          - titulo: Falta de conhecimento
+            texto: Não há fidelidade nem conhecimento de Deus na terra; os sacerdotes falharam.
+            ref: Oséias 4
+          - titulo: Um arrependimento raso
+            texto: O amor do povo é como neblina da manhã, que logo desaparece.
+            ref: Oséias 6:1-6
+          - titulo: Semeiam vento
+            texto: Alianças com Egito e Assíria e ídolos feitos à mão — quem semeia vento colhe tempestade.
+            ref: Oséias 8
+      - cap: Bloco 3 · Capítulos 11–14
+        titulo: Volte, Israel
+        itens:
+          - titulo: Quando Israel era menino
+            texto: Deus lembra que ensinou o filho a andar; seu coração se comove e ele não destruirá Efraim.
+            ref: Oséias 11
+          - titulo: Convite final
+            texto: Palavras de arrependimento são oferecidas ao povo, e Deus promete curar sua infidelidade.
+            ref: Oséias 14
+  - id: pessoas
+    nav: Pessoas
+    tag: Anexo
+    titulo: Pessoas e grupos
+    tipo: pessoas
+    pessoas:
+      - nome: Oséias
+        papel: mission
+        funcao: Profeta e marido
+        texto: Vive na própria casa a dor e o amor que anuncia.
+        ref: Os 1:1-3; 3:1-3
+      - nome: Gômer
+        papel: supporting
+        funcao: Esposa de Oséias
+        texto: Sua infidelidade e seu resgate encenam a história de Israel com Deus.
+        ref: Os 1:3; 3:1-3
+        destaque: true
+      - nome: Jezreel, Lo-Ruama e Lo-Ami
+        papel: supporting
+        funcao: Filhos do profeta
+        texto: Seus nomes anunciam juízo, mas serão invertidos na restauração ("amada", "meu povo").
+        ref: Os 1:4-9; 2:23
+      - nome: Efraim
+        papel: antagonist
+        funcao: O reino do norte
+        texto: Comparado a uma pomba ingênua e a um pão mal assado, virado só de um lado.
+        ref: Os 7:8-11
+      - nome: Os sacerdotes
+        papel: antagonist
+        funcao: Líderes religiosos
+        texto: Rejeitaram o conhecimento e se alimentam do pecado do povo.
+        ref: Os 4:4-9
