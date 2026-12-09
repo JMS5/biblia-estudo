@@ -13,6 +13,7 @@
     {%- for s in livro.secoes %}
     <a href="#{{ s.id }}">{{ s.nav or s.titulo }}</a>
     {%- endfor %}
+{{ c.tema() }}
   </div>
 </nav>
 

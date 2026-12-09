@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% import "componentes.html" as c %}
 
 {% block titulo %}Biblioteca de Estudos Bíblicos{% endblock %}
 
@@ -45,6 +46,7 @@
     border-bottom:2px solid var(--ink);
   }
   .testament-title:first-of-type{margin-top:0;}
+  .biblioteca{padding-top:44px;}
 </style>
 {% endblock %}
 
@@ -63,12 +65,23 @@
   </div>
 </header>
 
+<nav class="section-nav">
+  <div class="inner">
+    {%- for t in testamentos %}
+    <a href="#{{ t.id }}">{{ t.nome }}</a>
+    {%- endfor %}
+    <a href="linha-do-tempo.html">Linha do tempo</a>
+    <a href="personagens.html">Personagens</a>
+{{ c.tema() }}
+  </div>
+</nav>
+
 <main>
-  <div class="wrap-wide" style="padding-top:44px;">
+  <div class="wrap-wide biblioteca">
     {%- for t in testamentos %}
 
-    <h2 class="testament-title">{{ t.nome }}</h2>
-    <div id="{{ t.id }}">
+    <h2 class="testament-title" id="{{ t.id }}">{{ t.nome }}</h2>
+    <div>
       {%- for cat in t.categorias %}
       <div class="cat-group">
         <h3>{{ cat.nome }}</h3>

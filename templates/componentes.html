@@ -90,7 +90,7 @@
 {% macro pessoas(s) -%}
     <div class="char-grid">
       {%- for p in s.pessoas %}
-      <div class="char-card{% if p.papel %} role-{{ p.papel }}{% endif %}{% if p.destaque %} highlight{% endif %}">
+      <div id="{{ p.ancora }}" class="char-card{% if p.papel %} role-{{ p.papel }}{% endif %}{% if p.destaque %} highlight{% endif %}">
         <h4>{{ p.nome }}</h4>
         <span class="role">{{ p.funcao }}</span>
         <p>{{ p.texto }}</p>
@@ -98,4 +98,26 @@
       </div>
       {%- endfor %}
     </div>
+{%- endmacro %}
+
+{#- Seletor de tema: escondido até o tema.js mostrá-lo (sem JS, segue o sistema). -#}
+{% macro tema() -%}
+    <label class="tema" hidden>
+      <span class="tema-rotulo">Tema</span>
+      <select id="tema" aria-label="Tema">
+        <option value="">Automático</option>
+        <option value="papiro">Papiro</option>
+        <option value="claro">Claro</option>
+        <option value="noite">Noite</option>
+      </select>
+    </label>
+{%- endmacro %}
+
+{#- Chips de livros: link quando o guia existe. -#}
+{% macro chips(rotulo, livros, raiz) -%}
+        <div class="chips"><span class="rotulo">{{ rotulo }}</span>
+          {%- for b in livros %}
+          {% if b.disponivel %}<a class="chip" href="{{ raiz }}livros/{{ b.slug }}.html">{{ b.nome }}</a>{% else %}<span class="chip">{{ b.nome }}</span>{% endif %}
+          {%- endfor %}
+        </div>
 {%- endmacro %}

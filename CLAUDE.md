@@ -2,7 +2,7 @@
 
 Site estático pessoal de panorama e estudos bíblicos: uma **biblioteca** (`index.html`) que lista os 66 livros e um **guia de estudo por livro**, todos com o mesmo padrão visual e editorial, para revisão rápida.
 
-O conteúdo fica em **YAML**; o HTML é **gerado** por templates Jinja2 com `uv run build` em `dist/`. O site final continua HTML + CSS puro, sem JS.
+O conteúdo fica em **YAML**; o HTML é **gerado** por templates Jinja2 com `uv run build` em `dist/`. O site final é HTML + CSS e **funciona por completo sem JS**; JavaScript só entra como extra opcional (hoje, apenas o seletor de tema).
 
 Idioma de todo o conteúdo, código comentado e respostas: **português do Brasil**.
 
@@ -14,6 +14,7 @@ Idioma de todo o conteúdo, código comentado e respostas: **português do Brasi
 /
 ├── conteudo/
 │   ├── biblioteca.yaml   # Catálogo: os 66 livros (testamento, categoria, nome, slug)
+│   ├── cronologia.yaml   # Períodos da linha do tempo geral (linha-do-tempo.html)
 │   └── livros/
 │       ├── atos-apostolos.yaml
 │       ├── romanos.yaml
@@ -21,10 +22,16 @@ Idioma de todo o conteúdo, código comentado e respostas: **português do Brasi
 ├── templates/
 │   ├── base.html         # <head> comum (fontes, CSS)
 │   ├── index.html        # Biblioteca (estilos próprios em <style>)
+│   ├── linha-do-tempo.html  # Linha do tempo geral (de cronologia.yaml)
+│   ├── personagens.html  # Índice de personagens (gerado das seções `pessoas` dos guias)
+│   ├── 404.html          # Página não encontrada (links absolutos /biblia-estudo/)
 │   ├── livro.html        # Página de um guia: hero, nav, seções, footer
-│   └── componentes.html  # Macros: hero, panorama, esboco, viagens, pessoas
+│   └── componentes.html  # Macros: hero, panorama, esboco, viagens, pessoas, tema, chips
 ├── assets/
-│   └── style.css         # Folha de estilo única, copiada para dist/assets/
+│   ├── style.css         # Folha de estilo única (temas, impressão), copiada para dist/assets/
+│   ├── tema.js           # Seletor de tema (único JS; opcional)
+│   ├── favicon.svg
+│   └── fonts/            # Fraunces e Source Sans 3 em woff2 (OFL), sem Google Fonts
 ├── src/panorama/         # Ferramentas Python, rodadas com uv
 │   ├── build.py          # `uv run build` — valida os YAMLs e gera dist/
 │   ├── server.py         # `uv run serve` — gera, serve dist/ e regera ao salvar
@@ -116,7 +123,7 @@ Toda página de livro gerada segue esta ordem:
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{Livro} — Guia de Estudo</title>
-  <!-- Google Fonts: Fraunces + Source Sans 3 (mesmo link das páginas existentes) -->
+  <!-- description, canonical, Open Graph, favicon, preload das fontes locais, tema.js -->
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -192,7 +199,9 @@ Paleta (variáveis CSS — usar sempre as variáveis, nunca hex soltos nas pági
 | `--gold` | terceiro acento |
 | `--line` | bordas e divisores |
 
-- Tipografia: **Fraunces** (títulos, `h1–h4`, números) e **Source Sans 3** (texto).
+- Tipografia: **Fraunces** (títulos, `h1–h4`, números) e **Source Sans 3** (texto), hospedadas em `assets/fonts/`.
+- Temas: **Papiro** (padrão), **Claro** e **Noite**, redefinindo as variáveis em `:root[data-tema=…]`. Sem escolha salva, segue o sistema (claro → Papiro, escuro → Noite). Toda cor nova precisa ser variável e funcionar nos três temas — inclusive em `@media print`, que força tons claros.
+- Hero e cabeçalhos de viagem usam `--hero-from/--hero-to`, `--on-dark*` e `--j1..--j4` (texto claro sobre fundo escuro em todos os temas).
 - Largura: `.wrap` = 760px (leitura), `.wrap-wide` = 960px (grades).
 - Acessibilidade: manter `:focus-visible`, `prefers-reduced-motion`, contraste e `lang="pt-BR"`.
 - Responsivo: breakpoint em 600px; grades com `auto-fit/auto-fill` + `minmax`.
@@ -202,7 +211,8 @@ Paleta (variáveis CSS — usar sempre as variáveis, nunca hex soltos nas pági
 
 ## O que não fazer
 
-- Não adicionar frameworks, bundlers, CDNs extras de JS ou dependências sem pedir.
+- Não adicionar frameworks, bundlers, CDNs ou dependências sem pedir.
+- JavaScript só como extra: o conteúdo e a navegação funcionam sem ele; scripts pequenos, em `assets/`, sem bibliotecas nem serviços externos; dados só no navegador (localStorage).
 - Não mudar a paleta, as fontes ou a estrutura das seções de forma global sem pedir — a consistência entre livros é o ponto do projeto.
 - Não quebrar os guias existentes ao alterar `style.css` ou os templates: conferir Atos (viagens) e Romanos (intro de seção) depois de qualquer mudança, e rodar `uv run check`.
 - Não editar `dist/` à mão. Não sobrescrever edições manuais nos YAMLs; fazer alterações pontuais.

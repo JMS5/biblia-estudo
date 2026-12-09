@@ -1,4 +1,31 @@
+  /* FONTES (hospedadas no site; licença SIL OFL — ver assets/fonts/LICENSE.md) */
+  @font-face{
+    font-family:'Fraunces';font-style:normal;font-weight:400 700;font-display:swap;
+    src:url(fonts/fraunces-latin.woff2) format('woff2');
+    unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+  }
+  @font-face{
+    font-family:'Fraunces';font-style:normal;font-weight:400 700;font-display:swap;
+    src:url(fonts/fraunces-latin-ext.woff2) format('woff2');
+    unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+  }
+  @font-face{
+    font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;
+    src:url(fonts/source-sans-3-latin.woff2) format('woff2');
+    unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+  }
+  @font-face{
+    font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;
+    src:url(fonts/source-sans-3-latin-ext.woff2) format('woff2');
+    unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+  }
+
+  /* TEMAS
+     Papiro (padrão) · Noite (escuro) · Claro (branco).
+     Sem escolha salva (data-tema ausente), segue o modo do sistema:
+     claro → Papiro, escuro → Noite. A escolha é aplicada por assets/tema.js. */
   :root{
+    color-scheme:light;
     --papyrus:#efe4c8;
     --papyrus-deep:#e3d3a9;
     --ink:#26221a;
@@ -10,12 +37,84 @@
     --gold:#a97a24;
     --line:#c9b48c;
     --paper-card:#f7f0dd;
+    --muted:#7a6f52;              /* papel "opositor" nos cards de pessoas */
+    --tint-p1:rgba(38,34,26,0.06);
+    --tint-p2:rgba(43,95,102,0.08);
+    --tint-p3:rgba(166,82,46,0.08);
+    /* Hero e cabeçalhos escuros: texto claro sobre fundo escuro em todos os temas */
+    --hero-from:#26221a;
+    --hero-to:#1d454b;
+    --on-dark:#f6efdb;
+    --on-dark-soft:#e6dcc0;
+    --on-dark-muted:#b8ab86;
+    --on-dark-accent:#c9b48c;
+    --on-dark-line:rgba(233,224,192,0.25);
+    --j1:#26221a;
+    --j2:#1d454b;
+    --j3:#7f3d21;
+    --j4:#8a6420;
     --max:760px;
   }
+  :root[data-tema="claro"]{
+    --papyrus:#fbfaf7;
+    --papyrus-deep:#efebe3;
+    --ink:#1f1d1a;
+    --ink-soft:#4d4840;
+    --clay-deep:#8a4122;
+    --line:#ddd5c5;
+    --paper-card:#ffffff;
+    --muted:#857b66;
+  }
+  :root[data-tema="noite"]{
+    color-scheme:dark;
+    --papyrus:#1b1915;
+    --papyrus-deep:#27241e;
+    --ink:#ece3cc;
+    --ink-soft:#b8ad93;
+    --sea:#5d9fa7;
+    --sea-deep:#93c6cc;
+    --clay:#d4805a;
+    --clay-deep:#e79c78;
+    --gold:#cfa24c;
+    --line:#3e392e;
+    --paper-card:#24211b;
+    --muted:#8f8670;
+    --tint-p1:rgba(236,227,204,0.05);
+    --tint-p2:rgba(93,159,167,0.12);
+    --tint-p3:rgba(212,128,90,0.12);
+    --hero-from:#100f0c;
+    --hero-to:#16373c;
+    --j1:#3a352b;
+  }
+  @media (prefers-color-scheme:dark){
+    :root:not([data-tema]){
+      color-scheme:dark;
+      --papyrus:#1b1915;
+      --papyrus-deep:#27241e;
+      --ink:#ece3cc;
+      --ink-soft:#b8ad93;
+      --sea:#5d9fa7;
+      --sea-deep:#93c6cc;
+      --clay:#d4805a;
+      --clay-deep:#e79c78;
+      --gold:#cfa24c;
+      --line:#3e392e;
+      --paper-card:#24211b;
+      --muted:#8f8670;
+      --tint-p1:rgba(236,227,204,0.05);
+      --tint-p2:rgba(93,159,167,0.12);
+      --tint-p3:rgba(212,128,90,0.12);
+      --hero-from:#100f0c;
+      --hero-to:#16373c;
+      --j1:#3a352b;
+    }
+  }
   *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
+  /* Suave só depois de interagir (clique em link da nav): ao abrir uma página
+     com #âncora, o salto é imediato e não é interrompido pelo carregamento. */
+  html:focus-within{scroll-behavior:smooth;}
   @media (prefers-reduced-motion:reduce){
-    html{scroll-behavior:auto;}
+    html,html:focus-within{scroll-behavior:auto;}
     *{animation:none!important;transition:none!important;}
   }
   body{
@@ -39,26 +138,26 @@
 
   /* HERO */
   .hero{
-    background:linear-gradient(155deg,var(--ink) 0%, var(--sea-deep) 78%);
-    color:var(--papyrus);
+    background:linear-gradient(155deg,var(--hero-from) 0%, var(--hero-to) 78%);
+    color:var(--on-dark);
     padding:64px 24px 48px;
   }
   .hero .kicker{
     font-size:0.92rem;
-    color:#c9b48c;
+    color:var(--on-dark-accent);
     margin-bottom:14px;
     letter-spacing:0.01em;
   }
   .hero h1{
     font-size:clamp(2.4rem,6vw,3.4rem);
-    color:#f6efdb;
+    color:var(--on-dark);
     line-height:1.05;
     margin-bottom:18px;
   }
   .hero .lede{
     max-width:640px;
     font-size:1.08rem;
-    color:#e6dcc0;
+    color:var(--on-dark-soft);
   }
   .stat-row{
     display:flex;
@@ -66,11 +165,11 @@
     gap:28px;
     margin-top:32px;
     padding-top:24px;
-    border-top:1px solid rgba(233,224,192,0.25);
+    border-top:1px solid var(--on-dark-line);
   }
   .stat{min-width:120px;}
-  .stat .n{font-family:'Fraunces',serif;font-size:1.5rem;color:#f0e4bf;display:block;}
-  .stat .l{font-size:0.85rem;color:#b8ab86;}
+  .stat .n{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--on-dark);display:block;}
+  .stat .l{font-size:0.85rem;color:var(--on-dark-muted);}
 
   /* NAV */
   nav.section-nav{
@@ -93,7 +192,8 @@
   }
   nav.section-nav a:hover{color:var(--clay-deep);border-bottom-color:var(--clay);}
 
-  section{padding:52px 0;}
+  /* scroll-margin: a âncora não fica escondida sob a nav fixa */
+  section{padding:52px 0;scroll-margin-top:52px;}
   .section-head{margin-bottom:30px;}
   .section-head .tag{color:var(--clay-deep);font-size:0.95rem;margin-bottom:6px;display:block;}
   .section-head h2{font-size:clamp(1.6rem,4vw,2.1rem);}
@@ -137,9 +237,9 @@
   .structure-row .seg .cap{font-size:0.82rem;color:var(--ink-soft);display:block;margin-bottom:4px;}
   .structure-row .seg h4{font-family:'Fraunces',serif;font-size:1.05rem;margin:0 0 4px;font-weight:600;}
   .structure-row .seg p{font-size:0.88rem;margin:0;color:var(--ink-soft);}
-  .structure-row .seg.p1{background:rgba(38,34,26,0.06);}
-  .structure-row .seg.p2{background:rgba(43,95,102,0.08);}
-  .structure-row .seg.p3{background:rgba(166,82,46,0.08);}
+  .structure-row .seg.p1{background:var(--tint-p1);}
+  .structure-row .seg.p2{background:var(--tint-p2);}
+  .structure-row .seg.p3{background:var(--tint-p3);}
 
   /* TIMELINE */
   .timeline{position:relative;padding-left:34px;}
@@ -182,12 +282,12 @@
   .journey-head{
     padding:16px 22px;
     display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:6px;
-    color:#f6efdb;
+    color:var(--on-dark);
   }
-  .journey-card.j1 .journey-head{background:var(--ink);}
-  .journey-card.j2 .journey-head{background:var(--sea-deep);}
-  .journey-card.j3 .journey-head{background:var(--clay-deep);}
-  .journey-card.j4 .journey-head{background:var(--gold);}
+  .journey-card.j1 .journey-head{background:var(--j1);}
+  .journey-card.j2 .journey-head{background:var(--j2);}
+  .journey-card.j3 .journey-head{background:var(--j3);}
+  .journey-card.j4 .journey-head{background:var(--j4);}
   .journey-head h3{font-size:1.15rem;color:inherit;}
   .journey-head .ref{font-size:0.85rem;opacity:0.85;}
   .journey-body{padding:20px 22px;}
@@ -219,7 +319,7 @@
   .char-card.role-jerusalem{border-top-color:var(--ink);}
   .char-card.role-mission{border-top-color:var(--clay);}
   .char-card.role-supporting{border-top-color:var(--gold);}
-  .char-card.role-antagonist{border-top-color:#7a6f52;}
+  .char-card.role-antagonist{border-top-color:var(--muted);}
   .char-card h4{font-family:'Fraunces',serif;font-size:1.05rem;margin-bottom:2px;}
   .char-card .role{font-size:0.83rem;color:var(--ink-soft);display:block;margin-bottom:8px;}
   .char-card p{font-size:0.9rem;margin:0 0 6px;}
@@ -242,3 +342,105 @@
 
   /* Parágrafo introdutório opcional logo abaixo do título de uma seção */
   .section-intro{max-width:var(--max);margin-bottom:22px;color:var(--ink-soft);}
+
+  /* SELETOR DE TEMA (na nav; só aparece com JS) */
+  nav.section-nav .tema{
+    margin-left:auto;
+    display:flex;align-items:center;gap:6px;
+    padding-left:14px;
+    font-size:0.85rem;color:var(--ink-soft);
+    white-space:nowrap;
+  }
+  nav.section-nav .tema[hidden]{display:none;}
+  .tema select{
+    font:inherit;
+    color:var(--ink);
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    border-radius:4px;
+    padding:3px 6px;
+  }
+  .tema select:focus-visible{outline:2px solid var(--clay);outline-offset:2px;}
+
+  /* CHIPS DE LIVROS (linha do tempo geral) */
+  .chips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;}
+  .chips .rotulo{font-size:0.8rem;font-weight:600;color:var(--ink-soft);margin-right:2px;min-width:62px;}
+  .chip{
+    font-size:0.82rem;
+    padding:2px 9px;
+    background:var(--paper-card);
+    border:1px solid var(--line);
+    color:var(--sea-deep);
+    text-decoration:none;
+  }
+  a.chip:hover{border-color:var(--clay);color:var(--clay-deep);}
+  .tl-item .nota{font-size:0.85rem;font-style:italic;margin-top:10px;}
+
+  /* ÍNDICE DE PERSONAGENS */
+  .letras{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:30px;}
+  .letras a{
+    font-family:'Fraunces',serif;font-weight:600;
+    min-width:34px;padding:6px 0;text-align:center;
+    background:var(--paper-card);border:1px solid var(--line);
+    text-decoration:none;
+  }
+  .letras a:hover{border-color:var(--clay);color:var(--clay-deep);}
+  .letra-grupo{margin-bottom:34px;scroll-margin-top:60px;}
+  .letra-grupo h2{
+    font-size:1.5rem;
+    padding-bottom:6px;margin-bottom:14px;
+    border-bottom:2px solid var(--ink);
+  }
+  .verbetes{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:12px;
+  }
+  .verbete{background:var(--paper-card);padding:12px 16px;border-left:3px solid var(--sea);scroll-margin-top:60px;}
+  .verbete h3{font-size:1rem;margin-bottom:4px;}
+  .verbete ul{margin:0;padding:0;list-style:none;}
+  .verbete li{font-size:0.88rem;margin-top:3px;}
+  .verbete li a{font-weight:600;}
+  .verbete .funcao{color:var(--ink-soft);}
+  .verbete .funcao::before{content:"· ";}
+  /* destaque do card quando se chega pelo índice (livros/x.html#id) */
+  .char-card:target{outline:2px solid var(--clay);outline-offset:2px;}
+  .char-card{scroll-margin-top:60px;}
+
+  /* PÁGINA 404 */
+  .nao-encontrada{padding:90px 0;}
+  .nao-encontrada .tag{color:var(--clay-deep);display:block;margin-bottom:8px;}
+  .nao-encontrada h1{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:16px;}
+
+  /* IMPRESSÃO / PDF: sempre em tons claros, sem nav, sem cortar cards */
+  @media print{
+    :root,:root[data-tema]{
+      color-scheme:light;
+      --papyrus:#fff;--papyrus-deep:#fff;--paper-card:#fff;
+      --ink:#000;--ink-soft:#333;
+      --sea:#2b5f66;--sea-deep:#1d454b;--clay:#a6522e;--clay-deep:#7f3d21;--gold:#a97a24;
+      --line:#bbb;--muted:#777;
+      --tint-p1:transparent;--tint-p2:transparent;--tint-p3:transparent;
+      --j1:#fff;--j2:#fff;--j3:#fff;--j4:#fff;
+    }
+    body{font-size:11pt;}
+    nav.section-nav,.letras,.tema{display:none!important;}
+    .hero{background:none;color:#000;padding:0 0 12pt;border-bottom:2px solid #000;}
+    .hero h1,.hero .lede,.stat .n{color:#000;}
+    .hero .kicker,.stat .l{color:#444;}
+    .stat-row{border-top-color:#bbb;margin-top:12pt;padding-top:8pt;}
+    section{padding:14pt 0;}
+    .wrap,.wrap-wide{max-width:none;padding:0;}
+    .section-head{break-after:avoid;}
+    .info-card,.thesis,.structure-row,.tl-item,.journey-card,.char-card,.verbete{break-inside:avoid;}
+    .info-card,.char-card,.verbete,.thesis{border:1px solid #bbb;}
+    .journey-head{color:#000;border-bottom:1px solid #bbb;}
+    a{color:inherit;text-decoration:none;}
+    footer{margin-top:0;padding:10pt 0 0;}
+  }
+
+  /* No celular a nav rola de lado: o seletor de tema vai para o começo, sem rótulo */
+  @media (max-width:600px){
+    nav.section-nav .tema{order:-1;margin-left:0;padding:0 8px 0 0;}
+    .tema .tema-rotulo{display:none;}
+  }

@@ -3,13 +3,18 @@
 Fontes:
 - conteudo/biblioteca.yaml   catálogo dos 66 livros (ordem e categorias)
 - conteudo/livros/<slug>.yaml conteúdo de cada guia
+- conteudo/cronologia.yaml    períodos da linha do tempo geral
 - templates/*.html            templates Jinja2
 - assets/                     copiado como está
 """
 
+import re
 import shutil
 import sys
+import unicodedata
+from collections import defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
@@ -23,6 +28,16 @@ DIST = SITE_ROOT / "dist"
 
 FONTES = (CONTEUDO, TEMPLATES, ASSETS)
 
+# Endereço público (GitHub Pages): usado em canonical/og:url e nos links
+# absolutos da página 404, que pode ser servida em qualquer caminho.
+SITE_URL = "https://jms5.github.io/biblia-estudo/"
+BASE_PATH = urlsplit(SITE_URL).path  # "/biblia-estudo/"
+
+DESCRICAO_SITE = (
+    "Guias de estudo pessoal dos 66 livros da Bíblia: panorama, esboço explicativo, "
+    "referências e personagens, pensados para revisão rápida."
+)
+
 RODAPE_PADRAO = (
     "Material de estudo para revisão pessoal. Os eventos e argumentos foram resumidos "
     "com as próprias palavras deste guia — para o texto exato, consulte sua Bíblia na "
@@ -33,6 +48,9 @@ RODAPE_PADRAO = (
 LARGURAS = {"esboco": "wrap", "viagens": "wrap-wide", "pessoas": "wrap-wide"}
 PAPEIS = {"jerusalem", "mission", "supporting", "antagonist"}
 FASES = {"p1", "p2", "p3"}
+# Cor de cada período da linha do tempo geral (classes p1/p2/p3).
+TESTAMENTOS_CRONOLOGIA = {"at": "p2", "entre": "p1", "nt": "p3"}
+ARTIGOS = ("o ", "a ", "os ", "as ")
 
 
 class ErroConteudo(Exception):
@@ -205,6 +223,79 @@ def carregar_biblioteca():
     return catalogo, livros
 
 
+def slugify(texto: str) -> str:
+    """"Priscila e Áquila" → "priscila-e-aquila"."""
+    ascii_ = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", ascii_.lower()).strip("-") or "x"
+
+
+def carregar_cronologia(livros_por_slug: dict) -> dict:
+    """Lê e valida conteudo/cronologia.yaml; troca slugs pelos livros do catálogo."""
+    arquivo = "conteudo/cronologia.yaml"
+    dados = _ler_yaml(CONTEUDO / "cronologia.yaml")
+    v = Validador(arquivo)
+    if not isinstance(dados, dict):
+        raise ErroConteudo(f"{arquivo}: o arquivo deveria conter um objeto YAML")
+    v.texto(dados, "intro", "raiz")
+    for i, per in enumerate(v.lista(dados, "periodos", "raiz")):
+        onde = f"periodos[{i}]"
+        v.campos(per, onde, ("titulo", "datas", "testamento", "texto"), ("ref", "nota"))
+        if not isinstance(per, dict):
+            continue
+        if per.get("testamento") not in TESTAMENTOS_CRONOLOGIA:
+            v.erro(onde, f'testamento "{per.get("testamento")}" inválido (use at, entre ou nt)')
+        per["fase"] = TESTAMENTOS_CRONOLOGIA.get(per.get("testamento"), "p1")
+        per.setdefault("ref", None)
+        per.setdefault("nota", None)
+        for chave in ("narram", "escritos"):
+            slugs = per.get(chave) or []
+            if not isinstance(slugs, list):
+                v.erro(onde, f'"{chave}" deveria ser uma lista de slugs')
+                slugs = []
+            per[chave] = []
+            for slug in slugs:
+                if slug not in livros_por_slug:
+                    v.erro(f"{onde}.{chave}", f'slug "{slug}" não existe em biblioteca.yaml')
+                else:
+                    per[chave].append(livros_por_slug[slug])
+    if v.erros:
+        raise ErroConteudo("\n".join(v.erros))
+    return dados
+
+
+def chave_ordem(nome: str) -> str:
+    """Ordem alfabética sem acentos e sem artigo inicial ("Os caldeus" → "caldeus")."""
+    n = unicodedata.normalize("NFKD", nome).encode("ascii", "ignore").decode().lower()
+    for art in ARTIGOS:
+        if n.startswith(art):
+            n = n[len(art):]
+            break
+    return n
+
+
+def indice_pessoas(livros) -> tuple[list, int]:
+    """Agrupa as pessoas de todos os guias por nome, em ordem alfabética.
+
+    "Pedro (Cefas)" e "Pedro" caem no mesmo verbete (o parêntese é ignorado).
+    Retorna ([{letra, verbetes: [{nome, ancora, mencoes}]}], nº de menções).
+    """
+    verbetes: dict[str, list] = defaultdict(list)
+    total = 0
+    for slug, dados in livros:
+        for s in dados["secoes"]:
+            for p in s.get("pessoas", []):
+                nome = re.sub(r"\s*\([^)]*\)", "", p["nome"]).strip()
+                verbetes[nome].append({
+                    "livro": dados["nome"], "href": f"livros/{slug}.html#{p['ancora']}", "funcao": p["funcao"],
+                })
+                total += 1
+    letras: dict[str, list] = defaultdict(list)
+    for nome in sorted(verbetes, key=chave_ordem):
+        letra = chave_ordem(nome)[:1].upper()
+        letras[letra].append({"nome": nome, "ancora": "v-" + slugify(nome), "mencoes": verbetes[nome]})
+    return [{"letra": k, "verbetes": letras[k]} for k in sorted(letras)], total
+
+
 def build(destino: Path = DIST, silencioso=False) -> int:
     """Gera o site em `destino`. Retorna o nº de guias gerados."""
     catalogo, livros = carregar_biblioteca()
@@ -238,17 +329,52 @@ def build(destino: Path = DIST, silencioso=False) -> int:
             for vi in s.get("viagens", []):
                 for p in vi["paradas"]:
                     p.setdefault("local", None)
+            usados = set()
             for p in s.get("pessoas", []):
                 p.setdefault("papel", None)
                 p.setdefault("destaque", False)
+                # Âncora única na página, usada pelo índice de personagens.
+                base = f"{s['id']}-{slugify(p['nome'])}"
+                ancora, n = base, 2
+                while ancora in usados:
+                    ancora, n = f"{base}-{n}", n + 1
+                usados.add(ancora)
+                p["ancora"] = ancora
         dados.setdefault("secoes", [])
-        html = pagina_livro.render(livro=dados, raiz="../", larguras=LARGURAS, rodape_padrao=RODAPE_PADRAO)
+        html = pagina_livro.render(
+            livro=dados, raiz="../", larguras=LARGURAS, rodape_padrao=RODAPE_PADRAO,
+            site_url=SITE_URL, caminho=f"livros/{slug}.html", descricao=dados["lede"],
+        )
         (tmp / "livros" / f"{slug}.html").write_text(html, encoding="utf-8")
 
-    index = env.get_template("index.html").render(
-        testamentos=catalogo, disponiveis=len(livros), total=total, raiz=""
+    comum = {"site_url": SITE_URL, "rodape_padrao": RODAPE_PADRAO}
+    paginas = {"index.html": env.get_template("index.html").render(
+        testamentos=catalogo, disponiveis=len(livros), total=total,
+        raiz="", caminho="", descricao=DESCRICAO_SITE, **comum,
+    )}
+
+    livros_por_slug = {b["slug"]: b for t in catalogo for cat in t["categorias"] for b in cat["livros"]}
+    cronologia = carregar_cronologia(livros_por_slug)
+    paginas["linha-do-tempo.html"] = env.get_template("linha-do-tempo.html").render(
+        cronologia=cronologia, raiz="", caminho="linha-do-tempo.html",
+        descricao="Onde cada livro da Bíblia se encaixa na história, dos patriarcas ao fim do período apostólico.",
+        **comum,
     )
-    (tmp / "index.html").write_text(index, encoding="utf-8")
+
+    grupos, mencoes = indice_pessoas(livros)
+    paginas["personagens.html"] = env.get_template("personagens.html").render(
+        grupos=grupos, mencoes=mencoes, nverbetes=sum(len(g["verbetes"]) for g in grupos),
+        raiz="", caminho="personagens.html",
+        descricao="Índice das pessoas e grupos dos guias, com links para cada livro em que aparecem.",
+        **comum,
+    )
+
+    # A 404 pode ser servida em qualquer caminho: usa links absolutos e não é indexada.
+    paginas["404.html"] = env.get_template("404.html").render(
+        raiz=BASE_PATH, caminho=None, descricao="Página não encontrada.", **comum,
+    )
+    for nome, html in paginas.items():
+        (tmp / nome).write_text(html, encoding="utf-8")
 
     if destino.exists():
         shutil.rmtree(destino)

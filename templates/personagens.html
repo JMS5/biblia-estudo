@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% import "componentes.html" as c %}
+
+{% block titulo %}Personagens da Bíblia — Índice{% endblock %}
+
+{% block corpo %}
+{{ c.hero("Índice · Biblioteca de Estudos Bíblicos", "Personagens", "Todas as pessoas e grupos dos guias em ordem alfabética, com o papel em cada livro e o link direto para o card.", [
+  {"n": nverbetes, "l": "pessoas e grupos"},
+  {"n": mencoes, "l": "menções nos guias"},
+  {"n": grupos | length, "l": "letras"},
+]) }}
+
+<nav class="section-nav">
+  <div class="inner">
+    <a href="index.html">&larr; Biblioteca</a>
+    <a href="linha-do-tempo.html">Linha do tempo</a>
+{{ c.tema() }}
+  </div>
+</nav>
+
+<main>
+<section id="indice">
+  <div class="wrap-wide">
+    <p class="letras">
+      {%- for g in grupos %}
+      <a href="#letra-{{ g.letra | lower }}">{{ g.letra }}</a>
+      {%- endfor %}
+    </p>
+    {%- for g in grupos %}
+    <div class="letra-grupo" id="letra-{{ g.letra | lower }}">
+      <h2>{{ g.letra }}</h2>
+      <div class="verbetes">
+        {%- for v in g.verbetes %}
+        <div class="verbete" id="{{ v.ancora }}">
+          <h3>{{ v.nome }}</h3>
+          <ul>
+            {%- for m in v.mencoes %}
+            <li><a href="{{ m.href }}">{{ m.livro }}</a> <span class="funcao">{{ m.funcao }}</span></li>
+            {%- endfor %}
+          </ul>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap-wide">
+    <p>Índice gerado a partir das seções de personagens e pessoas de cada guia. Nomes com variação entre parênteses — como “Pedro (Cefas)” — aparecem num só verbete.</p>
+  </div>
+</footer>
+{% endblock %}

@@ -1,0 +1,108 @@
+# Linha do tempo geral (página linha-do-tempo.html).
+# testamento: at | entre | nt (define a cor: p2, p1, p3)
+# narram:   livros cuja história se passa no período
+# escritos: livros redigidos / profetas que atuaram no período
+# Datas pela cronologia tradicional, sempre aproximadas.
+intro: Dos patriarcas ao fim da era apostólica, em 13 períodos. Serve para situar cada livro na história, principalmente os profetas.
+
+periodos:
+  - titulo: Origens
+    datas: Antes da história registrada
+    testamento: at
+    texto: Deus cria o mundo e o ser humano. Logo vêm a queda, a violência que cresce até o dilúvio, o recomeço com Noé e a dispersão dos povos em Babel.
+    ref: Gênesis 1–11
+    narram: [genesis]
+
+  - titulo: Patriarcas
+    datas: ~2000–1800 a.C.
+    testamento: at
+    texto: Deus chama Abraão e promete a ele terra, descendência e bênção para todos os povos. A promessa passa por Isaque e Jacó. José vai parar no Egito, e a família toda acaba se mudando para lá.
+    ref: Gênesis 12–50
+    narram: [genesis, jo]
+    nota: Jó não traz datas; a ambientação (riqueza em rebanhos, o próprio Jó oferecendo sacrifícios) costuma ser lida como da época dos patriarcas.
+
+  - titulo: Egito, êxodo e deserto
+    datas: ~1446–1406 a.C.
+    testamento: at
+    texto: Os descendentes de Jacó viram escravos no Egito. Deus os liberta por meio de Moisés, faz aliança com eles no Sinai e dá a Lei. Por causa da incredulidade, o povo passa 40 anos no deserto antes de entrar na terra.
+    ref: Êxodo 1 – Deuteronômio 34
+    narram: [exodo, levitico, numeros, deuteronomio]
+    escritos: [salmos]
+    nota: A data tradicional do êxodo é ~1446 a.C.; muitos estudiosos preferem o século XIII a.C. O Salmo 90 é atribuído a Moisés.
+
+  - titulo: Conquista e juízes
+    datas: ~1406–1050 a.C.
+    testamento: at
+    texto: Sob Josué, Israel conquista e reparte Canaã. Depois, sem um líder central, o povo entra num ciclo de idolatria, opressão, clamor e livramento por meio dos juízes.
+    ref: Josué 1 – Rute 4
+    narram: [josue, juizes, rute]
+
+  - titulo: Reino unido
+    datas: ~1050–930 a.C.
+    testamento: at
+    texto: Samuel unge Saul, o primeiro rei. Davi recebe a promessa de uma dinastia eterna e faz de Jerusalém a capital. Salomão constrói o templo, mas termina a vida desviado pela idolatria.
+    ref: 1 Samuel 1 – 1 Reis 11
+    narram: [1-samuel, 2-samuel, 1-reis, 1-cronicas, 2-cronicas]
+    escritos: [salmos, proverbios, eclesiastes, cantares-de-salomao]
+
+  - titulo: Reino dividido
+    datas: ~930–722 a.C.
+    testamento: at
+    texto: O reino se divide em Israel, ao norte, e Judá, ao sul. O norte nunca abandona os ídolos e cai diante da Assíria em 722 a.C. Os profetas denunciam a injustiça e chamam o povo de volta à aliança.
+    ref: 1 Reis 12 – 2 Reis 17
+    narram: [1-reis, 2-reis, 2-cronicas]
+    escritos: [jonas, amos, oseias, isaias, miqueias, joel]
+    nota: A data de Joel é debatida; há quem o coloque bem antes e quem o coloque depois do exílio.
+
+  - titulo: Judá sozinho
+    datas: 722–586 a.C.
+    testamento: at
+    texto: Judá sobrevive mais um século e meio, alternando reis fiéis (Ezequias, Josias) e infiéis (Manassés). A Babilônia substitui a Assíria, cerca Jerusalém e destrói a cidade e o templo em 586 a.C.
+    ref: 2 Reis 18–25
+    narram: [2-reis, 2-cronicas]
+    escritos: [naum, sofonias, habacuque, jeremias, lamentacoes, obadias]
+    nota: Obadias é mais comumente datado logo depois da queda de Jerusalém, quando Edom se aproveitou da ruína de Judá.
+
+  - titulo: Exílio na Babilônia
+    datas: 586–538 a.C.
+    testamento: at
+    texto: Parte do povo vive deportada na Babilônia. Longe do templo, aprende a ser fiel em terra estranha, enquanto os profetas anunciam juízo sobre as nações e a restauração de Israel.
+    ref: Daniel 1–6; Ezequiel 1–3
+    narram: [daniel]
+    escritos: [ezequiel, daniel]
+
+  - titulo: Retorno e restauração
+    datas: 538–~430 a.C.
+    testamento: at
+    texto: O persa Ciro permite a volta dos judeus. Eles reconstroem o templo sob Zorobabel, e depois as muralhas sob Neemias. Esdras ensina a Lei. Na Pérsia, Ester livra o povo de um extermínio.
+    ref: Esdras 1 – Neemias 13
+    narram: [esdras, neemias, ester]
+    escritos: [ageu, zacarias, malaquias, 1-cronicas, 2-cronicas]
+
+  - titulo: Período interbíblico
+    datas: ~430–5 a.C.
+    testamento: entre
+    texto: Cerca de quatro séculos sem novos livros proféticos. Persas, gregos (Alexandre e seus sucessores) e por fim romanos dominam a Judeia. Surgem as sinagogas, os fariseus e os saduceus, e a tradução grega do AT, a Septuaginta.
+    nota: Os livros dos Macabeus, aceitos no cânon católico, narram parte deste período.
+
+  - titulo: Vida de Jesus
+    datas: ~5 a.C.–30/33 d.C.
+    testamento: nt
+    texto: Jesus nasce em Belém, cresce em Nazaré e anuncia o Reino de Deus na Galileia e na Judeia. É crucificado em Jerusalém, ressuscita ao terceiro dia e envia os discípulos a todas as nações.
+    ref: Mateus 1 – João 21
+    narram: [mateus, marcos, lucas, joao]
+
+  - titulo: Igreja primitiva e viagens de Paulo
+    datas: ~30–62 d.C.
+    testamento: nt
+    texto: O Espírito vem em Pentecostes e a igreja cresce de Jerusalém para a Judeia, Samaria e o mundo gentio. Paulo faz três viagens missionárias e chega preso a Roma. Suas cartas respondem a problemas reais das igrejas que fundou.
+    ref: Atos 1–28
+    narram: [atos-apostolos]
+    escritos: [tiago, galatas, 1-tessalonicenses, 2-tessalonicenses, 1-corintios, 2-corintios, romanos, efesios, filipenses, colossenses, filemom, marcos, mateus, lucas, atos-apostolos]
+    nota: Datas dos evangelhos são debatidas; a posição tradicional situa os sinóticos e Atos antes de 70 d.C.
+
+  - titulo: Últimas décadas apostólicas
+    datas: ~62–95 d.C.
+    testamento: nt
+    texto: Paulo e Pedro morrem em Roma sob Nero, e Jerusalém é destruída em 70 d.C. As cartas desta fase cuidam da liderança das igrejas, alertam contra falsos mestres e preparam os cristãos para a perseguição. João escreve por último.
+    escritos: [1-timoteo, tito, 2-timoteo, 1-pedro, 2-pedro, hebreus, judas, joao, 1-joao, 2-joao, 3-joao, apocalipse]

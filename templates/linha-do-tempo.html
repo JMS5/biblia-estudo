@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% import "componentes.html" as c %}
+
+{% block titulo %}Linha do tempo da Bíblia{% endblock %}
+
+{% block corpo %}
+{{ c.hero("Visão geral · Biblioteca de Estudos Bíblicos", "Linha do tempo da Bíblia", cronologia.intro, [
+  {"n": cronologia.periodos | length, "l": "períodos"},
+  {"n": "~2000 a.C.", "l": "Abraão"},
+  {"n": "~95 d.C.", "l": "Apocalipse"},
+  {"n": "66", "l": "livros situados"},
+]) }}
+
+<nav class="section-nav">
+  <div class="inner">
+    <a href="index.html">&larr; Biblioteca</a>
+    <a href="#antigo">Antigo Testamento</a>
+    <a href="#novo">Novo Testamento</a>
+    <a href="personagens.html">Personagens</a>
+{{ c.tema() }}
+  </div>
+</nav>
+
+<main>
+<section id="periodos">
+  <div class="wrap">
+{{ c.cabecalho("Panorama histórico", "Períodos e livros") }}
+    <p class="section-intro">Em cada período: <strong>Narram</strong> são os livros cuja história se passa ali; <strong>Escritos</strong> são os livros redigidos (ou os profetas que atuaram) nessa época. As datas seguem a cronologia tradicional e são aproximadas.</p>
+    <div class="timeline">
+      {%- for per in cronologia.periodos %}
+      {%- set primeiro_nt = per.testamento == "nt" and (loop.first or loop.previtem.testamento != "nt") %}
+      <div class="tl-phase"{% if loop.first %} id="antigo"{% elif primeiro_nt %} id="novo"{% endif %}><span class="cap">{{ per.datas }}</span>{{ per.titulo }}</div>
+      <div class="tl-item {{ per.fase }}">
+        <p>{{ per.texto }}</p>
+        {%- if per.ref %}
+        <span class="ref">{{ per.ref }}</span>
+        {%- endif %}
+        {%- if per.narram %}
+{{ c.chips("Narram", per.narram, "") }}
+        {%- endif %}
+        {%- if per.escritos %}
+{{ c.chips("Escritos", per.escritos, "") }}
+        {%- endif %}
+        {%- if per.nota %}
+        <p class="nota">{{ per.nota }}</p>
+        {%- endif %}
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap-wide">
+    <p>Datas aproximadas pela cronologia tradicional; em vários pontos (data do êxodo, de alguns profetas e de cartas do NT) há divergência entre estudiosos. {{ rodape_padrao }}</p>
+  </div>
+</footer>
+{% endblock %}

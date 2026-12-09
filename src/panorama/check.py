@@ -5,6 +5,7 @@ em dist/:
 - contador da hero (`X / 66`) bate com o nº de guias gerados;
 - links internos e âncoras (#id) apontam para algo que existe;
 - ids duplicados;
+- páginas da raiz (biblioteca, linha do tempo, personagens, 404);
 - esqueleto de cada guia (lang, título, CSS, hero com 4 stats, #panorama
   com 6 info-cards, thesis e 3 segmentos).
 
@@ -18,7 +19,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from panorama.build import DIST, ErroConteudo, build
+from panorama.build import BASE_PATH, DIST, ErroConteudo, build
 
 TOTAL_BOOKS = 66
 
@@ -31,6 +32,7 @@ class PageScan(HTMLParser):
         self.ids: list[str] = []
         self.links: list[str] = []
         self.stylesheets: list[str] = []
+        self.recursos: list[str] = []  # favicon, fontes pré-carregadas, scripts
         self.classes: Counter[str] = Counter()
         self.lang: str | None = None
         self.title = ""
@@ -48,6 +50,10 @@ class PageScan(HTMLParser):
             self.links.append(a["href"])
         if tag == "link" and a.get("rel") == "stylesheet" and a.get("href"):
             self.stylesheets.append(a["href"])
+        if tag == "link" and a.get("rel") in ("icon", "preload") and a.get("href"):
+            self.recursos.append(a["href"])
+        if tag == "script" and a.get("src"):
+            self.recursos.append(a["src"])
         for cls in (a.get("class") or "").split():
             self.classes[cls] += 1
 
@@ -82,11 +88,17 @@ def check_links(page: Path, scanned: PageScan, rep: Report, cache: dict[Path, Pa
     rel = page.relative_to(DIST).as_posix()
     for d in [i for i, n in Counter(scanned.ids).items() if n > 1]:
         rep.error(rel, f'id duplicado "{d}"')
-    for href in scanned.links + scanned.stylesheets:
+    for href in scanned.links + scanned.stylesheets + scanned.recursos:
         parts = urlsplit(href)
         if parts.scheme or parts.netloc or href.startswith(("mailto:", "javascript:")) or href == "#":
             continue
-        target = (page.parent / unquote(parts.path)).resolve() if parts.path else page.resolve()
+        if parts.path.startswith(BASE_PATH):  # link absoluto (página 404)
+            target = (DIST / unquote(parts.path[len(BASE_PATH):])).resolve()
+        elif parts.path.startswith("/"):
+            rep.error(rel, f'link absoluto fora de {BASE_PATH}: "{href}"')
+            continue
+        else:
+            target = (page.parent / unquote(parts.path)).resolve() if parts.path else page.resolve()
         if not target.exists():
             rep.error(rel, f'link quebrado "{href}"')
             continue
@@ -135,6 +147,16 @@ def main() -> None:
         rep.error("index.html", f"contador diz {m.group(1)} / {m.group(2)}, esperado {len(paginas)} / {TOTAL_BOOKS}")
     check_links(index, index_scan, rep, cache)
 
+    raiz = [p for p in sorted(DIST.glob("*.html")) if p.name != "index.html"]
+    for nome in ("linha-do-tempo.html", "personagens.html", "404.html"):
+        if not (DIST / nome).exists():
+            rep.error(nome, "página não gerada")
+    for page in raiz:
+        s = cache.setdefault(page.resolve(), scan(page))
+        if s.lang != "pt-BR":
+            rep.error(page.name, f'<html lang> deveria ser "pt-BR" (está "{s.lang}")')
+        check_links(page, s, rep, cache)
+
     for page in paginas:
         s = cache.setdefault(page.resolve(), scan(page))
         check_guide(page, s, rep)
@@ -146,7 +168,7 @@ def main() -> None:
         print(f"  ERRO   {e}")
     print(
         f"\n{len(paginas)}/{TOTAL_BOOKS} livros disponíveis · "
-        f"{len(paginas) + 1} páginas verificadas em dist/ · {len(rep.errors)} erro(s), {len(rep.warnings)} aviso(s)"
+        f"{len(paginas) + 1 + len(raiz)} páginas verificadas em dist/ · {len(rep.errors)} erro(s), {len(rep.warnings)} aviso(s)"
     )
     sys.exit(1 if rep.errors else 0)
 

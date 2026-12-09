@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block titulo %}Página não encontrada{% endblock %}
+
+{% block corpo %}
+<main class="nao-encontrada">
+  <div class="wrap">
+    <span class="tag">Erro 404</span>
+    <h1>Página não encontrada</h1>
+    <p>O endereço pode ter mudado ou estar digitado errado. Os guias ficam todos na biblioteca.</p>
+    <p><a href="{{ raiz }}index.html">&larr; Voltar para a Biblioteca</a> · <a href="{{ raiz }}linha-do-tempo.html">Linha do tempo</a> · <a href="{{ raiz }}personagens.html">Personagens</a></p>
+  </div>
+</main>
+{% endblock %}

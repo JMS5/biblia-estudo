@@ -4,7 +4,7 @@
     {
       "name": "panorama",
       "runtimeExecutable": "uv",
-      "runtimeArgs": ["run", "serve", "--port", "8010"],
+      "runtimeArgs": ["run", "python", "-m", "panorama.server", "--port", "8010"],
       "port": 8010
     }
   ]

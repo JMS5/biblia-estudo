@@ -16,7 +16,7 @@ import webbrowser
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import unquote, urlsplit
 
-from panorama.build import DIST, ErroConteudo, build, mtime_fontes
+from panorama.build import BASE_PATH, DIST, ErroConteudo, build, mtime_fontes
 
 
 class Rebuilder:
@@ -78,6 +78,25 @@ class SiteHandler(SimpleHTTPRequestHandler):
         self.send_header("Content-Length", str(len(corpo)))
         self.end_headers()
         self.wfile.write(corpo)
+
+    def translate_path(self, path):
+        # Aceita também o caminho do GitHub Pages (/biblia-estudo/...), usado pela 404.
+        if path.startswith(BASE_PATH):
+            path = "/" + path[len(BASE_PATH):]
+        return super().translate_path(path)
+
+    def send_error(self, code, message=None, explain=None):
+        # Como no GitHub Pages: endereço inexistente mostra dist/404.html.
+        pagina = DIST / "404.html"
+        if code != 404 or not pagina.exists():
+            return super().send_error(code, message, explain)
+        corpo = pagina.read_bytes()
+        self.send_response(404)
+        self.send_header("Content-Type", "text/html; charset=utf-8")
+        self.send_header("Content-Length", str(len(corpo)))
+        self.end_headers()
+        if self.command != "HEAD":
+            self.wfile.write(corpo)
 
     def end_headers(self):
         # Em desenvolvimento, sempre buscar a versão mais nova dos arquivos.
