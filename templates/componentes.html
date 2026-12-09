@@ -34,7 +34,7 @@
 
     <div class="thesis">
       <p>{{ p.tese.texto }}</p>
-      <span class="ref">{{ p.tese.ref }}</span>
+      <span class="ref">{{ p.tese.ref | ref }}</span>
     </div>
 
     <div class="structure-row">
@@ -57,7 +57,7 @@
       <div class="tl-item {{ i.fase or fase_bloco }}">
         <h4>{{ i.titulo }}</h4>
         <p>{{ i.texto }}</p>
-        <span class="ref">{{ i.ref }}</span>
+        <span class="ref">{{ i.ref | ref }}</span>
       </div>
       {%- endfor %}
       {%- endfor %}
@@ -69,7 +69,7 @@
     <div class="journey-card j{{ loop.index }}">
       <div class="journey-head">
         <h3>{{ v.titulo }}</h3>
-        <span class="ref">{{ v.ref }}</span>
+        <span class="ref">{{ v.ref | ref }}</span>
       </div>
       <div class="journey-body">
         <div class="route">
@@ -79,7 +79,7 @@
         </div>
         <ol class="stop-list">
           {%- for p in v.paradas %}
-          <li>{% if p.local %}<strong>{{ p.local }}:</strong> {% endif %}{{ p.texto }} <span class="ref">{{ p.ref }}</span></li>
+          <li>{% if p.local %}<strong>{{ p.local }}:</strong> {% endif %}{{ p.texto }} <span class="ref">{{ p.ref | ref }}</span></li>
           {%- endfor %}
         </ol>
       </div>
@@ -94,7 +94,7 @@
         <h4>{{ p.nome }}</h4>
         <span class="role">{{ p.funcao }}</span>
         <p>{{ p.texto }}</p>
-        <span class="ref">{{ p.ref }}</span>
+        <span class="ref">{{ p.ref | ref }}</span>
       </div>
       {%- endfor %}
     </div>

@@ -20,6 +20,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from panorama.build import BASE_PATH, DIST, ErroConteudo, build
+from panorama.referencias import NAO_RECONHECIDAS
 
 TOTAL_BOOKS = 66
 
@@ -135,6 +136,8 @@ def main() -> None:
         sys.exit(1)
 
     rep = Report()
+    for r in sorted(NAO_RECONHECIDAS):
+        rep.warn("referência sem link", r)
     cache: dict[Path, PageScan] = {}
     index = DIST / "index.html"
     paginas = sorted((DIST / "livros").glob("*.html"))

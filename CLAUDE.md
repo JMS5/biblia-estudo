@@ -34,6 +34,7 @@ Idioma de todo o conteúdo, código comentado e respostas: **português do Brasi
 │   └── fonts/            # Fraunces e Source Sans 3 em woff2 (OFL), sem Google Fonts
 ├── src/panorama/         # Ferramentas Python, rodadas com uv
 │   ├── build.py          # `uv run build` — valida os YAMLs e gera dist/
+│   ├── referencias.py    # Referências → links ref.ly (ARA no Logos/biblia.com)
 │   ├── server.py         # `uv run serve` — gera, serve dist/ e regera ao salvar
 │   └── check.py          # `uv run check` — gera e verifica links, âncoras, esqueleto
 ├── dist/                 # GERADO (não editar, não versionar): index.html, livros/, assets/
@@ -175,6 +176,7 @@ Texto padrão (em `build.py`, `RODAPE_PADRAO`): material de estudo para revisão
 ## Regras editoriais
 
 - **Não transcrever o texto bíblico.** Todo conteúdo é resumo/paráfrase com palavras próprias, sempre acompanhado da referência.
+- Toda referência (`ref`) vira link para o texto na ARA (`ref.ly/<Livro><cap>.<vers>;bb-sbb-ra`, abre no Logos ou no biblia.com, sem login). Cada trecho separado por `;` ou `,` é um link; um trecho sem livro herda o anterior. Livros e abreviações aceitos estão em `src/panorama/referencias.py`; o `check` avisa sobre referência que não virou link.
 - Formato de referência:
   - Em `.ref` de timeline e thesis: nome por extenso — `Romanos 3:21-31`, `Atos 2:42-47; 3; 4:1-22`.
   - Em cards de personagens e listas de paradas: abreviado — `Rm 16:1-2`, `At 13:4-12`.

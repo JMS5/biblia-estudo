@@ -444,3 +444,12 @@
     nav.section-nav .tema{order:-1;margin-left:0;padding:0 8px 0 0;}
     .tema .tema-rotulo{display:none;}
   }
+
+  /* Referências bíblicas: links para o texto (ARA no Logos/biblia.com) */
+  .ref a{
+    color:inherit;
+    text-decoration-line:underline;
+    text-decoration-style:dotted;
+    text-underline-offset:2px;
+  }
+  .ref a:hover{text-decoration-style:solid;}

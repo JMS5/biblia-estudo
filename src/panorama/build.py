@@ -20,6 +20,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 from panorama import SITE_ROOT
+from panorama.referencias import NAO_RECONHECIDAS, linkar
 
 CONTEUDO = SITE_ROOT / "conteudo"
 TEMPLATES = SITE_ROOT / "templates"
@@ -307,6 +308,8 @@ def build(destino: Path = DIST, silencioso=False) -> int:
         lstrip_blocks=True,
         keep_trailing_newline=True,
     )
+    env.filters["ref"] = linkar  # referências viram links para o Logos (ARA)
+    NAO_RECONHECIDAS.clear()
     total = sum(t["total"] for t in catalogo)
 
     # Gera tudo numa pasta temporária e só então troca, para não deixar
@@ -380,6 +383,8 @@ def build(destino: Path = DIST, silencioso=False) -> int:
         shutil.rmtree(destino)
     tmp.rename(destino)
     if not silencioso:
+        if NAO_RECONHECIDAS:
+            print(f"Aviso: {len(NAO_RECONHECIDAS)} referência(s) sem link (formato não reconhecido) — veja `uv run check`")
         print(f"Site gerado em {destino.relative_to(SITE_ROOT)}/ · {len(livros)}/{total} livros disponíveis")
     return len(livros)
 

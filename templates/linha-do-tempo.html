@@ -33,7 +33,7 @@
       <div class="tl-item {{ per.fase }}">
         <p>{{ per.texto }}</p>
         {%- if per.ref %}
-        <span class="ref">{{ per.ref }}</span>
+        <span class="ref">{{ per.ref | ref }}</span>
         {%- endif %}
         {%- if per.narram %}
 {{ c.chips("Narram", per.narram, "") }}
