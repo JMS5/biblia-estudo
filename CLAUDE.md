@@ -70,7 +70,7 @@ Não renomear nem reordenar os livros de `biblioteca.yaml`: a ordem e as categor
 
 ```yaml
 nome: Tito                          # igual ao catálogo; vira <h1> e "<nome> — Guia de Estudo"
-kicker: Guia de estudo pessoal · Carta pastoral
+kicker: Material de apoio ao estudo · Carta pastoral
 lede: Uma ou duas frases que capturam o livro inteiro.
 stats:                              # exatamente 4
   - {n: '3', l: capítulos}
@@ -140,13 +140,13 @@ Toda página de livro gerada segue esta ordem:
     <section id="...">         <!-- Parte 2 — esboço adaptado ao gênero -->
     <section id="...">         <!-- Parte 3 / Anexo — conforme o livro -->
   </main>
-  <footer>                     <!-- nota de estudo pessoal + "consulte sua Bíblia" -->
+  <footer>                     <!-- "material de apoio ao estudo" + "consulte sua Bíblia" -->
 </body>
 </html>
 ```
 
 ### Hero
-- `.kicker`: `Guia de estudo pessoal` (+ ` · Carta`, ` · Profeta`, etc., quando ajudar).
+- `.kicker`: `Material de apoio ao estudo` (+ ` · Carta`, ` · Profeta`, etc., quando ajudar).
 - `h1`: nome do livro.
 - `.lede`: 1–2 frases que capturam o livro inteiro.
 - `.stat-row` com **4** `.stat`: nº de capítulos, data/período, gênero ou dado marcante, autor.
@@ -174,7 +174,7 @@ Usa `.timeline` → `.tl-phase` (com `.cap` "Bloco N · Capítulos X–Y") → `
 - Cada `.section-head` tem `.tag` ("Parte 1", "Parte 2", "Anexo") + `h2`.
 
 ### Footer
-Texto padrão (em `build.py`, `RODAPE_PADRAO`): material de estudo para revisão pessoal; os eventos e argumentos foram resumidos com as próprias palavras do guia — para o texto exato, consultar a Bíblia na referência indicada. Use `rodape` no YAML só para um texto próprio do livro.
+Texto padrão (em `build.py`, `RODAPE_PADRAO`): material de apoio ao estudo; os eventos e argumentos foram resumidos com as próprias palavras do guia — para o texto exato, consultar a Bíblia na referência indicada. Use `rodape` no YAML só para um texto próprio do livro.
 
 ---
 

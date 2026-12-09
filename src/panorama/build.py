@@ -35,12 +35,12 @@ SITE_URL = "https://jms5.github.io/biblia-estudo/"
 BASE_PATH = urlsplit(SITE_URL).path  # "/biblia-estudo/"
 
 DESCRICAO_SITE = (
-    "Guias de estudo pessoal dos 66 livros da Bíblia: panorama, esboço explicativo, "
+    "Material de apoio ao estudo dos 66 livros da Bíblia: panorama, esboço explicativo, "
     "referências e personagens, pensados para revisão rápida."
 )
 
 RODAPE_PADRAO = (
-    "Material de estudo para revisão pessoal. Os eventos e argumentos foram resumidos "
+    "Material de apoio ao estudo. Os eventos e argumentos foram resumidos "
     "com as próprias palavras deste guia — para o texto exato, consulte sua Bíblia na "
     "referência indicada em cada item."
 )

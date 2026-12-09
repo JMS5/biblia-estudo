@@ -1,6 +1,5 @@
 nome: Atos dos Apóstolos
-kicker: Guia de estudo pessoal
-revisado: true
+kicker: Material de apoio ao estudo
 lede: Da pequena comunidade reunida numa sala em Jerusalém à pregação livre no coração do Império, em Roma — a narrativa de como o evangelho atravessou fronteiras étnicas, geográficas e culturais em cerca de trinta anos, impulsionado pelo Espírito Santo.
 stats:
   - n: '28'
@@ -354,4 +353,4 @@ secoes:
         funcao: Principal da ilha de Malta
         texto: Hospeda Paulo após o naufrágio; seu pai é curado por Paulo, gerando novos milagres na ilha.
         ref: At 28:7-10
-rodape: Material de estudo para revisão pessoal do livro de Atos dos Apóstolos. Os eventos foram narrados com as próprias palavras deste guia — para o texto exato, consulte sua Bíblia na referência indicada em cada item.
+rodape: Material de apoio ao estudo do livro de Atos dos Apóstolos. Os eventos foram narrados com as próprias palavras deste guia — para o texto exato, consulte sua Bíblia na referência indicada em cada item.
