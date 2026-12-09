@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% import "componentes.html" as c %}
+{% import "componentes.html" as c with context %}
 
 {% block titulo %}Linha do tempo da Bíblia{% endblock %}
 
@@ -31,7 +31,7 @@
       {%- set primeiro_nt = per.testamento == "nt" and (loop.first or loop.previtem.testamento != "nt") %}
       <div class="tl-phase"{% if loop.first %} id="antigo"{% elif primeiro_nt %} id="novo"{% endif %}><span class="cap">{{ per.datas }}</span>{{ per.titulo }}</div>
       <div class="tl-item {{ per.fase }}">
-        <p>{{ per.texto }}</p>
+        <p>{{ per.texto | texto }}</p>
         {%- if per.ref %}
         <span class="ref">{{ per.ref | ref }}</span>
         {%- endif %}
@@ -42,7 +42,7 @@
 {{ c.chips("Escritos", per.escritos, "") }}
         {%- endif %}
         {%- if per.nota %}
-        <p class="nota">{{ per.nota }}</p>
+        <p class="nota">{{ per.nota | texto }}</p>
         {%- endif %}
       </div>
       {%- endfor %}

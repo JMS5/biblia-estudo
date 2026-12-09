@@ -40,6 +40,9 @@ class Rebuilder:
             except ErroConteudo as e:
                 self.erro = str(e)
                 print(f"[build] erro no conteúdo:\n{e}")
+            except Exception as e:  # erro de template etc.: mostra na página em vez de derrubar a conexão
+                self.erro = f"{type(e).__name__}: {e}\n(se mudou código Python em src/, reinicie o serve)"
+                print(f"[build] erro:\n{self.erro}")
 
 
 REBUILDER = Rebuilder()

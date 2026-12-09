@@ -9,6 +9,7 @@ ficam como texto e são anotados em NAO_RECONHECIDAS, para o `check` avisar.
 import re
 import unicodedata
 
+from jinja2 import pass_context
 from markupsafe import Markup, escape
 
 # Versão aberta pelos links: Almeida Revista e Atualizada (SBB) no Logos/biblia.com.
@@ -110,3 +111,72 @@ def linkar(ref: str) -> Markup:
                 pedacos.append(escape(texto))
         trechos.append(Markup(", ").join(pedacos))
     return Markup("; ").join(trechos)
+
+
+# ---------------------------------------------------------------------------
+# Referências no meio do texto: "Tiago, irmão de Jesus (At 15:13; Gl 1:19)."
+
+_LIVRO_TXT = r"(?:[123]\s?)?[A-ZÀ-Ú][a-zà-ú]+(?:\s(?:de|dos)\s[A-ZÀ-Ú][a-zà-ú]+)?"
+# Depois de vírgula, só número que não seja seguido de palavra ("15:16, 400 anos").
+_SPEC_TXT = r"\d+(?::\d+)?(?:\s?[-–]\s?\d+(?::\d+)?)?(?:,\s?\d+(?:[-–]\d+)?(?![\d:]|\s*[a-zà-ú~]))*"
+_CORRIDA = re.compile(
+    rf"(?P<livro>{_LIVRO_TXT})\s(?P<spec>{_SPEC_TXT})(?:;\s(?:{_LIVRO_TXT}\s)?{_SPEC_TXT})*"
+)
+# Capítulo:versículo sem livro ("citada em 3:8", "(1:1; 10:1)") → livro do guia.
+_SO_SPEC = re.compile(rf"(?<![\w:–-])(?P<refs>{_SPEC_TXT}(?:;\s{_SPEC_TXT})*)")
+
+
+def _dentro_de_parenteses(texto: str, pos: int) -> bool:
+    antes = texto[:pos]
+    return antes.count("(") > antes.count(")")
+
+
+def linkar_texto(texto: str, livro_padrao: str | None = None) -> Markup:
+    """Acha referências num texto corrido e as transforma em links.
+
+    Para não confundir palavras com abreviações ("Os 12 apóstolos", "Is"),
+    fora de parênteses só vale referência com capítulo:versículo.
+    """
+    # (início, fim, referência, livro inicial: None = a referência já diz o livro)
+    trechos: list[tuple[int, int, str, str | None]] = []
+    for m in _CORRIDA.finditer(texto):
+        if not codigo_livro(m["livro"]):
+            continue
+        if ":" not in m["spec"] and not _dentro_de_parenteses(texto, m.start()):
+            continue
+        trechos.append((m.start(), m.end(), m.group(), None))
+    if livro_padrao:
+        for m in _SO_SPEC.finditer(texto):
+            if ":" in m["refs"] and not any(a <= m.start("refs") < b for a, b, *_ in trechos):
+                trechos.append((m.start("refs"), m.end("refs"), m["refs"], livro_padrao))
+    if not trechos:
+        return escape(texto)
+
+    partes, fim = [], 0
+    for ini, fim_ref, ref, livro in sorted(trechos):
+        partes.append(escape(texto[fim:ini]))
+        partes.append(_linkar_com_livro(ref, livro))
+        fim = fim_ref
+    partes.append(escape(texto[fim:]))
+    return Markup("").join(partes)
+
+
+def _linkar_com_livro(ref: str, livro: str | None) -> Markup:
+    """Como linkar(), mas começando com um livro já conhecido (refs sem livro)."""
+    if livro is None:
+        return Markup('<span class="ref-txt">{}</span>').format(linkar(ref))
+    pedacos = []
+    for trecho in ref.split(";"):
+        texto = trecho.strip()
+        url, _ = _link(texto, livro)
+        pedacos.append(
+            Markup('<a href="{}" target="_blank" rel="noopener">{}</a>').format(url, texto) if url else escape(texto)
+        )
+    return Markup('<span class="ref-txt">{}</span>').format(Markup("; ").join(pedacos))
+
+
+@pass_context
+def filtro_texto(ctx, texto: str) -> Markup:
+    """Filtro Jinja `texto`: refs sem livro usam o livro da página (se houver)."""
+    livro = ctx.get("livro")
+    return linkar_texto(texto, livro.get("codigo") if livro else None)

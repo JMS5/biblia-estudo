@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% import "componentes.html" as c %}
+{% import "componentes.html" as c with context %}
 
 {% block titulo %}{{ livro.nome }} — Guia de Estudo{% endblock %}
 
@@ -30,7 +30,7 @@
   <div class="{{ larguras[s.tipo] }}">
 {{ c.cabecalho(s.tag, s.titulo) }}
     {%- if s.intro %}
-    <p class="section-intro">{{ s.intro }}</p>
+    <p class="section-intro">{{ s.intro | texto }}</p>
     {%- endif %}
 {{ c[s.tipo](s) }}
   </div>

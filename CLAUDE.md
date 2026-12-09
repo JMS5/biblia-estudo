@@ -176,7 +176,7 @@ Texto padrão (em `build.py`, `RODAPE_PADRAO`): material de estudo para revisão
 ## Regras editoriais
 
 - **Não transcrever o texto bíblico.** Todo conteúdo é resumo/paráfrase com palavras próprias, sempre acompanhado da referência.
-- Toda referência (`ref`) vira link para o texto na ARA (`ref.ly/<Livro><cap>.<vers>;bb-sbb-ra`, abre no Logos ou no biblia.com, sem login). Cada trecho separado por `;` ou `,` é um link; um trecho sem livro herda o anterior. Livros e abreviações aceitos estão em `src/panorama/referencias.py`; o `check` avisa sobre referência que não virou link.
+- Toda referência (`ref`) vira link para o texto na ARA (`ref.ly/<Livro><cap>.<vers>;bb-sbb-ra`, abre no Logos ou no biblia.com, sem login). Cada trecho separado por `;` ou `,` é um link; um trecho sem livro herda o anterior. Livros e abreviações aceitos estão em `src/panorama/referencias.py`; o `check` avisa sobre referência que não virou link. Referências no meio do texto (`(At 15:13; Gl 1:19)`, `citada em 3:8`) também viram links: fora de parênteses só com `cap:vers`; sem livro, usa o livro do guia.
 - Formato de referência:
   - Em `.ref` de timeline e thesis: nome por extenso — `Romanos 3:21-31`, `Atos 2:42-47; 3; 4:1-22`.
   - Em cards de personagens e listas de paradas: abreviado — `Rm 16:1-2`, `At 13:4-12`.

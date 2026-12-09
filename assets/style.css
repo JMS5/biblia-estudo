@@ -453,3 +453,11 @@
     text-underline-offset:2px;
   }
   .ref a:hover{text-decoration-style:solid;}
+  /* Referência no meio do texto corrido */
+  .ref-txt a{
+    color:var(--clay-deep);
+    text-decoration-line:underline;
+    text-decoration-style:dotted;
+    text-underline-offset:2px;
+  }
+  .ref-txt a:hover{text-decoration-style:solid;}

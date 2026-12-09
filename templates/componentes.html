@@ -27,13 +27,13 @@
       {%- for c in p.cards %}
       <div class="info-card">
         <h3>{{ c.titulo }}</h3>
-        <p>{{ c.texto }}</p>
+        <p>{{ c.texto | texto }}</p>
       </div>
       {%- endfor %}
     </div>
 
     <div class="thesis">
-      <p>{{ p.tese.texto }}</p>
+      <p>{{ p.tese.texto | texto }}</p>
       <span class="ref">{{ p.tese.ref | ref }}</span>
     </div>
 
@@ -42,7 +42,7 @@
       <div class="seg p{{ loop.index }}">
         <span class="cap">{{ d.cap }}</span>
         <h4>{{ d.titulo }}</h4>
-        <p>{{ d.texto }}</p>
+        <p>{{ d.texto | texto }}</p>
       </div>
       {%- endfor %}
     </div>
@@ -56,7 +56,7 @@
       {%- for i in b.itens %}
       <div class="tl-item {{ i.fase or fase_bloco }}">
         <h4>{{ i.titulo }}</h4>
-        <p>{{ i.texto }}</p>
+        <p>{{ i.texto | texto }}</p>
         <span class="ref">{{ i.ref | ref }}</span>
       </div>
       {%- endfor %}
@@ -79,7 +79,7 @@
         </div>
         <ol class="stop-list">
           {%- for p in v.paradas %}
-          <li>{% if p.local %}<strong>{{ p.local }}:</strong> {% endif %}{{ p.texto }} <span class="ref">{{ p.ref | ref }}</span></li>
+          <li>{% if p.local %}<strong>{{ p.local }}:</strong> {% endif %}{{ p.texto | texto }} <span class="ref">{{ p.ref | ref }}</span></li>
           {%- endfor %}
         </ol>
       </div>
@@ -93,7 +93,7 @@
       <div id="{{ p.ancora }}" class="char-card{% if p.papel %} role-{{ p.papel }}{% endif %}{% if p.destaque %} highlight{% endif %}">
         <h4>{{ p.nome }}</h4>
         <span class="role">{{ p.funcao }}</span>
-        <p>{{ p.texto }}</p>
+        <p>{{ p.texto | texto }}</p>
         <span class="ref">{{ p.ref | ref }}</span>
       </div>
       {%- endfor %}

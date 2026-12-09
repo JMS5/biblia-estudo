@@ -20,7 +20,7 @@ import yaml
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 from panorama import SITE_ROOT
-from panorama.referencias import NAO_RECONHECIDAS, linkar
+from panorama.referencias import NAO_RECONHECIDAS, codigo_livro, filtro_texto, linkar
 
 CONTEUDO = SITE_ROOT / "conteudo"
 TEMPLATES = SITE_ROOT / "templates"
@@ -309,6 +309,7 @@ def build(destino: Path = DIST, silencioso=False) -> int:
         keep_trailing_newline=True,
     )
     env.filters["ref"] = linkar  # referências viram links para o Logos (ARA)
+    env.filters["texto"] = filtro_texto  # idem, para referências no meio do texto
     NAO_RECONHECIDAS.clear()
     total = sum(t["total"] for t in catalogo)
 
@@ -323,6 +324,7 @@ def build(destino: Path = DIST, silencioso=False) -> int:
     pagina_livro = env.get_template("livro.html")
     for slug, dados in livros:
         dados.setdefault("rodape", None)
+        dados["codigo"] = codigo_livro(dados["nome"])  # livro das refs sem livro no texto
         for s in dados.get("secoes") or []:
             s.setdefault("nav", None)
             s.setdefault("intro", None)
