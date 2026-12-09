@@ -4,7 +4,7 @@
 {% block titulo %}{{ livro.nome }} — Guia de Estudo{% endblock %}
 
 {% block corpo %}
-{{ c.hero(livro.kicker, livro.nome, livro.lede, livro.stats) }}
+{{ c.hero(livro.kicker, livro.nome, livro.lede, livro.stats, rascunho=not livro.revisado) }}
 
 <nav class="section-nav">
   <div class="inner">
@@ -13,6 +13,7 @@
     {%- for s in livro.secoes %}
     <a href="#{{ s.id }}">{{ s.nav or s.titulo }}</a>
     {%- endfor %}
+    <a href="#revisao">Revisão</a>
 {{ c.tema() }}
   </div>
 </nav>
@@ -36,7 +37,16 @@
   </div>
 </section>
 {% endfor %}
+<section id="revisao">
+  <div class="wrap">
+{{ c.cabecalho("Revisão", "Perguntas de revisão") }}
+    <p class="section-intro">Tente responder de memória e só então abra a resposta.</p>
+{{ c.revisao(livro.revisao) }}
+  </div>
+</section>
 </main>
+
+{{ c.vizinhos(catalogo, raiz) }}
 
 <footer>
   <div class="wrap-wide">

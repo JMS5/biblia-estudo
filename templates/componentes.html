@@ -1,9 +1,12 @@
 {#- Componentes reutilizáveis dos guias. Classes CSS em assets/style.css. -#}
 
-{% macro hero(kicker, titulo, lede, stats) -%}
+{% macro hero(kicker, titulo, lede, stats, rascunho=False) -%}
 <header class="hero">
   <div class="wrap-wide">
     <span class="kicker">{{ kicker }}</span>
+    {%- if rascunho %}
+    <span class="selo-rascunho" title="Conteúdo gerado e ainda não revisado: confira na Bíblia">Rascunho · não revisado</span>
+    {%- endif %}
     <h1>{{ titulo }}</h1>
     <p class="lede">{{ lede }}</p>
     <div class="stat-row">
@@ -120,4 +123,39 @@
           {% if b.disponivel %}<a class="chip" href="{{ raiz }}livros/{{ b.slug }}.html">{{ b.nome }}</a>{% else %}<span class="chip">{{ b.nome }}</span>{% endif %}
           {%- endfor %}
         </div>
+{%- endmacro %}
+
+{% macro revisao(perguntas) -%}
+    <div class="perguntas">
+      {%- for q in perguntas %}
+      <details class="pergunta">
+        <summary>{{ q.p }}</summary>
+        <div class="resposta">
+          {%- if q.itens %}
+          <ol>
+            {%- for d in q.itens %}
+            <li><strong>{{ d.titulo }}</strong> <span class="cap">({{ d.cap }})</span> — {{ d.texto | texto }}</li>
+            {%- endfor %}
+          </ol>
+          {%- else %}
+          <p>{{ q.r | texto }}{% if q.ref %} <span class="ref">{{ q.ref | ref }}</span>{% endif %}</p>
+          {%- endif %}
+        </div>
+      </details>
+      {%- endfor %}
+    </div>
+{%- endmacro %}
+
+{% macro vizinhos(b, raiz) -%}
+<nav class="livros-vizinhos" aria-label="Outros livros">
+  <div class="wrap-wide">
+    {%- if b.anterior %}
+    <a class="anterior" href="{{ raiz }}livros/{{ b.anterior.slug }}.html" rel="prev"><span class="rotulo">&larr; Anterior</span>{{ b.anterior.nome }}</a>
+    {%- else %}<span></span>{% endif %}
+    <a class="categoria" href="{{ raiz }}index.html"><span class="rotulo">{{ b.testamento }}</span>{{ b.categoria }}</a>
+    {%- if b.proximo %}
+    <a class="proximo" href="{{ raiz }}livros/{{ b.proximo.slug }}.html" rel="next"><span class="rotulo">Próximo &rarr;</span>{{ b.proximo.nome }}</a>
+    {%- else %}<span></span>{% endif %}
+  </div>
+</nav>
 {%- endmacro %}

@@ -31,6 +31,8 @@
     display:block;margin-bottom:4px;
   }
   .book-card .status{font-size:0.8rem;color:var(--sea-deep);}
+  .book-card.rascunho{border-left-style:dashed;}
+  .book-card.rascunho .status{color:var(--ink-soft);font-style:italic;}
   .book-card.pending{
     background:transparent;
     border-left-style:dashed;
@@ -57,7 +59,8 @@
     <h1>Biblioteca de Estudos Bíblicos</h1>
     <p class="lede">Um guia de estudo por livro — panorama, esboço explicativo, referências e personagens — pensado para revisão rápida. Cada livro ganha seu próprio material conforme vai sendo estudado.</p>
     <div class="stat-row">
-      <div class="stat"><span class="n">{{ disponiveis }} / {{ total }}</span><span class="l">livros concluídos</span></div>
+      <div class="stat"><span class="n">{{ disponiveis }} / {{ total }}</span><span class="l">livros com guia</span></div>
+      <div class="stat"><span class="n">{{ revisados }}</span><span class="l">revisados</span></div>
       {%- for t in testamentos %}
       <div class="stat"><span class="n">{{ t.total }}</span><span class="l">{{ t.nome }}</span></div>
       {%- endfor %}
@@ -88,7 +91,7 @@
         <div class="book-grid">
           {%- for b in cat.livros %}
           {%- if b.disponivel %}
-          <a class="book-card" href="livros/{{ b.slug }}.html"><span class="name">{{ b.nome }}</span><span class="status">Disponível</span></a>
+          <a class="book-card{% if not b.revisado %} rascunho{% endif %}" href="livros/{{ b.slug }}.html"><span class="name">{{ b.nome }}</span><span class="status">{{ "Revisado" if b.revisado else "Rascunho" }}</span></a>
           {%- else %}
           <div class="book-card pending"><span class="name">{{ b.nome }}</span><span class="status">Em breve</span></div>
           {%- endif %}
@@ -104,7 +107,7 @@
 
 <footer>
   <div class="wrap-wide">
-    <p>Para adicionar um novo livro: crie <code>conteudo/livros/&lt;slug&gt;.yaml</code> seguindo o padrão dos guias existentes e rode <code>uv run build</code>. O livro aparece como disponível automaticamente.</p>
+    <p>Material de estudo pessoal. Guias marcados como <em>rascunho</em> ainda não foram revisados: confira sempre o texto bíblico na referência indicada.</p>
   </div>
 </footer>
 {% endblock %}

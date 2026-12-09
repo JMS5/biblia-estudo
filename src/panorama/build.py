@@ -116,6 +116,10 @@ def validar_livro(livro, arquivo: str):
     for k in ("nome", "kicker", "lede"):
         v.texto(livro, k, "raiz")
     v.texto(livro, "rodape", "raiz", obrigatorio=False)
+    if not isinstance(livro.get("revisado", False), bool):
+        v.erro("revisado", "use true ou false")
+    for i, q in enumerate(v.lista(livro, "perguntas", "raiz") if "perguntas" in livro else []):
+        v.campos(q, f"perguntas[{i}]", ("p", "r"), ("ref",))
 
     stats = v.lista(livro, "stats", "raiz")
     if stats and len(stats) != 4:
@@ -216,7 +220,14 @@ def carregar_biblioteca():
                         continue
                     if dados["nome"] != b["nome"]:
                         erros.append(f'{arquivo}: nome "{dados["nome"]}" difere do catálogo ("{b["nome"]}")')
+                    b["revisado"] = dados.get("revisado", False)
                     livros.append((b["slug"], dados))
+    # Anterior/próximo na ordem do cânon, com categoria e testamento.
+    ordem = [(t, cat, b) for t in catalogo for cat in t["categorias"] for b in cat["livros"]]
+    for i, (t, cat, b) in enumerate(ordem):
+        b["testamento"], b["categoria"] = t["nome"], cat["nome"]
+        b["anterior"] = ordem[i - 1][2] if i > 0 else None
+        b["proximo"] = ordem[i + 1][2] if i + 1 < len(ordem) else None
     for slug in sorted(set(arquivos) - slugs_catalogo):
         erros.append(f"conteudo/livros/{slug}.yaml: slug não existe em biblioteca.yaml")
     if erros:
@@ -297,6 +308,34 @@ def indice_pessoas(livros) -> tuple[list, int]:
     return [{"letra": k, "verbetes": letras[k]} for k in sorted(letras)], total
 
 
+# Perguntas de revisão geradas a partir dos cards do Panorama (título → pergunta).
+PERGUNTAS_CARDS = {
+    "Autor": "Quem escreveu {nome}?",
+    "Autores": "Quem escreveu {nome}?",
+    "Destinatário": "Para quem o livro foi escrito?",
+    "Data": "Quando foi escrito?",
+    "Data provável": "Quando foi escrito?",
+    "Data e local": "Quando e onde foi escrito?",
+    "Ocasião": "O que motivou o livro?",
+    "Gênero": "Qual é o gênero do livro?",
+    "Tema central": "Qual é o tema central?",
+}
+
+
+def perguntas_revisao(dados: dict) -> list[dict]:
+    """Perguntas para autoavaliação: as do Panorama + as do campo `perguntas`."""
+    pan = dados["panorama"]
+    qs = [
+        {"p": PERGUNTAS_CARDS[c["titulo"]].format(nome=dados["nome"]), "r": c["texto"], "ref": None, "itens": None}
+        for c in pan["cards"] if c["titulo"] in PERGUNTAS_CARDS
+    ]
+    qs.append({"p": "Que versículo resume o livro?", "r": pan["tese"]["texto"], "ref": pan["tese"]["ref"], "itens": None})
+    qs.append({"p": "Quais são as três grandes partes?", "r": None, "ref": None, "itens": pan["divisoes"]})
+    for q in dados.get("perguntas") or []:
+        qs.append({"p": q["p"], "r": q["r"], "ref": q.get("ref"), "itens": None})
+    return qs
+
+
 def build(destino: Path = DIST, silencioso=False) -> int:
     """Gera o site em `destino`. Retorna o nº de guias gerados."""
     catalogo, livros = carregar_biblioteca()
@@ -322,7 +361,10 @@ def build(destino: Path = DIST, silencioso=False) -> int:
     shutil.copytree(ASSETS, tmp / "assets")
 
     pagina_livro = env.get_template("livro.html")
+    no_catalogo = {b["slug"]: b for t in catalogo for cat in t["categorias"] for b in cat["livros"]}
     for slug, dados in livros:
+        dados.setdefault("revisado", False)
+        dados["revisao"] = perguntas_revisao(dados)
         dados.setdefault("rodape", None)
         dados["codigo"] = codigo_livro(dados["nome"])  # livro das refs sem livro no texto
         for s in dados.get("secoes") or []:
@@ -347,7 +389,7 @@ def build(destino: Path = DIST, silencioso=False) -> int:
                 p["ancora"] = ancora
         dados.setdefault("secoes", [])
         html = pagina_livro.render(
-            livro=dados, raiz="../", larguras=LARGURAS, rodape_padrao=RODAPE_PADRAO,
+            livro=dados, catalogo=no_catalogo[slug], raiz="../", larguras=LARGURAS, rodape_padrao=RODAPE_PADRAO,
             site_url=SITE_URL, caminho=f"livros/{slug}.html", descricao=dados["lede"],
         )
         (tmp / "livros" / f"{slug}.html").write_text(html, encoding="utf-8")
@@ -355,6 +397,7 @@ def build(destino: Path = DIST, silencioso=False) -> int:
     comum = {"site_url": SITE_URL, "rodape_padrao": RODAPE_PADRAO}
     paginas = {"index.html": env.get_template("index.html").render(
         testamentos=catalogo, disponiveis=len(livros), total=total,
+        revisados=sum(1 for _, d in livros if d["revisado"]),
         raiz="", caminho="", descricao=DESCRICAO_SITE, **comum,
     )}
 

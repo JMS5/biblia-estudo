@@ -109,7 +109,12 @@ secoes:                             # em ordem; cada uma vira <section id> + lin
     pessoas:
       - {nome: Tito, papel: mission, funcao: Colaborador em Creta, texto: ..., ref: Tt 1:4-5}
 rodape: ...                         # opcional; sem ele, usa o rodapé padrão
+revisado: true                      # opcional; sem ele, o guia aparece como "Rascunho"
+perguntas:                          # opcional; somadas às perguntas automáticas da seção Revisão
+  - {p: Por que Paulo deixou Tito em Creta?, r: Para organizar as igrejas., ref: Tt 1:5}
 ```
+
+Todo guia termina com a seção **Revisão** (`#revisao`, gerada pelo `build`): perguntas em `<details>` tiradas dos cards do Panorama (Autor, Destinatário, Data, Ocasião, Gênero, Tema central), da tese e das divisões, mais as do campo `perguntas`. Depois do `<main>` vem a navegação anterior/próximo na ordem do cânon, com a categoria. Só marque `revisado: true` depois de conferir o guia com a Bíblia.
 
 O `build` valida o YAML e aponta arquivo e campo de cada erro. Larguras são automáticas: Panorama e `esboco` usam `.wrap`; `viagens` e `pessoas` usam `.wrap-wide`.
 

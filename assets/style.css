@@ -413,7 +413,70 @@
   .nao-encontrada h1{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:16px;}
 
   /* IMPRESSÃO / PDF: sempre em tons claros, sem nav, sem cortar cards */
+  /* Selo de rascunho (guia ainda não revisado) */
+  .hero .selo-rascunho{
+    display:inline-block;
+    margin:0 0 14px 10px;
+    padding:1px 10px;
+    border:1px dashed var(--on-dark-line);
+    border-radius:999px;
+    font-size:0.78rem;
+    color:var(--on-dark-muted);
+  }
+
+  /* Perguntas de revisão */
+  .perguntas{display:flex;flex-direction:column;gap:10px;}
+  .pergunta{
+    background:var(--paper-card);
+    border-left:3px solid var(--gold);
+    padding:0 18px;
+  }
+  .pergunta summary{
+    cursor:pointer;
+    padding:13px 0;
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    list-style-position:outside;
+  }
+  .pergunta[open] summary{border-bottom:1px solid var(--line);}
+  .pergunta .resposta{padding:12px 0 14px;font-size:0.95rem;}
+  .pergunta .resposta p{margin:0;}
+  .pergunta .resposta ol{margin:0;padding-left:20px;}
+  .pergunta .resposta li{margin-bottom:6px;}
+  .pergunta .cap{color:var(--ink-soft);font-size:0.85rem;}
+  .pergunta .ref{color:var(--clay-deep);font-style:italic;font-size:0.88rem;}
+
+  /* Anterior / categoria / próximo, no fim do guia */
+  .livros-vizinhos{border-top:1px solid var(--line);padding:22px 0;}
+  .livros-vizinhos .wrap-wide{
+    display:grid;
+    grid-template-columns:1fr auto 1fr;
+    gap:16px;
+    align-items:center;
+  }
+  .livros-vizinhos a{
+    text-decoration:none;
+    color:var(--ink);
+    font-family:'Fraunces',serif;
+    font-weight:600;
+  }
+  .livros-vizinhos a:hover{color:var(--clay-deep);}
+  .livros-vizinhos .rotulo{
+    display:block;
+    font-family:'Source Sans 3',sans-serif;
+    font-weight:400;
+    font-size:0.8rem;
+    color:var(--ink-soft);
+  }
+  .livros-vizinhos .categoria{text-align:center;font-weight:400;font-size:0.92rem;}
+  .livros-vizinhos .proximo{text-align:right;}
+  @media (max-width:600px){
+    .livros-vizinhos .wrap-wide{grid-template-columns:1fr 1fr;}
+    .livros-vizinhos .categoria{grid-column:1 / -1;grid-row:1;}
+  }
+
   @media print{
+    .livros-vizinhos,#revisao{display:none;}
     :root,:root[data-tema]{
       color-scheme:light;
       --papyrus:#fff;--papyrus-deep:#fff;--paper-card:#fff;
