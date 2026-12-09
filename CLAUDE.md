@@ -214,3 +214,7 @@ uv run serve            # http://localhost:8000 — regera ao salvar (--port N, 
 uv run build            # só gera dist/
 uv run check            # valida, gera e verifica links, âncoras, contador e esqueleto
 ```
+
+## Publicação
+
+Cada push em `main` roda `.github/workflows/pages.yml`: `uv run --locked check` e, se passar, publica `dist/` no GitHub Pages (https://jms5.github.io/biblia-estudo/). Se o check falhar, o site publicado continua na versão anterior. Os links são relativos, então o site funciona no subcaminho `/biblia-estudo/`.
